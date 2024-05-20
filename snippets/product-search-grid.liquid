@@ -1,0 +1,40 @@
+{%- liquid
+    if gridImageSize == 'landscape'
+      assign productImageRatio = 'var(--img-landscape)'
+    elsif gridImageSize == 'square'
+      assign productImageRatio = 'var(--img-square)'
+    elsif gridImageSize == 'portrait'
+      assign productImageRatio = 'var(--img-portrait)'
+    else
+      if product.featured_media != blank
+        assign productImageRatio = 1 | divided_by: product.featured_media.preview_image.aspect_ratio | times: 100 | append: '%'
+      else
+        assign productImageRatio = 100 | append: '%'
+      endif
+    endif
+  -%}
+<li class="tranding-product-item">
+    <div class="search-product-card">
+      <a class="search-product-img{% if settings.image_border %} product-border-enabled {% endif %}">
+        <div class="media" Style="--imageRatio:{{ productImageRatio }}">
+          {% liquid
+            assign placeholder_image_index = forloop.index0 | modulo: 5 | plus: 1
+            if product.featured_media != blank
+              render 'lazy-image', image: product.featured_media.preview_image, sizes: '[60,80,100]', imageSize: 60
+            else
+              echo 'product-apparel-' | append: placeholder_image_index | placeholder_svg_tag: 'placeholder-svg'
+            endif
+          %}
+        </div>
+      </a>
+      <div class="search-product-info">
+        <a href="{{ product.url }}" class="product-title text-small">{{ product.title }}</a>
+        {% render 'price',
+          cardProduct: product,
+          current_variant: product.selected_or_first_available_variant,
+          showSaving: false,
+          hideComparePrice:true
+        %}
+      </div>
+    </div>
+  </li>

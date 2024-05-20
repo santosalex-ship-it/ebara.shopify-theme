@@ -1,0 +1,39 @@
+<div class="predictive-search-suggestion-wrapper" data-suggestions-container>
+  {%- if settings.enable_suggestions and settings.suggestions_queries != blank -%}
+    <div class="predictive-search-suggestion">
+      {%- if settings.suggestions_heading != blank -%}
+        <span class="predictive-search--label heading-font">{{ settings.suggestions_heading }}</span>
+      {%- endif -%}
+      <div class="predictive-suggestion-list">
+        {% assign queryList = settings.suggestions_queries | split: ',' %}
+        {% for query in queryList %}
+          {% assign query = query | strip %}
+          {% if query != blank %}
+            <a title="{{ query }}" href="{{ routes.search_url }}?q={{query}}">
+              <span class="suggestion-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M5.38324 0C2.41854 0 0 2.41817 0 5.38311C0 8.34809 2.41822 10.7662 5.38324 10.7662C6.61547 10.7662 7.75187 10.3494 8.66087 9.64847L10.8089 11.7965C11.0803 12.0678 11.5254 12.0678 11.7965 11.7965C12.0678 11.5251 12.0678 11.0856 11.7965 10.8143L9.64283 8.66627C10.3453 7.75691 10.7661 6.61685 10.7661 5.38311C10.7661 2.41848 8.34827 0 5.38324 0ZM5.38324 1.38912C7.59707 1.38912 9.37703 3.16902 9.37703 5.3828C9.37703 7.59659 7.59707 9.37649 5.38324 9.37649C3.16941 9.37649 1.38947 7.59659 1.38947 5.3828C1.38947 3.16902 3.16941 1.38912 5.38324 1.38912Z" fill="#5F5B5B"></path>
+                </svg>
+              </span>
+              {{ query -}}
+            </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  {%- endif -%}
+  {%- if settings.product_suggestions != blank -%}
+    <div class="predictive-search-products">
+      {%- if settings.product_suggestions_heading != blank -%}
+        <span class="predictive-search--label heading-font">{{ settings.product_suggestions_heading }}</span>
+      {%- endif -%}
+      <div class="predictive-search-tranding-products">
+        <ul class="tranding-product-list">
+          {% for product in settings.product_suggestions %}
+            {% render 'product-search-grid', product: product, gridImageSize: settings.suggestion_grid_image_size, hideComparePrice:true %}
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  {%- endif -%}
+</div>

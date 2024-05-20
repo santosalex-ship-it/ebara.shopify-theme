@@ -1,0 +1,112 @@
+{%liquid 
+  if settings.enable_animation 
+assign aosAnimation = 'data-aos="zoom-in"'
+else
+assign aosAnimation =''
+endif
+%}
+
+<div class="{{ class }} blog-item" {{ block.shopify_attributes }} {{ aosAnimation }}>
+  {% if article.image or article_image %}
+    <a
+      {% if article != blank %}
+        href="{{ article.url }}"
+      {% endif -%}
+      class="blog-item-image-container img-zoom"
+      
+    >
+    <div class="cut-edge-blog">
+        <svg width="139" height="139" viewBox="0 0 139 139" fill="none">
+        <g clip-path="url(#clip0_464_133)">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M100 100C121.539 100 139 117.461 139 139L139 100L139 0L39 4.37114e-06L-6.07588e-06 6.07588e-06C21.539 5.13438e-06 39 17.461 39 39L39 76C39 89.2549 49.7451 100 63 100L100 100Z" fill="currentColor"/>
+        </g>
+        <defs>
+        <clipPath id="clip0_464_133">
+        <rect width="139" height="139" fill="currentColor" transform="matrix(-4.37114e-08 -1 -1 4.37114e-08 139 139)"/>
+        </clipPath>
+        </defs>
+        </svg>
+    </div>
+      <div class="media" Style="--imageRatio:{{ postImageRatio }}">
+        {% if article.image %}
+          {% render 'lazy-image', image: article.image %}
+        {% else %}
+          {{ placeholder_image | placeholder_svg_tag: 'blog-placeholder-svg' }}
+        {% endif %}
+      </div>
+      {% if article.comments_count > 0 and blog.comments_enabled? and section.settings.show_comment_count %}
+        <div class="article-comments">
+          {% render 'icons', icon: 'comment' %}
+          {{ article.comments_count | prepend: '0' | slice: -2, 2 }}
+        </div>
+      {% endif %}
+      
+      <div class="blog-image-overlay">
+        <span>
+            {{ 'templates.search.read_more' | t }}
+          </span>
+      </div>
+      <div class="blog-thumbnail-arrow">
+        <svg viewBox="0 0 249.91 285.16">
+          <g><path d="m123.43,285.16c6.18,0,11.2-5.02,11.2-11.2V36.73s96.15,96.15,96.15,96.15c2.19,2.18,5.05,3.28,7.92,3.28s5.73-1.09,7.93-3.28c4.38-4.38,4.38-11.46,0-15.84L132.88,3.28c-4.38-4.38-11.46-4.38-15.84,0L3.28,117.03c-4.38,4.38-4.38,11.46,0,15.84,4.38,4.38,11.46,4.38,15.84,0L112.23,39.76v234.2c0,6.18,5.02,11.2,11.2,11.2h0Z"></path></g>
+        </svg>
+
+      </div>
+    </a>
+  {% else %}
+    <a class="blog-item-image-container img-zoom">
+      <div class="media" Style="--imageRatio:{{ postImageRatio }}">
+        {{ placeholder_image | placeholder_svg_tag: 'blog-placeholder-svg' }}
+      </div>
+    </a>
+  {% endif %}
+  <div class="blog-item-content">
+    {% capture postContent %}
+      {% unless  section.settings.show_author == blank and section.settings.show_date == blank %} 
+        {% if article != blank or search_show_author or search_show_date and section.settings.show_author or section.settings.show_date %}
+          <div class="blog-excerpt-meta">
+            {% if search_show_author or article != blank and section.settings.show_author %}
+              <span class="blog-excerpt-meta-item publisher-name">{{ article.author }}</span>
+            {% endif %}
+            {% if section.settings.show_date or search_show_date %}
+              {% if article != blank %}
+                <span class="blog-excerpt-meta-item date">{{ article.published_at | date: "%B %d, %Y" }}</span>
+              {% endif %}
+            {% endif %}
+          </div>
+        {% endif %}
+      {% endunless %}
+      {% endcapture %}
+    {{ postContent }}
+    <a
+      class="blog-item-heading heading-font h6"
+      {% if article != blank %}
+        href="{{ article.url }}"
+      {% else %}
+        role="link"aria-disabled="true"
+      {% endif %}
+    >
+      {% if article != blank %}{{ article.title }}{% else %}{{ 'Blog post' }}{% endif %}
+    </a>
+    {% if section.settings.show_excerpt %}
+      <p class="blog-item-desc">
+        {% liquid
+          if article != blank
+            echo article.excerpt_or_content | strip_html | truncatewords: 8
+          else
+            echo 'Give your customers a summary of your blog post'
+          endif
+        %}
+      </p>
+    {% endif %}
+    {% if section.settings.show_tags and article.tags.size > 0 %}
+      <ul class="list-unstyled post-tags">
+        {% for tag in article.tags %}
+          <li>
+            <a class="unstyled-link" href="{{ blog.url }}/tagged/{{tag}}">{{ tag }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+</div>

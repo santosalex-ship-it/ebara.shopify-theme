@@ -1,0 +1,33 @@
+
+<div class="testimonial-item-inner{% if section.settings.testimonial_style == 'image-with-text-carousal' %}{% unless section.settings.enlargen_slide %}{% if section.settings.enable_card_border %} card-border-enabled{% endif %}{% if section.settings.enable_card_shadow %} card-shadow-enabled{% endif %}{% endunless %}{% endif %}" {% if settings.enable_animation and aos_delay %}data-aos="fade-up" data-aos-delay="{{ aos_delay }}" {% endif %}>
+    {% if block.settings.show_rating %}
+    <div class="testimonial-star-rating">
+        {% for i in (1..block.settings.rating) %}
+        {% render 'icons',icon:'star',class:'icon-star' %}
+        {% endfor %}
+    </div>
+    {% endif %} 
+    {% if block.settings.author_title != blank %}
+        <h6 class="testimonial-title">{{ block.settings.author_title }} </h6>
+    {% endif %}
+    {% if block.settings.message != blank %}
+        <p class="testimonial-text{% if section.settings.enlargen_slide and section.settings.testimonial_style == 'image-with-text-carousal' %} heading-font {{ section.settings.enlargen_message_font_size }}{% endif %}">{{ block.settings.message }} </p>
+    {% endif %}
+    <div class="testimonial-details image-position-{{ section.settings.image_position }}">
+        {% if block.settings.image != blank %}
+        <div class="testimonial-image">
+                {% render 'lazy-image' image: block.settings.image, imageSize: 210 %}
+          </div>
+        {% endif %}
+        {% if block.settings.author != blank or block.settings.country_name != blank %}
+        <div class="testimonial-details-credentials">
+            {% if block.settings.author != blank %}
+            <p class="author-name">{{ block.settings.author }}</p>
+            {% endif %}
+            {% if block.settings.country_name != blank %}
+            <p class="country-name">{{ block.settings.country_name }}</p> 
+            {% endif %}
+        </div>
+         {% endif %}
+    </div>
+</div>

@@ -1,0 +1,103 @@
+
+
+
+
+
+{% liquid
+  assign accountPageType = section.settings.account_type
+  if customer and accountPageType == 'dropdown'
+    assign accountPageType = 'dropdown'
+  endif
+%}
+
+<ul class="header-icons-list list-inline box-shadow-true">
+  {% if section.settings.enable_search %}
+    <li class="header-icons{% if section.settings.header_style == 'logo_with_search_bar' and section.settings.enable_search %} d-block d-lg-none{% endif %}">
+      <a
+        class="header-icons-link search"
+        href="{{ routes.search_url }}"
+        aria-label="search"
+        data-search-open
+      >
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <rect width="22" height="22" fill="transparent"/>
+          <path d="M20.7097 19.3324L17.7419 16.3739L17.8817 16.191C19.172 14.5234 19.8495 12.5331 19.8495 10.4352C19.8495 5.22808 15.6237 1 10.4301 1C5.23656 1 1 5.22808 1 10.4352C1 15.6423 5.22581 19.8704 10.4301 19.8704C12.5269 19.8704 14.5054 19.1926 16.172 17.9123L16.3548 17.7725L16.4194 17.837L19.3118 20.731C19.6882 21.1076 20.3441 21.1076 20.7097 20.731C20.8925 20.5481 21 20.3007 21 20.0317C21 19.7628 20.8925 19.5261 20.7097 19.3324ZM10.4194 17.9016C6.30108 17.9016 2.95699 14.5557 2.95699 10.4352C2.95699 6.31469 6.31183 2.9688 10.4301 2.9688C14.5484 2.9688 17.8925 6.31469 17.8925 10.4352C17.8925 14.5557 14.5484 17.9016 10.4301 17.9016H10.4194Z" fill="currentColor"/>
+        </svg>
+      </a>
+    </li>
+  {% endif %}
+  {% if section.settings.enable_account and shop.customer_accounts_enabled %}
+    <li class="header-icons d-none d-lg-block">
+      <a
+        class="header-icons-link account"
+        href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"
+        aria-label="account"
+        {% unless section.settings.account_type == 'page' or request.page_type contains 'customers' %} onClick=toggleAccountPopup(event,'{{- accountPageType -}}'){% endunless %}
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <rect width="22" height="22" fill="transparent"/>
+          <path d="M19.7906 6.24506C19.004 4.78984 17.8437 3.5411 16.4573 2.62667C15.0709 1.72207 13.4584 1.17144 11.8065 1.03379C10.1546 0.896129 8.47328 1.18127 6.95906 1.84989C5.44484 2.51851 4.09777 3.57059 3.08501 4.87833C2.07226 6.20573 1.39381 7.75928 1.12833 9.40132C0.862848 11.0434 1.01034 12.7346 1.56096 14.298C2.11159 15.8712 3.03585 17.2772 4.22559 18.349C4.24526 18.3686 4.30426 18.4473 4.37308 18.4866C6.20195 20.109 8.56177 21.0038 11.0003 21.0038C13.4387 21.0038 15.8182 20.0992 17.6668 18.4571L17.7257 18.3981C18.768 17.4542 19.5743 16.3333 20.1446 15.0452C20.7149 13.767 21 12.4101 21 11.004C21 9.34233 20.587 7.70028 19.7906 6.23523V6.24506ZM7.98165 9.64714C8.09964 9.04735 8.39461 8.50656 8.81742 8.07392C9.25005 7.64129 9.79084 7.35614 10.3906 7.23815C10.5873 7.19882 10.7938 7.17916 10.9904 7.17916C11.3936 7.17916 11.7869 7.25782 12.1605 7.41514C12.721 7.65112 13.2028 8.04442 13.5371 8.54589C13.8714 9.04735 14.0582 9.6373 14.0582 10.2469C14.0582 11.063 13.7435 11.8398 13.1634 12.4199C12.5833 13.0001 11.8164 13.3147 10.9904 13.3147C10.3808 13.3147 9.79084 13.1377 9.27955 12.7936C8.76825 12.4593 8.38478 11.9775 8.1488 11.417C7.91282 10.8565 7.85382 10.2371 7.97181 9.64714H7.98165ZM7.90298 15.6942C9.78101 14.6028 12.2097 14.6028 14.0877 15.6942C14.9235 16.1858 15.6412 16.8643 16.1722 17.6804C14.6973 18.8308 12.8684 19.4502 11.0003 19.4502C9.13206 19.4502 7.3032 18.8209 5.82831 17.6804C6.34943 16.8643 7.06721 16.176 7.91282 15.6942H7.90298ZM15.2086 12.1151C15.6216 11.181 15.7199 10.1191 15.4642 9.12601C15.2184 8.13292 14.6383 7.23815 13.8222 6.60887C13.0159 5.97958 12.0032 5.63544 10.9806 5.63544C9.958 5.63544 8.94524 5.97958 8.13897 6.60887C7.33269 7.23815 6.75257 8.13292 6.49692 9.12601C6.25111 10.1191 6.3396 11.181 6.75257 12.1151C7.05738 12.8034 7.51951 13.3934 8.10947 13.8555C6.70341 14.4159 5.51366 15.3599 4.6484 16.6184C3.27183 15.0747 2.51472 13.0885 2.51472 11.0139C2.51472 9.62747 2.85886 8.25091 3.50782 7.03167C4.15677 5.81243 5.11053 4.76034 6.26094 3.9934C7.41136 3.22645 8.74859 2.74466 10.1252 2.607C10.4005 2.5775 10.6758 2.56767 10.9511 2.56767C12.0523 2.56767 13.1634 2.78399 14.186 3.20679C15.4642 3.73775 16.6048 4.58335 17.4898 5.64527C18.3747 6.71702 18.9745 7.99526 19.2498 9.35216C19.5251 10.7091 19.4563 12.1249 19.0531 13.4524C18.6992 14.6224 18.0896 15.704 17.2833 16.6184C16.418 15.3697 15.2381 14.4159 13.8222 13.8555C14.4122 13.3934 14.8743 12.7936 15.1791 12.1151H15.2086Z" fill="currentColor"/>
+        </svg>
+      </a>
+    </li>
+  {% endif %}
+  {% if section.settings.enable_cart %}
+    {% assign cart_style_status = false %}
+    {%if section.settings.cart_icon_options =='quantity' or  section.settings.cart_icon_options =='none' %}
+    {% assign cart_style_status = true %}
+    {%endif  %}
+    <li class="header-icons {% if section.settings.enable_cart_border == true %}border-enabled{% endif %}" {{section.settings.cart_icon_options}}>
+      <a
+        class="header-icons-link cart {% if settings.enable_button_shadow and section.settings.enable_cart_border == true %}cart-shadow-enabled {% endif %} {% if cart.item_count > 0 and section.settings.cart_icon_options == 'none' or cart.item_count >99 %} dot-icon{% endif %}{% if section.settings.enable_cart_rounded and cart_style_status == true %} round{% endif %}"
+        {% if settings.Cart_type == 'drawer' %}
+          data-side-drawer-open href="#ajax-cart-drawer"
+        {% else %}
+          href="{{ routes.cart_url }}"
+        {% endif %}
+        aria-label="Ajax cart icon"
+      >
+      <svg width="24" height="24" viewBox="0 0 16 18" fill="none">
+      <path d="M10.9576 7.76923V4.07692C10.9576 2.37758 9.6335 1 8 1C6.36657 1 5.04242 2.37758 5.04242 4.07692V7.76923M13.9988 6.13414L14.995 15.9803C15.0502 16.5253 14.6394 17 14.1126 17H1.88737C1.3606 17 0.949829 16.5253 1.00497 15.9803L2.00121 6.13414C2.04874 5.66434 2.42954 5.30769 2.88361 5.30769H13.1164C13.5704 5.30769 13.9513 5.66434 13.9988 6.13414ZM5.33817 7.76923C5.33817 7.93916 5.20575 8.07692 5.04242 8.07692C4.87907 8.07692 4.74666 7.93916 4.74666 7.76923C4.74666 7.5993 4.87907 7.46154 5.04242 7.46154C5.20575 7.46154 5.33817 7.5993 5.33817 7.76923ZM11.2533 7.76923C11.2533 7.93916 11.1209 8.07692 10.9576 8.07692C10.7942 8.07692 10.6618 7.93916 10.6618 7.76923C10.6618 7.5993 10.7942 7.46154 10.9576 7.46154C11.1209 7.46154 11.2533 7.5993 11.2533 7.76923Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+        {% if section.settings.cart_icon_options == 'both' %}
+          <span class="cart-total-price {% if cart.item_count == 0 %} hidden{% endif %}" data-header-cart-total>
+            {{ cart.items_subtotal_price | money }}
+          </span>
+          <span class="cart-count{% if cart.item_count == 0 %} hidden{% endif %}" data-header-cart-count>
+            {%- if cart.item_count < 100 and cart.item_count > 0 %}{{ cart.item_count }}{% endif -%}
+          </span>
+        {% endif %}
+        {% if section.settings.cart_icon_options == 'quantity' or section.settings.cart_icon_options == 'none' %}
+          <span class="cart-count{% if cart.item_count == 0 %} hidden{% endif %}" data-header-cart-count>
+            {%- if cart.item_count < 100 and cart.item_count > 0 %}{{ cart.item_count }}{% endif -%}
+          </span>
+        {% endif %}
+        {% if section.settings.cart_icon_options == 'carttotal' %}
+          <span class="cart-total-price {% if cart.item_count == 0 %} hidden{% endif %}" data-header-cart-total>
+            {{ cart.items_subtotal_price | money }}
+          </span>
+        {% endif %} 
+
+      </a>
+    </li>
+  {% endif %}
+</ul>
+
+
+{% unless request.page_type contains 'customers' %}
+  <div class="customer-account-popup" data-account-dropdown>
+    {% if customer and section.settings.account_type != 'page' %}
+      <div class="customer-account-popup-inner">
+        <p>{{ customer.name }}</p>
+        <a href="{{ routes.account_url }}"  class="account-link">
+          {{ 'customer.account_fallback' | t }}
+        </a>
+        <a class="button black-btn small-btn btn-block{% if settings.enable_button_shadow %} button-shadow{% endif %}" href="{{ routes.account_logout_url }}">
+          {{ 'customer.log_out' | t }}
+        </a>
+      </div>
+    {% elsif section.settings.account_type == 'dropdown' %}
+        {% render 'header-account' %}
+    {% endif %}
+  </div>
+{% endunless %}

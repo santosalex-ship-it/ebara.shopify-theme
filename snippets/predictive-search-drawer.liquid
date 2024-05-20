@@ -1,0 +1,27 @@
+{% liquid
+  assign showSuggestions = false
+  if settings.enable_suggestions and settings.product_suggestions != blank
+    assign showSuggestions = true
+  elsif settings.suggestions_queries != blank
+    assign showSuggestions = true
+  endif
+%}
+<div
+  class="scheme-{{ settings.search_color_scheme }}{% if settings.search_enable_gradient %} gradiant{% endif %} search-content hidden"
+  data-suggestionStatus="{{showSuggestions}}"
+  data-header="{{ section.settings.header_style }}"
+  data-search-drawer
+  data-fullwidth="{{ fullWidth }}"
+>
+  <div class="container">
+    {% liquid
+      if fullWidth
+        render 'header-search-bar'
+      endif
+      if showSuggestions
+        render 'predictive-search-suggestions'
+      endif
+    %}
+    <div class="predictive-search-results hidden" data-result-container></div>
+  </div>
+</div>

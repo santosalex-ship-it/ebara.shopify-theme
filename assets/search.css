@@ -1,0 +1,117 @@
+.searchbar-container {
+    --sidebar-minwidth: 300px;
+}
+
+.searchbar-main-box {
+    background: rgb(var(--alternateBackground));
+    height: auto;
+    padding: 40px 0;
+}
+
+.search-title {
+    padding-bottom: 20px;
+}
+
+.search-input-box .searchbar-input {
+    border: 0;
+    border-bottom: 1px solid rgb(var(--borderColor));
+    border-radius: 0;
+}
+
+.search-input-box .searchbar-input {
+    border: 0;
+    border-bottom: 1px solid rgb(var(--borderColor));
+    border-radius: 0;
+    padding: 12px 90px 12px 32px;
+}
+
+.search-input-box form {
+    position: relative;
+}
+
+.seachbar-button {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    background: 0;
+    left: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: .3;
+    transition: .4s ease-out;
+}
+
+.search-close {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 0;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(var(--background));
+    border-radius: 3px;
+}
+
+.search-close svg {
+    transition: .4s ease;
+    fill: currentColor;
+    width: 10px;
+}
+
+.search-input-box {
+    position: relative;
+}
+
+.search-clear {
+    position: absolute;
+    top: 50%;
+    right: 40px;
+    transform: translateY(-50%);
+}
+
+.search-input-box .search-input {
+    border: 0;
+    border-bottom: 1px solid rgb(var(--borderColor));
+    border-radius: 0;
+    padding: 10px 0px 10px 30px;
+    background: transparent;
+}
+
+.searchbar-bottom-text {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.page-item-title {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    background: rgb(var(--alternateBackground));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--imageRadius);
+    position: relative;
+    text-align:center;
+}
+
+.searchbar-container .product-card-wrapper [data-collection-products] {
+    row-gap: 20px;
+}
+
+.searchbar-container .product-card-wrapper [data-collection-products] .product-card-item {
+    margin-bottom: 0;
+}
+
+.page-item-title .item-title {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgb(var(--background));
+    padding: 4px 15px;
+    border-radius: 6px;
+}
