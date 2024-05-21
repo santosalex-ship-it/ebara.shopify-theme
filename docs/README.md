@@ -16,6 +16,10 @@ Ebara Theme is a sleek and responsive Shopify theme designed to provide an excel
 
    ```bash
    git clone git@github.com:codeby-global/ebara.shopify-theme.git
+   ```
+2. Start coding
+
+   ```bash
    cd ebara.shopify-theme
    code .
    ```

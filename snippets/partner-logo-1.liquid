@@ -1,0 +1,14 @@
+<a href="{{ section.settings.logo_1_link }}" class="logo h6" aria-label="Logo Parceiro 1">
+  {% if section.settings.logo_1_image != blank %}
+    {%- assign logo_1_alt = section.settings.logo_1_image.alt | default: 'Logo Parceiro 1' | escape -%}
+    {%- assign logo_1_height = section.settings.logo_1_width -%}
+    <img
+      src="{{ section.settings.logo_1_image | img_url: width: 200 }}"
+      alt="{{ logo_1_alt }}"
+      class="header__partner-logo"
+      style="height:{{ logo_1_height }}px; width:auto;"
+    >
+  {% else %}
+    "Imagem não disponível"
+  {% endif %}
+</a>
