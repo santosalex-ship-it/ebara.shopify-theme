@@ -26,8 +26,7 @@
           </{{ block.settings.seo_heading }}>
         </div>
       {% endif %}
-      <ul class="categories-list">
-     
+      <ul class="categories-list categories-list-direction-{{ block.settings.categories_list_direction }} categories-list-alignment-{{ block.settings.categories_list_alignment }} categories-list-text-{{ block.settings.categories_list_text_alignment }}">
         {% for i in (1..12) %}
           {% liquid
             assign customimageCount = 'image_' | append: i
@@ -36,7 +35,6 @@
             assign custonLink = block.settings[linkCount]
             assign iconTextCount = 'icon_text_' | append: i
             assign iconText = block.settings[iconTextCount]
-           
           -%}
           {% if custonImage != blank or custonSvgicon != blank or Iconlist or iconText != blank %}
             <li>
@@ -44,7 +42,7 @@
                 {% if custonLink != blank %}
                   href="{{ custonLink }}"
                 {% else %}
-                aria-hidden="true"
+                  aria-hidden="true"
                 {% endif %}
                 title="{{ iconText }}"
               >
@@ -57,7 +55,7 @@
                   <span class="category-title">{{ iconText }} </span>
                 {% endif -%}
               </a>
-              <div class="multibox-icon-bg-effect" >
+              <div class="multibox-icon-bg-effect">
                 <div class="multibox-icon-bg-effect-inner"></div>
               </div>
             </li>
