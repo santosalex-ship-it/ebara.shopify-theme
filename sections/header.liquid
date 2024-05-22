@@ -153,6 +153,9 @@
           if section.settings.header_style == 'logo_with_humburger_menu'
             render 'hamburger-menu', section: section
           endif
+
+          echo '<div class="header-block-left">'
+
           if section.settings.logo_alignment == 'left'
             render 'header-logo', section: section
           endif
@@ -164,21 +167,20 @@
             endif
           endif
 
-          if section.settings.logo_1_active
-            render 'partner-logo-1', section: section
-          endif
+          echo '</div>'
 
-          if section.settings.logo_2_active
-            render 'partner-logo-2', section: section
-          endif
+          echo '<div class="header-block-center">'
+
+          render 'header-logo-center', section: section
 
           if section.settings.header_style == 'logo_with_inline_menu' and headerNavigationStatus
             render 'header-navigation', section: section, badgesData: promoBadges
           endif
 
-          if section.settings.logo_alignment == 'center'
-            render 'header-logo', section: section
-          endif
+          echo '</div>'
+
+          echo '<div class="header-block-right">'
+
           echo '<div class="header-options">'
 
           if section.settings.store_content != blank and section.settings.store_detail != blank and section.settings.enable_store_details
@@ -188,7 +190,7 @@
           if settings.enable_dl_mode_toggle
             render 'color-mode', section: section, device: 'desktop'
           endif
-          assign headerIcons = false
+          assign headerIcons = true
           if section.settings.enable_cart
             assign headerIcons = true
           endif
@@ -201,6 +203,11 @@
           if headerIcons
             render 'header-icons', section: section
           endif
+
+          render 'header-logo-right', section: section
+
+          echo '</div>'
+
           echo '</div>'
         %}
       </div>
@@ -287,9 +294,8 @@
 
     {
       "type": "header",
-      "content": "Logo principal"
+      "content": "Logo Esquerda"
     },
-
     {
       "type": "image_picker",
       "id": "logo",
@@ -300,11 +306,76 @@
       "id": "logo_width",
       "min": 10,
       "max": 100,
-      "step": 5,
+      "step": 2,
       "unit": "px",
-      "label": "Height",
-      "default": 40
+      "label": "t:sections.header.settings.logo_width.label",
+      "default": 38
     },
+
+    {
+      "type": "header",
+      "content": "Logo Central"
+    },
+    {
+      "type": "text",
+      "id": "logo_center_text",
+      "default": "Title",
+      "label": "Alt text"
+    },
+    {
+      "type": "url",
+      "label": "Link",
+      "id": "logo_center_link",
+      "default": "/"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_center",
+      "label": "t:sections.header.settings.logo.label"
+    },
+    {
+      "type": "range",
+      "id": "logo_center_width",
+      "min": 10,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.header.settings.logo_width.label",
+      "default": 38
+    },
+
+    {
+      "type": "header",
+      "content": "Logo Direita"
+    },
+    {
+      "type": "text",
+      "id": "logo_right_text",
+      "default": "Title",
+      "label": "Alt text"
+    },
+    {
+      "type": "url",
+      "label": "Link",
+      "id": "logo_right_link",
+      "default": "/"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_right",
+      "label": "t:sections.header.settings.logo.label"
+    },
+    {
+      "type": "range",
+      "id": "logo_right_width",
+      "min": 10,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.header.settings.logo_width.label",
+      "default": 38
+    },
+
     {
       "type": "select",
       "id": "logo_alignment",
@@ -321,73 +392,6 @@
         }
       ]
     },
-
-    {
-      "type": "header",
-      "content": "Logo parceiro 1"
-    },
-
-    {
-      "type": "checkbox",
-      "id": "logo_1_active",
-      "default": false,
-      "label": "Active"
-    },
-    {
-      "type": "image_picker",
-      "id": "logo_1_image",
-      "label": "Image"
-    },
-    {
-      "type": "url",
-      "label": "Link",
-      "id": "logo_1_link",
-      "default": "/"
-    },
-    {
-      "type": "range",
-      "id": "logo_1_width",
-      "min": 10,
-      "max": 100,
-      "step": 5,
-      "unit": "px",
-      "label": "Height",
-      "default": 40
-    },
-
-    {
-      "type": "header",
-      "content": "Logo parceiro 2"
-    },
-
-    {
-      "type": "checkbox",
-      "id": "logo_2_active",
-      "default": false,
-      "label": "Active"
-    },
-    {
-      "type": "image_picker",
-      "id": "logo_2_image",
-      "label": "Image"
-    },
-    {
-      "type": "url",
-      "label": "Link",
-      "id": "logo_2_link",
-      "default": "/"
-    },
-    {
-      "type": "range",
-      "id": "logo_2_width",
-      "min": 10,
-      "max": 100,
-      "step": 5,
-      "unit": "px",
-      "label": "Height",
-      "default": 40
-    },
-
     {
       "type": "header",
       "content": "t:sections.header.settings.navigation_header.content"
@@ -548,6 +552,57 @@
       "type": "header",
       "content": "t:sections.header.settings.icons_header.content"
     },
+
+    {
+      "type": "header",
+      "content": "Parceiros"
+    },
+
+    {
+      "type": "checkbox",
+      "id": "header_partners_enable",
+      "default": true,
+      "label": "Enable partners"
+    },
+    {
+      "type": "checkbox",
+      "id": "header_partners_hastext",
+      "default": true,
+      "label": "Habilitar texto lateral"
+    },
+    {
+      "type": "text",
+      "id": "header_partners_text",
+      "default": "Title",
+      "label": "Texto"
+    },
+    {
+      "type": "url",
+      "label": "Link",
+      "id": "header_partners_link",
+      "default": "/"
+    },
+    {
+      "type": "image_picker",
+      "id": "header_partners",
+      "label": "t:sections.header.settings.logo.label"
+    },
+    {
+      "type": "range",
+      "id": "header_partners_width",
+      "min": 10,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.header.settings.logo_width.label",
+      "default": 38
+    },
+
+    {
+      "type": "header",
+      "content": "Conta"
+    },
+
     {
       "type": "checkbox",
       "id": "enable_account",
@@ -556,9 +611,69 @@
     },
     {
       "type": "checkbox",
+      "id": "header_icon_account_hastext",
+      "default": true,
+      "label": "Habilitar texto lateral"
+    },
+    {
+      "type": "text",
+      "id": "header_icon_account_text",
+      "default": "Title",
+      "label": "Texto"
+    },
+    {
+      "type": "image_picker",
+      "id": "header_icon_account",
+      "label": "t:sections.header.settings.logo.label"
+    },
+    {
+      "type": "range",
+      "id": "header_icon_account_width",
+      "min": 10,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.header.settings.logo_width.label",
+      "default": 38
+    },
+
+    {
+      "type": "header",
+      "content": "Carrinho"
+    },
+
+    {
+      "type": "checkbox",
       "id": "enable_cart",
       "default": true,
       "label": "t:sections.header.settings.enable_cart.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "header_icon_cart_hastext",
+      "default": true,
+      "label": "Habilitar texto lateral"
+    },
+    {
+      "type": "text",
+      "id": "header_icon_cart_text",
+      "default": "Title",
+      "label": "Texto"
+    },
+    {
+      "type": "image_picker",
+      "id": "header_icon_cart",
+      "label": "t:sections.header.settings.logo.label"
+    },
+    {
+      "type": "range",
+      "id": "header_icon_cart_width",
+      "min": 10,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.header.settings.logo_width.label",
+      "default": 38
     },
 
     {
@@ -586,12 +701,7 @@
         }
       ]
     },
-    {
-      "type": "checkbox",
-      "id": "enable_cart_border",
-      "default": true,
-      "label": "t:sections.header.settings.enable_cart_border.label"
-    },
+
     {
       "type": "checkbox",
       "id": "enable_cart_rounded",

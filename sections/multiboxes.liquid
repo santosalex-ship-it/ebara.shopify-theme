@@ -6,7 +6,7 @@
 %}
 {% if section.blocks.size > 0 %}
   <div class="scheme-{{ Colorscheme}} section-padding{% if section.settings.enable_gradient %} gradiant{% endif %}">
-    <div class="{% if section.settings.enable_fullwidth %}multibox-fullwidth{% else %}container{% endif %}">
+  <div class="{% if section.settings.enable_fullwidth %}multibox-fullwidth{% else %}container{% endif %}">
       <div class="categories-boxes">
         {% for block in section.blocks %}
           {% case block.type %}
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "type": "checkbox",
+      "type":"checkbox",
       "id": "enable_fullwidth",
       "label": "t:sections.multiboxes.settings.enable_fullwidth.label",
       "default": true
@@ -403,58 +403,6 @@
           "min": 0,
           "max": 1,
           "step": 0.1
-        },
-        {
-          "type": "header",
-          "content": "Menu items alignment"
-        },
-        {
-          "type": "select",
-          "id": "categories_list_direction",
-          "default": "column",
-          "label": "Box direction",
-          "options": [
-            {
-              "value": "column",
-              "label": "Column"
-            },
-            {
-              "value": "row",
-              "label": "Row"
-            }
-          ]
-        },
-        {
-          "type": "select",
-          "id": "categories_list_alignment",
-          "default": "center",
-          "label": "Box alignment",
-          "options": [
-            {
-              "value": "center",
-              "label": "Center"
-            },
-            {
-              "value": "start",
-              "label": "Start"
-            }
-          ]
-        },
-        {
-          "type": "select",
-          "id": "categories_list_text_alignment",
-          "default": "center",
-          "label": "Text alignment",
-          "options": [
-            {
-              "value": "center",
-              "label": "Column"
-            },
-            {
-              "value": "left",
-              "label": "Left"
-            }
-          ]
         },
         {
           "type": "header",
