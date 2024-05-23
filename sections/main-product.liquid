@@ -49,10 +49,13 @@
     </div>
     {% if section.settings.full_width_content %}
       <div id="description-{{ section.id }}" class="product-description product-detail-item rte">
-           {{ product.description | replace: '<table', '<div class="table-responsive"><table '
-         | replace: '</table>', '</table></div>'}}
-     </div>
-   {% endif %}
+        {{
+          product.description
+          | replace: '<table', '<div class="table-responsive"><table '
+          | replace: '</table>', '</table></div>'
+        }}
+      </div>
+    {% endif %}
   </div>
   {% liquid
     assign showBundles = false
@@ -76,7 +79,7 @@
   {% if section.settings.enable_bundle_products
     and section.settings.bundle_products.count > 0
     and product.available
-    and showBundles 
+    and showBundles
   %}
     <div class="bundle-product-main">
       <div class="container-sm">
@@ -87,6 +90,22 @@
     </div>
   {% endif %}
 </div>
+
+<section
+  class="product-information"
+  {% if settings.enable_animation %}
+    data-aos="fade-up" data-aos-duration="1000"
+  {% endif %}
+>
+  <div class="container">
+    <div class="product-information-wrapper">
+      <h3>Descrição</h3>
+      <div class="product-description-description">
+        {{ product.description }}
+      </div>
+    </div>
+  </div>
+</section>
 
 {% if section.settings.enable_sticky_product %}
   {% render 'sticky-product',
@@ -166,10 +185,10 @@
   },
   "settings": [
     {
-      "type":"checkbox",
-      "id":"full_width_content",
-      "label":"t:sections.product.settings.full_width_content.label",
-      "default":false
+      "type": "checkbox",
+      "id": "full_width_content",
+      "label": "t:sections.product.settings.full_width_content.label",
+      "default": false
     },
     {
       "type": "checkbox",
@@ -220,26 +239,29 @@
       "limit": 2
     },
     {
-        "type": "select",
-        "id": "bundle_grid_image_size",
-        "label": "t:global.grid_image_size.label",
-        "default": "square",
-        "options": [
-          {
-            "value": "auto",
-            "label": "t:global.grid_image_size.options.auto.label"
-          }, {
-            "value": "landscape",
-            "label": "t:global.grid_image_size.options.landscape.label"
-          }, {
-            "value": "portrait",
-            "label": "t:global.grid_image_size.options.portrait.label"
-          }, {
-            "value": "square",
-            "label": "t:global.grid_image_size.options.square.label"
-          }
-        ]
-      },
+      "type": "select",
+      "id": "bundle_grid_image_size",
+      "label": "t:global.grid_image_size.label",
+      "default": "square",
+      "options": [
+        {
+          "value": "auto",
+          "label": "t:global.grid_image_size.options.auto.label"
+        },
+        {
+          "value": "landscape",
+          "label": "t:global.grid_image_size.options.landscape.label"
+        },
+        {
+          "value": "portrait",
+          "label": "t:global.grid_image_size.options.portrait.label"
+        },
+        {
+          "value": "square",
+          "label": "t:global.grid_image_size.options.square.label"
+        }
+      ]
+    },
     {
       "type": "header",
       "content": "t:global.general_labels.colors"
@@ -909,10 +931,10 @@
       ]
     },
     {
-      "type":"information_content",
-      "name":"t:global.product_block.information_content.name",
-      "limit":1,
-      "settings":[
+      "type": "information_content",
+      "name": "t:global.product_block.information_content.name",
+      "limit": 1,
+      "settings": [
         {
           "type": "text",
           "id": "heading",
@@ -922,15 +944,15 @@
           "type": "select",
           "id": "type",
           "label": "t:global.product_block.information_content.settings.type.label",
-          "default":"drawer",
-          "options":[
+          "default": "drawer",
+          "options": [
             {
-              "label":"t:global.product_block.information_content.settings.type.options.drawer",
-              "value":"drawer"
+              "label": "t:global.product_block.information_content.settings.type.options.drawer",
+              "value": "drawer"
             },
             {
-              "label":"t:global.general_labels.link",
-              "value":"link"
+              "label": "t:global.general_labels.link",
+              "value": "link"
             }
           ]
         },
