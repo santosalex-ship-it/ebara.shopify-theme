@@ -66,12 +66,15 @@
   {% comment %} {% if section.settings.enable_account and shop.customer_accounts_enabled %} {% endcomment %}
 
   {% if section.settings.enable_account %}
-    <li class="header-icons d-none d-lg-block header-icons-account">
+    <li class="header-icons header-icons-account">
       <a
         class="header-icons-link account"
         href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"
         aria-label="account"
-        {% unless section.settings.account_type == 'page' or request.page_type contains 'customers' %} onClick=toggleAccountPopup(event,'{{- accountPageType -}}'){% endunless %}
+
+        {% unless section.settings.account_type == 'page' or request.page_type contains 'customers' %}
+          onClick=toggleAccountPopup(event,'{{- accountPageType -}}')
+        {% endunless %}
       >
        
         {% if section.settings.header_icon_account != blank %}
@@ -93,7 +96,7 @@
               "
               style="height: {{ header_icon_account_height }}px; width: auto;"
             >
-          <div>
+          </div>
         {% else %}
           Account
         {% endif %}

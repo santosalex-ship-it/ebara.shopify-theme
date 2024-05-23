@@ -1,4 +1,8 @@
-<a href="{{ section.settings.logo_right_link }}" class="logo_right" aria-label="{{ section.settings.logo_right_text }}">
+<a
+  href="{{ section.settings.logo_right_link }}"
+  class="logo_right customer-logo"
+  aria-label="{{ section.settings.logo_right_text }}"
+>
   {% if section.settings.logo_right != blank %}
     {%- assign logo_right_height = section.settings.logo_right_width -%}
     <img

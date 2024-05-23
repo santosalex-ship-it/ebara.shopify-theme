@@ -179,6 +179,10 @@
 
           echo '</div>'
 
+          echo '<div class="header-logo-right-mobile" style="display:none">'
+          render 'header-logo-right', section: section
+          echo '</div>'
+
           echo '<div class="header-block-right">'
 
           echo '<div class="header-options">'
@@ -204,7 +208,9 @@
             render 'header-icons', section: section
           endif
 
+          echo '<div class="header-logo-right-desktop">'
           render 'header-logo-right', section: section
+          echo '</div>'
 
           echo '</div>'
 
@@ -246,14 +252,6 @@
         {
           "value": "logo_with_search_bar",
           "label": "t:sections.header.settings.header_style.options.logo_with_search_bar.label"
-        },
-        {
-          "value": "logo_with_inline_menu",
-          "label": "t:sections.header.settings.header_style.options.logo_with_inline_menu.label"
-        },
-        {
-          "value": "logo_with_humburger_menu",
-          "label": "t:sections.header.settings.header_style.options.logo_with_humburger_menu.label"
         }
       ]
     },
@@ -294,88 +292,8 @@
 
     {
       "type": "header",
-      "content": "Logo Esquerda"
+      "content": "Left logo"
     },
-    {
-      "type": "image_picker",
-      "id": "logo",
-      "label": "t:sections.header.settings.logo.label"
-    },
-    {
-      "type": "range",
-      "id": "logo_width",
-      "min": 10,
-      "max": 100,
-      "step": 2,
-      "unit": "px",
-      "label": "t:sections.header.settings.logo_width.label",
-      "default": 38
-    },
-
-    {
-      "type": "header",
-      "content": "Logo Central"
-    },
-    {
-      "type": "text",
-      "id": "logo_center_text",
-      "default": "Title",
-      "label": "Alt text"
-    },
-    {
-      "type": "url",
-      "label": "Link",
-      "id": "logo_center_link",
-      "default": "/"
-    },
-    {
-      "type": "image_picker",
-      "id": "logo_center",
-      "label": "t:sections.header.settings.logo.label"
-    },
-    {
-      "type": "range",
-      "id": "logo_center_width",
-      "min": 10,
-      "max": 100,
-      "step": 2,
-      "unit": "px",
-      "label": "t:sections.header.settings.logo_width.label",
-      "default": 38
-    },
-
-    {
-      "type": "header",
-      "content": "Logo Direita"
-    },
-    {
-      "type": "text",
-      "id": "logo_right_text",
-      "default": "Title",
-      "label": "Alt text"
-    },
-    {
-      "type": "url",
-      "label": "Link",
-      "id": "logo_right_link",
-      "default": "/"
-    },
-    {
-      "type": "image_picker",
-      "id": "logo_right",
-      "label": "t:sections.header.settings.logo.label"
-    },
-    {
-      "type": "range",
-      "id": "logo_right_width",
-      "min": 10,
-      "max": 100,
-      "step": 2,
-      "unit": "px",
-      "label": "t:sections.header.settings.logo_width.label",
-      "default": 38
-    },
-
     {
       "type": "select",
       "id": "logo_alignment",
@@ -385,13 +303,89 @@
         {
           "value": "left",
           "label": "t:sections.header.settings.logo_alignment.options.left.label"
-        },
-        {
-          "value": "center",
-          "label": "t:sections.header.settings.logo_alignment.options.center.label"
         }
       ]
     },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo image"
+    },
+    {
+      "type": "range",
+      "id": "logo_width",
+      "min": 10,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Logo height",
+      "default": 34
+    },
+
+    {
+      "type": "header",
+      "content": "Center logo"
+    },
+    {
+      "type": "text",
+      "id": "logo_center_text",
+      "default": "Title",
+      "label": "Logo alt text"
+    },
+    {
+      "type": "url",
+      "label": "Logo link",
+      "id": "logo_center_link",
+      "default": "/"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_center",
+      "label": "Logo image"
+    },
+    {
+      "type": "range",
+      "id": "logo_center_width",
+      "min": 10,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Logo height",
+      "default": 34
+    },
+
+    {
+      "type": "header",
+      "content": "Right logo"
+    },
+    {
+      "type": "text",
+      "id": "logo_right_text",
+      "default": "Title",
+      "label": "Logo alt text"
+    },
+    {
+      "type": "url",
+      "label": "Logo link",
+      "id": "logo_right_link",
+      "default": "/"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo_right",
+      "label": "Logo image"
+    },
+    {
+      "type": "range",
+      "id": "logo_right_width",
+      "min": 10,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "label": "Logo Height",
+      "default": 34
+    },
+
     {
       "type": "header",
       "content": "t:sections.header.settings.navigation_header.content"
@@ -595,7 +589,7 @@
       "step": 2,
       "unit": "px",
       "label": "t:sections.header.settings.logo_width.label",
-      "default": 38
+      "default": 30
     },
 
     {
@@ -634,7 +628,7 @@
       "step": 2,
       "unit": "px",
       "label": "t:sections.header.settings.logo_width.label",
-      "default": 38
+      "default": 30
     },
 
     {
@@ -673,7 +667,7 @@
       "step": 2,
       "unit": "px",
       "label": "t:sections.header.settings.logo_width.label",
-      "default": 38
+      "default": 30
     },
 
     {

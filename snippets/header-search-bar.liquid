@@ -30,7 +30,9 @@
           <path d="M7.17765 0C3.22472 0 0 3.22423 0 7.17749C0 11.1308 3.2243 14.3549 7.17765 14.3549C8.82063 14.3549 10.3358 13.7992 11.5478 12.8646L14.4119 15.7286C14.7737 16.0905 15.3672 16.0905 15.7286 15.7286C16.0905 15.3668 16.0905 14.7808 15.7286 14.419L12.8571 11.555C13.7937 10.3425 14.3549 8.82247 14.3549 7.17749C14.3549 3.22464 11.131 0 7.17765 0ZM7.17765 1.85216C10.1294 1.85216 12.5027 4.22535 12.5027 7.17707C12.5027 10.1288 10.1294 12.502 7.17765 12.502C4.22587 12.502 1.85262 10.1288 1.85262 7.17707C1.85262 4.22535 4.22587 1.85216 7.17765 1.85216Z" fill="currentColor"/>
         </svg>
       </button>
-      <label for="header-search{%- if barStatus -%}-bar{%- endif -%}-{{ section.id }}" class="hidden">{{ 'general.search.search' | t }}</label>
+      <label for="header-search{%- if barStatus -%}-bar{%- endif -%}-{{ section.id }}" class="hidden">
+        {{- 'general.search.search' | t -}}
+      </label>
       <input
         id="header-search{%- if barStatus -%}-bar{%- endif -%}-{{ section.id }}"
         class="search__input form-control"
@@ -64,13 +66,13 @@
   .predective-search-box {
     --buttonRadius: 6px;
     {% comment %} border-radius: 50px; {% endcomment %}
-    padding: 0 6px 0 20px;
+    padding: 0 6px 0 10px;
   }
   .predective-search-box input {
     border: 0;
     padding: 0;
     color: var(--searchTextColor);
-    min-height: 45px;
+    min-height: 38px;
   }
   .search__button {
     white-space: nowrap;

@@ -1,4 +1,4 @@
-<a href="{{ routes.root_url }}" class="logo h6" aria-label="{{ shop.name }}">
+<a href="{{ routes.root_url }}" class="logo h6 customer-logo" aria-label="{{ shop.name }}">
   {% if section.settings.logo != blank %}
     {%- assign logo_alt = section.settings.logo.alt | default: shop.name | escape -%}
     {%- assign logo_height = section.settings.logo_width -%}
