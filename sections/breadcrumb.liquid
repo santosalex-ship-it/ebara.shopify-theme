@@ -4,8 +4,20 @@
 %}
 <div class="scheme-{{ Colorscheme}} section-padding{% if section.settings.enable_gradient %} gradiant{% endif %}">
   <div class="container">
+    <div>
+      <script>
+        function goBackPdp() {
+          if (document.referrer !== '') {
+            window.history.back();
+          } else {
+            window.location.href = '/';
+          }
+        }
+      </script>
+    </div>
     <nav class="breadcrumb-nav">
       <ul class="list-inline breadcrumb-list">
+        <span class="pdp-back-button" onclick="goBackPdp()">Voltar</span>
         <li class="breadcrumb-item">
           <a href="{{ routes.root_url }}" title="{{ 'general.home' | t}}" class="unstyled-link breadcrumb-link">
             {{ 'Home' }}
@@ -109,23 +121,25 @@
       "content": "t:global.general_labels.general"
     },
     {
-        "type": "select",
-        "id": "section_visibility",
-        "label": "t:global.section_visibility.label",
-        "default": "always",
-        "options": [
-          {
-            "label": "t:global.section_visibility.options.always.label",
-            "value": "always"
-          }, {
-            "label": "t:global.section_visibility.options.small.label",
-            "value": "small"
-          }, {
-            "label": "t:global.section_visibility.options.large.label",
-            "value": "large"
-          }
-        ]
-      },
+      "type": "select",
+      "id": "section_visibility",
+      "label": "t:global.section_visibility.label",
+      "default": "always",
+      "options": [
+        {
+          "label": "t:global.section_visibility.options.always.label",
+          "value": "always"
+        },
+        {
+          "label": "t:global.section_visibility.options.small.label",
+          "value": "small"
+        },
+        {
+          "label": "t:global.section_visibility.options.large.label",
+          "value": "large"
+        }
+      ]
+    },
     {
       "type": "header",
       "content": "t:global.general_labels.colors"
