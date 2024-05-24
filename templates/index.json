@@ -396,7 +396,7 @@
             "icon_link_11": "",
             "icon_text_12": "Add text here",
             "icon_link_12": "",
-            "heading_color": "#000000",
+            "heading_color": "#2056AE",
             "icon_background_color": "#ffffff",
             "icon_background_hover": "#eeeeee",
             "text_color": "#000000",
@@ -500,17 +500,17 @@
             "content_alignment": "center",
             "content_position": "center",
             "container_bg": "#f0f0f3",
-            "heading_color": "#0b0e0d",
+            "heading_color": "#2056AE",
             "text_color": "#0b0e0d",
             "highlight_color": "#000000",
             "card_border_color": "#000000",
-            "button_bg": "#000000",
+            "button_bg": "#2056AE",
             "btn_shadow_color": "#575757",
             "button_bg_hover": "#ffffff",
             "link_color": "#ffffff",
-            "link_color_hover": "#0b0e0d",
-            "border_color": "#000000",
-            "border_color_hover": "#000000"
+            "link_color_hover": "#2056AE",
+            "border_color": "#2056AE",
+            "border_color_hover": "#2056AE"
           }
         },
         "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-2": {
@@ -531,17 +531,17 @@
             "content_alignment": "center",
             "content_position": "center",
             "container_bg": "#ffffff",
-            "heading_color": "#0b0e0d",
+            "heading_color": "#2056AE",
             "text_color": "#0b0e0d",
             "highlight_color": "#000000",
             "card_border_color": "#000000",
-            "button_bg": "#000000",
+            "button_bg": "#2056AE",
             "btn_shadow_color": "#575757",
             "button_bg_hover": "#ffffff",
             "link_color": "#ffffff",
-            "link_color_hover": "#0b0e0d",
-            "border_color": "#000000",
-            "border_color_hover": "#000000"
+            "link_color_hover": "#2056AE",
+            "border_color": "#2056AE",
+            "border_color_hover": "#2056AE"
           }
         },
         "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-3": {
@@ -562,17 +562,17 @@
             "content_alignment": "center",
             "content_position": "center",
             "container_bg": "#e1e1e1",
-            "heading_color": "#0b0e0d",
+            "heading_color": "#2056AE",
             "text_color": "#0b0e0d",
             "highlight_color": "#000000",
             "card_border_color": "#000000",
-            "button_bg": "#000000",
+            "button_bg": "#2056AE",
             "btn_shadow_color": "#575757",
             "button_bg_hover": "#ffffff",
             "link_color": "#ffffff",
-            "link_color_hover": "#0b0e0d",
-            "border_color": "#000000",
-            "border_color_hover": "#000000"
+            "link_color_hover": "#2056AE",
+            "border_color": "#2056AE",
+            "border_color_hover": "#2056AE"
           }
         }
       },

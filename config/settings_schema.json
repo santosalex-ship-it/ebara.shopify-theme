@@ -36,7 +36,7 @@
             "type": "color",
             "id": "heading",
             "label": "t:settings_schema.colors.settings.color_schemes.definition.heading",
-            "default": "#121212"
+            "default": "#2056AE"
           },
           {
             "type": "color",
@@ -60,7 +60,7 @@
             "type": "color",
             "id": "highlight_text_color",
             "label": "t:settings_schema.colors.settings.color_schemes.definition.highlight_text_color",
-            "default": "#000000"
+            "default": "#2056AE"
           },
           {
             "type": "color",
@@ -308,7 +308,7 @@
         "default": "#FFFFFF",
         "label": "t:settings_schema.colors.settings.search_bg_color"
       },
-      { "type": "color", "id": "search_border_color", "default": "#000000", "label": "Search border" },
+      { "type": "color", "id": "search_border_color", "default": "#2056AE", "label": "Search border" },
       { "type": "header", "content": "t:settings_schema.colors.settings.transparent_header" },
       {
         "type": "color",
@@ -1356,12 +1356,12 @@
       {
         "type": "range",
         "id": "logo_width",
-        "min": 100,
-        "max": 300,
-        "step": 10,
+        "min": 10,
+        "max": 100,
+        "step": 2,
         "unit": "px",
         "label": "t:settings_schema.gift_card.settings.logo_width",
-        "default": 100
+        "default": 34
       },
       {
         "type": "select",

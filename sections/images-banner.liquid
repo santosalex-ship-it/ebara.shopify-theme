@@ -8,34 +8,34 @@
     <div class="images-banner-wrapper" data-banner-wrapper>
       <div class="images-banner-images-block">
         {% for block in section.blocks %}
-            {% if block.settings.heading != blank or block.settings.description != blank %}
-              <div
-                id="images-banner-img-item-{{ block.id }}"
-                class="images-banner-img-item {% if forloop.index == 1 %}active{% endif %}"
-                data-block-id="{{ block.id }}"
-                data-banner-image
-                {{ block.shopify_attributes }}
-              >
-                <div class="images-banner-img">
-                  {% liquid
-                    if block.settings.image != blank
-                      render 'lazy-image', image: block.settings.image
-                    else
-                      capture placeholderIndex
-                        cycle cycleGroup: '1', '2', '3'
-                      endcapture
-                      echo 'hero-apparel-' | append: placeholderIndex | placeholder_svg_tag: 'placeholder-svg'
-                    endif
-                  %}
-                </div>
-                {% if section.settings.enable_shape and block.settings.image != blank %}
-                  <div
-                    class="images-banner-shape {{ section.settings.shape_pattern }}"
-                    style="--bg-image: url({{ block.settings.image | img_url:'master' }})"
-                  ></div>
-                {% endif %}
+          {% if block.settings.heading != blank or block.settings.description != blank %}
+            <div
+              id="images-banner-img-item-{{ block.id }}"
+              class="images-banner-img-item {% if forloop.index == 1 %}active{% endif %}"
+              data-block-id="{{ block.id }}"
+              data-banner-image
+              {{ block.shopify_attributes }}
+            >
+              <div class="images-banner-img">
+                {% liquid
+                  if block.settings.image != blank
+                    render 'lazy-image', image: block.settings.image
+                  else
+                    capture placeholderIndex
+                      cycle cycleGroup: '1', '2', '3'
+                    endcapture
+                    echo 'hero-apparel-' | append: placeholderIndex | placeholder_svg_tag: 'placeholder-svg'
+                  endif
+                %}
               </div>
-            {% endif %}
+              {% if section.settings.enable_shape and block.settings.image != blank %}
+                <div
+                  class="images-banner-shape {{ section.settings.shape_pattern }}"
+                  style="--bg-image: url({{ block.settings.image | img_url:'master' }})"
+                ></div>
+              {% endif %}
+            </div>
+          {% endif %}
         {% endfor %}
       </div>
       <div class="images-banner-content-block">
@@ -248,7 +248,7 @@
     {
       "type": "color",
       "id": "heading_color",
-      "default": "#000000",
+      "default": "#2056AE",
       "label": "t:sections.images-banner.settings.heading_color.label"
     },
     {
