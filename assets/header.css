@@ -68,10 +68,20 @@ header + .announcement-bar {
   color: var(--headerColor);
 }
 
-.logo_center,
+.dark-mode-toggle {
+  display: none !important;
+}
+
+.logo,
 .logo-center,
 .logo_right {
   display: inline-flex;
+}
+
+.logo img,
+.logo-center img,
+.logo_right img {
+  display: flex;
 }
 
 .logo img {
@@ -81,6 +91,12 @@ header + .announcement-bar {
 .no-fit,
 .no-fit img {
   object-fit: unset !important;
+}
+
+.header-logo-right-desktop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .logo-alternate-text {
