@@ -159,7 +159,7 @@
           endif
         %}
         <div class="footer-copyright-text">
-          Copyright &copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url }}, {{ powered_by_link -}}
+          Copyright &copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url }}
         </div>
         {% render 'localization-form', section: section, position: 'footer-main' %}
         {% if followStatus or section.settings.payment_enable %}
@@ -531,7 +531,7 @@
         {
           "type": "text",
           "id": "heading",
-          "default": "Quick links",
+          "default": "Links rápidos",
           "label": "t:global.general_labels.heading"
         },
         {
@@ -551,25 +551,25 @@
         {
           "type": "text",
           "id": "heading",
-          "default": "Contact",
+          "default": "Fale Conosco",
           "label": "t:global.general_labels.heading"
         },
         {
           "type": "richtext",
           "id": "store_info",
-          "default": "<p>Info</p>",
+          "default": "<p>Em caso de dúvida entre em contato através do nosso e-mail.</p>",
           "label": "t:global.general_labels.description"
         },
         {
           "type": "text",
           "id": "contact_no",
-          "default": "Contact no.",
+          "default": "(19) 3641-9145",
           "label": "t:sections.footer.blocks.contact.settings.contact_no.label"
         },
         {
           "type": "text",
           "id": "mail_id",
-          "default": "Email",
+          "default": "asv.ebas@ebara.com",
           "label": "t:sections.footer.blocks.contact.settings.email.label"
         }
       ]
@@ -627,7 +627,6 @@
         }
       ]
     }
-   
   ],
   "default": {
     "blocks": [

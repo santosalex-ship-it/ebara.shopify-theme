@@ -1,1 +1,93 @@
-{"name":"t:sections.header.name","type":"header","sections":{"announcement":{"type":"announcement-bar","blocks":{"announcement_PazGUP":{"type":"announcement","settings":{"announcement_text":"Announcement text","enable":false,"toggle_button":"","subheading":"","heading":"","content_description":"","text_style":"text-center","button_label":"","button_link":"","button_size":"large"}}},"block_order":["announcement_PazGUP"],"settings":{"home_page_only":false,"auto_rotate":false,"change_slides_speed":5,"image_style":"adapt","show_contact_info":true,"link_with_information_drawer":false,"contact_text":"","enable_language_selector":true,"enable_currency_selector":true,"bg_style":"solid","background":"#e5e5e5","background_gradient":"linear-gradient(264deg, rgba(184, 53, 246, 1), rgba(130, 86, 255, 1) 100%)","fontcolor":"#000000","toggle_bg":"#ffffff","toggle_color":"#000000","link_color":"#000000","link_hover_color":"#a3a3a3","background_right":"rgba(0,0,0,0)","fontcolor2":"#000000","drawer_background":"","drawer_text_color":"","link_color2":"#ffffff","link_hover_color2":"#a3a3a3","color_scheme":"","enable_gradient":false}},"header":{"type":"header","settings":{"header_style":"logo_with_search_bar","enable_sticky_header":true,"transparent_header":false,"header_shadow":false,"sticky_header_type":"on_scroll","logo_width":180,"logo_alignment":"left","menu":"main-menu","category_heading":"Shop All Categories","category_menu":"","menu_type":"dropdown","menu_items_alignment":"left","menu_font":"heading","menu_font_bold":true,"sub_menu_font":"body","menu_font_size":"regular","submenu_font_size":"regular","enable_account":true,"enable_cart":true,"cart_icon_options":"both","enable_cart_border":true,"enable_cart_rounded":false,"account_type":"dropdown","enable_search":true,"enable_header_shape":false,"select_shape":"shape1","svg_color":"","svg_stroke":""}}},"order":["announcement","header"]}
+{
+    "name": "t:sections.header.name",
+    "type": "header",
+    "sections": {
+        "announcement": {
+            "type": "announcement-bar",
+            "blocks": {
+                "announcement_PazGUP": {
+                    "type": "announcement",
+                    "settings": {
+                        "announcement_text": "Announcement text",
+                        "enable": false,
+                        "toggle_button": "",
+                        "subheading": "",
+                        "heading": "",
+                        "content_description": "",
+                        "text_style": "text-center",
+                        "button_label": "",
+                        "button_link": "",
+                        "button_size": "large"
+                    }
+                }
+            },
+            "block_order": [
+                "announcement_PazGUP"
+            ],
+            "settings": {
+                "home_page_only": false,
+                "auto_rotate": false,
+                "change_slides_speed": 5,
+                "image_style": "adapt",
+                "show_contact_info": true,
+                "link_with_information_drawer": false,
+                "contact_text": "",
+                "enable_language_selector": true,
+                "enable_currency_selector": true,
+                "bg_style": "solid",
+                "background": "#e5e5e5",
+                "background_gradient": "linear-gradient(264deg, rgba(184, 53, 246, 1), rgba(130, 86, 255, 1) 100%)",
+                "fontcolor": "#000000",
+                "toggle_bg": "#ffffff",
+                "toggle_color": "#000000",
+                "link_color": "#000000",
+                "link_hover_color": "#a3a3a3",
+                "background_right": "rgba(0,0,0,0)",
+                "fontcolor2": "#000000",
+                "drawer_background": "",
+                "drawer_text_color": "",
+                "link_color2": "#ffffff",
+                "link_hover_color2": "#a3a3a3",
+                "color_scheme": "",
+                "enable_gradient": false
+            }
+        },
+        "header": {
+            "type": "header",
+            "settings": {
+                "header_style": "logo_with_search_bar",
+                "enable_sticky_header": true,
+                "transparent_header": false,
+                "header_shadow": false,
+                "sticky_header_type": "on_scroll",
+                "logo_width": 180,
+                "logo_alignment": "left",
+                "menu": "main-menu",
+                "category_heading": "Shop All Categories",
+                "category_menu": "",
+                "menu_type": "dropdown",
+                "menu_items_alignment": "left",
+                "menu_font": "heading",
+                "menu_font_bold": true,
+                "sub_menu_font": "body",
+                "menu_font_size": "regular",
+                "submenu_font_size": "regular",
+                "enable_account": true,
+                "enable_cart": true,
+                "cart_icon_options": "both",
+                "enable_cart_border": true,
+                "enable_cart_rounded": false,
+                "account_type": "dropdown",
+                "enable_search": true,
+                "enable_header_shape": false,
+                "select_shape": "shape1",
+                "svg_color": "",
+                "svg_stroke": ""
+            }
+        }
+    },
+    "order": [
+        "announcement",
+        "header"
+    ]
+}
