@@ -458,9 +458,11 @@ img {
         opacity: 0;
         transform: scale(0);
     }
+
     50% {
         transform: scale(1.1);
     }
+
     100% {
         transform: scale(1);
     }
@@ -713,6 +715,7 @@ img {
         visibility: hidden;
         transform: translateY(10%);
     }
+
     100% {
         opacity: 1;
         visibility: visible;
@@ -933,7 +936,7 @@ button.button-shadow+.shopify-payment-button button:hover {
 
 .newsletter-box.small-shadow-enabled,
 .footer .social-icons .small-shadow-enabled {
-    box-shadow: 3px 3px var(--footerShadowColor, #ddd)!important;
+    box-shadow: 3px 3px var(--footerShadowColor, #ddd) !important;
 }
 
 .footer .social-icons .small-shadow-enabled:hover {
@@ -2275,7 +2278,8 @@ shopify-payment-terms {
 
 /* social icons csss start */
 
-.social-icons-list {
+.social-icons-list,
+.trust-seals-list {
     display: inline-flex;
     align-items: center;
     flex-wrap: wrap;
@@ -2313,6 +2317,15 @@ shopify-payment-terms {
 
 .footer .social-icons-link {
     border-color: var(--footerTextcolor);
+}
+
+.footer-block-image {
+    max-width: 155px;
+    margin-top: 15px;
+}
+
+.footer-block-image img {
+    max-width: 100%;
 }
 
 
@@ -2815,7 +2828,7 @@ body.hamburger-open main#MainContent {
 
 .scroll-shadow-enabled {
     border: 2px solid var(--backToTopColor);
-    box-shadow: 2px 3px var(--backToTopColor)!important;
+    box-shadow: 2px 3px var(--backToTopColor) !important;
 }
 
 .scroll-top.pos-right {
@@ -3111,6 +3124,7 @@ body.hamburger-open main#MainContent {
     0% {
         box-shadow: 0 0 1px 0px rgb(var(--textColor), .5);
     }
+
     100% {
         box-shadow: 0 0 1px 10px rgb(var(--textColor), 0);
     }
@@ -3485,6 +3499,7 @@ body.hamburger-open main#MainContent {
         transform: translate(0);
         visibility: visible;
     }
+
     100% {
         transform: translate(-100%);
     }
@@ -3518,35 +3533,43 @@ body.hamburger-open main#MainContent {
         min-width: 175px;
         min-height: 56px;
     }
+
     .button.medium-btn,
     button.shopify-payment-button__button {
         min-width: 145px;
         min-height: 50px;
     }
+
     .button.extra-large-btn {
         font-size: 18px;
         min-width: 200px;
         min-height: 60px;
     }
+
     .product-grid-wrapper {
         margin: 0 -10px;
         /* margin: 0 calc(var(--desktopProductGap) * -1); */
     }
+
     .product-grid-box {
         width: 33.333%;
         flex: 0 0 33.333%;
         padding: 0 10px;
         /* padding: 0 var(--desktopProductGap); */
     }
+
     .popup-dialog.medium {
         max-width: 740px;
     }
+
     .popup-dialog.large {
         max-width: 1140px;
     }
+
     .product-content-wrapper {
         padding-left: 10px;
     }
+
     .featured-product-main .product-content-wrapper {
         padding-left: 25px;
     }
@@ -3556,26 +3579,32 @@ body.hamburger-open main#MainContent {
     .flickity-button:hover {
         box-shadow: 0 2px 16px #0000001f;
     }
+
     .custom-navigation-button.previous:hover .custom-navigation-button-icon .bar {
         opacity: 1;
         transform-origin: left center;
         transform: scaleY(1) translateX(0);
     }
+
     .custom-navigation-button.previous:hover .custom-navigation-button-icon .handle {
         transform: translateX(0);
     }
+
     .custom-navigation-button.next:hover .custom-navigation-button-icon .bar {
         opacity: 1;
         transform-origin: left center;
         transform: scaleY(1) translateX(0);
     }
+
     .custom-navigation-button.next:hover .custom-navigation-button-icon .handle {
         transform: translateX(0);
     }
+
     .button:hover {
         color: rgb(var(--buttonColorHover));
         border-color: rgb(var(--buttonBorderHover));
     }
+
     button.shopify-payment-button__button:hover,
     button.shopify-payment-button__button--hidden:hover,
     .secondary-button:hover,
@@ -3584,42 +3613,52 @@ body.hamburger-open main#MainContent {
         color: rgb(var(--alternateButtonColorHover));
         border-color: rgb(var(--alternateButtonBorderHover));
     }
+
     .button:hover:before {
         width: 100%;
     }
+
     .button-shadow:hover {
         box-shadow: none;
         transform: translate(3px, 3px);
     }
+
     .social-icons-link:hover {
         border-color: rgb(var(--linkColor));
     }
+
     .product-grid-box {
         width: 25%;
         flex: 0 0 25%;
     }
+
     .product-card-img:hover {
         box-shadow: 0px 0 20px 0 rgba(155, 166, 200, .2);
     }
+
     .product-second-img {
         display: block;
         opacity: 0;
         backface-visibility: hidden;
     }
+
     .product-card-img.on-hover-img:hover .product-second-img {
         opacity: 1;
         transform: scale(1.3);
     }
+
     .compare-add-button {
         transform: scale(0.5);
         opacity: 0;
         visibility: hidden;
     }
+
     .product-card:hover .compare-add-button {
         transform: translateX(0);
         opacity: 1;
         visibility: visible;
     }
+
     .product-quickview-hover .product-quickview-button {
         position: absolute;
         right: 0;
@@ -3634,55 +3673,70 @@ body.hamburger-open main#MainContent {
         margin-right: auto;
         padding-bottom: 15px;
     }
+
     .product-quickview-hover .product-quickview {
         transform: translateY(-20px);
         margin: 0;
     }
+
     .product-card.product-quickview-hover:hover .product-quickview-button {
         opacity: 1;
         visibility: visible;
     }
+
     .product-card.product-quickview-hover:hover .product-quickview {
         transform: translateY(0);
     }
+
     .product-gallery-img-wrapper {
         --thumbnail-width: 50px;
     }
+
     .product-gallery-img {
         flex: 0 0 calc(100% - var(--thumbnail-width) - 20px);
     }
+
     .product-card.product-background-enabled:hover {
         box-shadow: 2px 4px 8px #0000001c;
     }
+
     .complementary-product-item .product-card.product-background-enabled:hover {
         box-shadow: 0px 0px 4px #24283536;
     }
+
     .product-border-enabled.product-border-hover {
         border-color: transparent;
     }
+
     .product-border-enabled.product-border-hover:hover {
         border-color: rgb(var(--productBorder));
     }
+
     .product-card.product-border-enabled.product-border-hover:hover {
         border-radius: var(--productRadius);
     }
+
     .product-card.product-border-enabled.product-border-hover:hover .product-img {
         border-radius: var(--productRadius) var(--productRadius) 0 0;
     }
+
     .localization-form .custom-select-list li:hover {
         background: rgba(var(--alternateBackground), 0.2);
     }
+
     .product-card.product-quickview-hover .quick-view-icon {
         opacity: 0;
         visibility: hidden;
         transform: scale(.5);
         transition: 0.5s ease;
     }
+
     .product-card.product-quickview-hover:hover .quick-view-icon {
         opacity: 1;
         visibility: visible;
         transform: none;
     }
+
     .btn-hover-effect-glowing .button::before {
         content: '';
         background: linear-gradient(45deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #7a00ff, #ff00c8, #ff0000);
@@ -3699,10 +3753,12 @@ body.hamburger-open main#MainContent {
         transition: opacity .3s ease-in-out;
         border-radius: var(--buttonRadius);
     }
+
     .btn-hover-effect-glowing .button {
         overflow: visible;
         z-index: 1;
     }
+
     .btn-hover-effect-glowing .button:after {
         z-index: -1;
         content: "";
@@ -3715,20 +3771,25 @@ body.hamburger-open main#MainContent {
         border-radius: var(--buttonRadius);
         border: 1px solid rgb(var(--buttonBorder));
     }
+
     @keyframes glowing {
         0% {
             background-position: 0 0;
         }
+
         50% {
             background-position: 400% 0;
         }
+
         100% {
             background-position: 0 0;
         }
     }
+
     .btn-hover-effect-glowing .button:hover::before {
         opacity: 1;
     }
+
     .btn-hover-effect-glowing .button:hover:after {
         background: rgb(var(--buttonBackgroundHover));
         border-color: rgb(var(--buttonBorderHover));
@@ -3740,20 +3801,25 @@ body.hamburger-open main#MainContent {
         width: 20%;
         flex: 0 0 20%;
     }
+
     .product-grid-box.card-size-medium {
         width: 25%;
         flex: 0 0 25%;
     }
+
     .product-grid-box.card-size-large {
         width: 33.333%;
         flex: 0 0 33.333%;
     }
+
     .pdp-action-wrapper {
         max-width: 90%;
     }
+
     .product-gallery-img-wrapper {
         --thumbnail-width: 70px;
     }
+
     .compare-modal-results tr.product-info-column td {
         padding: 50px 30px;
     }
@@ -3769,6 +3835,7 @@ body.hamburger-open main#MainContent {
     .countdown-timer>div {
         min-width: 40px;
     }
+
     .compare-modal-results td {
         min-width: 19.5rem;
         max-width: 19.5rem;
@@ -3780,11 +3847,13 @@ body.hamburger-open main#MainContent {
         padding: 3px;
         min-width: 35px;
     }
+
     .compare-modal-results td {
         min-width: 15rem;
         max-width: 15rem;
         padding: 10px;
     }
+
     .compare-modal-results th {
         width: 200px;
     }
@@ -3794,15 +3863,19 @@ body.hamburger-open main#MainContent {
     .product-card-detail {
         padding: 10px 0px 10px;
     }
+
     .product-card.product-background-enabled .product-card-detail {
         padding: 10px 10px 20px;
     }
+
     .product-title {
         padding-bottom: 3px;
     }
+
     .vendor-name {
         padding: 2px 8px;
     }
+
     /* .color-option .variant-option {
         margin-bottom: 3px;
         width: 22px;
@@ -3815,31 +3888,38 @@ body.hamburger-open main#MainContent {
         font-size: var(--smallText);
         line-height: 12px;
     }
+
     .quickview-drawer-content-inner {
         position: unset;
         padding: 15px;
     }
+
     .quickview-popup-img .product-gallery-img-slider {
         display: flex;
         overflow: auto;
         scroll-snap-type: x mandatory;
     }
+
     .quickview-drawer-content .product-gallery-img-item {
         scroll-snap-align: center;
         scroll-snap-stop: always;
     }
+
     .age-verification.active,
     .newsletter-popup.active {
         align-items: center !important;
         justify-content: center !important;
     }
+
     .newsletter-popup .countdown-timer-wrapper .countdown-timer {
         justify-content: flex-start;
     }
+
     .countdown-timer>div {
         padding: 3px;
         min-width: 30px;
     }
+
     .button,
     button.shopify-payment-button__button,
     button.shopify-payment-button__button--hidden,
@@ -3847,15 +3927,19 @@ body.hamburger-open main#MainContent {
         font-size: 14px;
         min-width: 100px;
     }
+
     .compare-bucket-wrapper {
         flex-wrap: wrap;
     }
+
     .compare-basket {
         padding: 20px;
     }
+
     .product-compare-content h6 {
         padding-bottom: 10px;
     }
+
     #bucketContainer {
         width: 100%;
         margin: 0;
@@ -3863,58 +3947,74 @@ body.hamburger-open main#MainContent {
         overflow-x: auto;
         padding-top: 7px;
     }
+
     .compare-btn-container {
         width: 100%;
         text-align: center;
         margin-top: 20px;
     }
+
     .compare-product-item-empty {
         padding: 10px;
     }
+
     .compare-product-item {
         /* padding: 0; */
         flex: 0 0 90%;
     }
+
     .localization-form .custom-select-list {
         max-width: 320px;
         border-radius: 8px;
     }
+
     .localization-form .custom-select-list li {
         width: 90px;
     }
+
     .lowest-price-offer .count-timer .count {
         padding: 2px 6px;
         margin: 0 3px 0 0;
         min-width: 40px;
     }
+
     .lowest-price-offer {
         padding: 8px 10px;
     }
+
     .lowest-price-offer span {
         font-size: var(--smallText);
     }
+
     .product-gallery-img-wrapper {
         --thumbnail-width: 0;
     }
+
     .product-gallery-thumbnail-img {
         display: none;
     }
+
     .product-gallery-img {
         flex: 0 0 calc(100% - var(--thumbnail-width) - 0);
     }
+
     .compare-modal-results td {
         min-width: 10rem;
         max-width: 10rem;
     }
+
     .compare-modal-results th {
         width: 150px;
     }
+
     .product-grid-wrapper.stacked .product-grid-box {
         margin-bottom: 10px;
     }
+
     .section-bottom-button {
         padding-top: 20px;
     }
+
     .product-quickview {
         width: auto;
         min-height: 26px;
@@ -3924,36 +4024,45 @@ body.hamburger-open main#MainContent {
         padding-left: 14px;
         padding-right: 14px;
     }
+
     .product-quantity-inner.small-quantity .quantity-button {
         width: 30px;
         flex: 0 0 30px;
         height: 30px;
     }
+
     .product-quantity-inner.small-quantity .quantity-input {
         height: 30px;
         min-width: 36px;
         width: 36px;
         min-height: auto;
     }
+
     .page-banner-content-box {
         padding: 30px 0 0;
     }
+
     .product-card .product-price {
         margin-bottom: 2px;
     }
+
     .compare-modal-results table {
         width: 620px;
     }
+
     .quick-view-icon.product-quickview {
         width: 28px;
         height: 28px;
     }
+
     .quick-view-icon svg {
         width: 15px;
     }
+
     .button-shadow {
         box-shadow: 3px 4px 0 var(--buttonShadow, #222);
     }
+
     .secondary-button.button-shadow {
         box-shadow: 3px 4px 0 var(--secondaryButtonShadow, #747474);
     }
@@ -3963,12 +4072,15 @@ body.hamburger-open main#MainContent {
     .pdp-action-wrapper {
         grid-template-columns: 1fr;
     }
+
     .localization-form .custom-select-content {
         max-width: 290px;
     }
+
     section:not(.slideshow-section, .featured-product-section, .product-section, .featured-products-section, .featured-collection-section, .spotlight-section, .product-section, .multi-boxes-section) .flickity-prev-next-button.next {
         right: -5px;
     }
+
     section:not(.slideshow-section, .featured-product-section, .product-section, .featured-products-section, .featured-collection-section, .spotlight-section, .product-section, .multi-boxes-section) .flickity-prev-next-button.previous {
         left: -5px;
     }
@@ -3981,6 +4093,7 @@ body.hamburger-open main#MainContent {
     0% {
         transform: translate3d(0, 0, 0) rotateX(0) rotateY(0);
     }
+
     100% {
         transform: translate3d(25px, 105vh, 0) rotateX(360deg) rotateY(180deg);
     }
@@ -3990,6 +4103,7 @@ body.hamburger-open main#MainContent {
     0% {
         transform: translate3d(0, 0, 0) rotateX(0) rotateY(0);
     }
+
     100% {
         transform: translate3d(100px, 105vh, 0) rotateX(100deg) rotateY(360deg);
     }
@@ -3999,6 +4113,7 @@ body.hamburger-open main#MainContent {
     0% {
         transform: translate3d(0, 0, 0) rotateX(0) rotateY(0);
     }
+
     100% {
         transform: translate3d(-50px, 105vh, 0) rotateX(10deg) rotateY(250deg);
     }
@@ -4064,6 +4179,7 @@ body.hamburger-open main#MainContent {
     0% {
         stroke-dashoffset: 1100;
     }
+
     100% {
         stroke-dashoffset: 0;
     }
