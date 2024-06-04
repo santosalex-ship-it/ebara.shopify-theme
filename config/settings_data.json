@@ -4,8 +4,8 @@
     "header_text": "#ffffff",
     "header_text_hover": "#e7e7e7",
     "secondary_background_header": "#ffffff",
-    "secondary_header_text": "#000000",
-    "secondary_header_text_hover": "#5c5c5c",
+    "secondary_header_text": "#004290",
+    "secondary_header_text_hover": "#004290",
     "header_icon": "#000000",
     "header_cart_count_bg": "#5c5c5c",
     "search_input_color": "#1e2832",
@@ -232,7 +232,7 @@
       "primary": {
         "settings": {
           "background": "#ffffff",
-          "alternate_background": "#f1f1f1",
+          "alternate_background": "#f8f8f8",
           "background_gradient": "",
           "heading": "#2056AE",
           "highlight_color": "#ffca10",
@@ -476,7 +476,7 @@
         "primary": {
           "settings": {
             "background": "#ffffff",
-            "alternate_background": "#f1f1f1",
+            "alternate_background": "#f8f8f8",
             "background_gradient": "",
             "heading": "#2056AE",
             "highlight_color": "#ffca10",
