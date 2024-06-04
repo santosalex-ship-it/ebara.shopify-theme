@@ -60,7 +60,7 @@
                 "transparent_header": false,
                 "header_shadow": false,
                 "sticky_header_type": "on_scroll",
-                "logo_width": 100,
+                "logo_width": 44,
                 "logo_alignment": "left",
                 "menu": "main-menu",
                 "category_heading": "Shop All Categories",

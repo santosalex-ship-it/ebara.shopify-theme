@@ -6,7 +6,7 @@
     "secondary_background_header": "#ffffff",
     "secondary_header_text": "#000000",
     "secondary_header_text_hover": "#5c5c5c",
-    "header_icon": "#ffffff",
+    "header_icon": "#000000",
     "header_cart_count_bg": "#5c5c5c",
     "search_input_color": "#1e2832",
     "background_footer": "#f8f8f8",
