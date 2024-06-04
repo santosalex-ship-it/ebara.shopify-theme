@@ -145,9 +145,6 @@
         {% endif %}
 
         {% if section.settings.cart_icon_options == 'both' %}
-          <span class="cart-total-price {% if cart.item_count == 0 %} hidden{% endif %}" data-header-cart-total>
-            {{ cart.items_subtotal_price | money }}
-          </span>
           <span class="cart-count{% if cart.item_count == 0 %} hidden{% endif %}" data-header-cart-count>
             {%- if cart.item_count < 100 and cart.item_count > 0 %}{{ cart.item_count }}{% endif -%}
           </span>

@@ -9,7 +9,7 @@
 >
   <div class="cart-drawer-content-header">
     <h3 class="cart-drawer-heading">
-      Cart
+      Carrinho
       {% if cart.item_count > 0 %}
         <span data-cart-item-count>{{ 'sections.cart.items' | t: count: cart.item_count }}</span>
       {% endif %}
@@ -292,7 +292,7 @@
           </svg>
         </span>
         <div class="empty-card-content">
-          <h2 class="empty-card-heading">{{ 'Your cart is empty' }}</h2>
+          <h2 class="empty-card-heading">{{ 'Seu carrinho está vazio' }}</h2>
           <p class="empty-card-desc">{{ 'sections.cart.empty_description' | t }}</p>
           <a
             href="{{ routes.all_products_collection_url }}"
