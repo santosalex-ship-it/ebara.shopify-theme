@@ -1,4 +1,7 @@
-<a href="{{ routes.root_url }}" class="logo h6 customer-logo" aria-label="{{ shop.name }}">
+<a
+  href="{{ routes.root_url }}"
+  class="logo h6 customer-logo"
+  aria-label="{{ shop.name }}">
   {% if section.settings.logo != blank %}
     {%- assign logo_alt = section.settings.logo.alt | default: shop.name | escape -%}
     {%- assign logo_height = section.settings.logo_width -%}
@@ -13,9 +16,13 @@
         {{ section.settings.logo | image_url: width: 200 }} 200w,
         {{ section.settings.logo | image_url: width: 250 }} 250w
       "
-      style="height: {{ logo_height }}px; width: auto;"
-    >
+      style="height: {{ logo_height }}px; width: auto;">
   {% else %}
-    {{ shop.name }}
+    <img
+      src="/cdn/shop/files/logo-ebara.svg"
+      alt="{{ section.settings.logo_right_text }}"
+      class="header__heading-logo-right no-fit"
+      srcset="/cdn/shop/files/logo-ebara.svg"
+      style="height: {{ logo_right_height }}px; width: auto;">
   {% endif %}
 </a>

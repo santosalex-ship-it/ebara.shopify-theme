@@ -1,8 +1,7 @@
 <a
   href="{{ section.settings.logo_center_link }}"
   class="logo-center customer-logo"
-  aria-label="{{ section.settings.logo_center_text }}"
->
+  aria-label="{{ section.settings.logo_center_text }}">
   {% if section.settings.logo_center != blank %}
     {%- assign logo_center_height = section.settings.logo_center_width -%}
     <img
@@ -16,9 +15,13 @@
         {{ section.settings.logo_center | image_url: width: 200 }} 200w,
         {{ section.settings.logo_center | image_url: width: 250 }} 250w
       "
-      style="height: {{ logo_center_height }}px; width: auto;"
-    >
+      style="height: {{ logo_center_height }}px; width: auto;">
   {% else %}
-    {{ section.settings.logo_center_text }}
+    <img
+      src="/cdn/shop/files/logo-antenna-shop.svg"
+      alt="{{ section.settings.logo_right_text }}"
+      class="header__heading-logo-right no-fit"
+      srcset="/cdn/shop/files/logo-antenna-shop.svg"
+      style="height: {{ logo_right_height }}px; width: auto;">
   {% endif %}
 </a>

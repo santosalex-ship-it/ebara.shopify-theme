@@ -512,74 +512,10 @@
             "border_color": "#2056AE",
             "border_color_hover": "#2056AE"
           }
-        },
-        "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-2": {
-          "type": "image-with-text",
-          "settings": {
-            "image_position": "left",
-            "icon_text": "",
-            "heading": "Image with text",
-            "highlight_style": "underline",
-            "bg__color": "gradient",
-            "heading_size": "h2",
-            "seo_heading": "h2",
-            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "btn_text": "Button label",
-            "btn_link": "shopify://collections/all",
-            "button_as_link": false,
-            "button_size": "medium",
-            "content_alignment": "center",
-            "content_position": "center",
-            "container_bg": "#ffffff",
-            "heading_color": "#2056AE",
-            "text_color": "#0b0e0d",
-            "highlight_color": "#000000",
-            "card_border_color": "#000000",
-            "button_bg": "#2056AE",
-            "btn_shadow_color": "#575757",
-            "button_bg_hover": "#ffffff",
-            "link_color": "#ffffff",
-            "link_color_hover": "#2056AE",
-            "border_color": "#2056AE",
-            "border_color_hover": "#2056AE"
-          }
-        },
-        "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-3": {
-          "type": "image-with-text",
-          "settings": {
-            "image_position": "left",
-            "icon_text": "",
-            "heading": "Image with text",
-            "highlight_style": "underline",
-            "bg__color": "gradient",
-            "heading_size": "h2",
-            "seo_heading": "h2",
-            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
-            "btn_text": "Button label",
-            "btn_link": "shopify://collections/all",
-            "button_as_link": false,
-            "button_size": "medium",
-            "content_alignment": "center",
-            "content_position": "center",
-            "container_bg": "#e1e1e1",
-            "heading_color": "#2056AE",
-            "text_color": "#0b0e0d",
-            "highlight_color": "#000000",
-            "card_border_color": "#000000",
-            "button_bg": "#2056AE",
-            "btn_shadow_color": "#575757",
-            "button_bg_hover": "#ffffff",
-            "link_color": "#ffffff",
-            "link_color_hover": "#2056AE",
-            "border_color": "#2056AE",
-            "border_color_hover": "#2056AE"
-          }
         }
       },
       "block_order": [
-        "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-1",
-        "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-2",
-        "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-3"
+        "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-1"
       ],
       "settings": {
         "enable_fullwidth": true,

@@ -4,14 +4,14 @@
     "header_text": "#ffffff",
     "header_text_hover": "#e7e7e7",
     "secondary_background_header": "#ffffff",
-    "secondary_header_text": "#000000",
-    "secondary_header_text_hover": "#5c5c5c",
-    "header_icon": "#ffffff",
-    "header_cart_count_bg": "#5c5c5c",
+    "secondary_header_text": "#004290",
+    "secondary_header_text_hover": "#004290",
+    "header_icon": "#000000",
+    "header_cart_count_bg": "#004290",
     "search_input_color": "#1e2832",
-    "background_footer": "#1e2832",
-    "footer_text": "#ffffff",
-    "footer_link": "#a6a6a6",
+    "background_footer": "#f8f8f8",
+    "footer_text": "#004290",
+    "footer_link": "#77746f",
     "btn_bg_color": "#2056AE",
     "btn_text_color": "#ffffff",
     "btn_border_color": "#2056AE",
@@ -50,14 +50,34 @@
       "product-quick-view": {
         "type": "product-quick-view",
         "blocks": {
-          "product-quick-view-0": { "type": "title", "settings": {} },
-          "product-quick-view-1": { "type": "sku", "settings": {} },
-          "product-quick-view-2": { "type": "rating", "settings": {} },
-          "product-quick-view-3": { "type": "price", "settings": {} },
-          "product-quick-view-4": { "type": "variant_picker", "settings": { "picker_type": "button" } },
+          "product-quick-view-0": {
+            "type": "title",
+            "settings": {}
+          },
+          "product-quick-view-1": {
+            "type": "sku",
+            "settings": {}
+          },
+          "product-quick-view-2": {
+            "type": "rating",
+            "settings": {}
+          },
+          "product-quick-view-3": {
+            "type": "price",
+            "settings": {}
+          },
+          "product-quick-view-4": {
+            "type": "variant_picker",
+            "settings": {
+              "picker_type": "button"
+            }
+          },
           "product-quick-view-5": {
             "type": "buttons",
-            "settings": { "show_dynamic_checkout": true, "add_multipliers": "" }
+            "settings": {
+              "show_dynamic_checkout": true,
+              "add_multipliers": ""
+            }
           }
         },
         "block_order": [
@@ -68,7 +88,10 @@
           "product-quick-view-4",
           "product-quick-view-5"
         ],
-        "settings": { "color_scheme": "", "product": "" }
+        "settings": {
+          "color_scheme": "",
+          "product": ""
+        }
       },
       "age-verification": {
         "type": "age-verification",
@@ -87,15 +110,42 @@
       "compare-products-content": {
         "type": "compare-products-content",
         "blocks": {
-          "1a467f3b-826c-4f31-9b7a-b697c6eec670": { "type": "productimageinfo", "settings": {} },
-          "7f8fa51d-42de-4906-bfc6-c1eecd40e805": { "type": "sku", "settings": {} },
-          "2f990e5b-46e4-41a0-b586-2b55f993f7b3": { "type": "rating", "settings": {} },
-          "ed2907f0-9661-4902-84fd-a98ea4dea449": { "type": "discount", "settings": {} },
-          "f1c3e35e-c441-400c-ad78-842e59e9ea33": { "type": "vendor", "settings": {} },
-          "5d03f691-d499-4a82-8d2b-9eb2e537804c": { "type": "tags", "settings": {} },
-          "d4435ed6-3539-40ba-8e7e-eac40590b0a6": { "type": "weight", "settings": {} },
-          "3c376d2f-9a55-4d2c-aa8d-42e7495d8e63": { "type": "stock", "settings": {} },
-          "b26cf878-4731-4679-bfb1-7ec5ad3bdc14": { "type": "description", "settings": {} }
+          "1a467f3b-826c-4f31-9b7a-b697c6eec670": {
+            "type": "productimageinfo",
+            "settings": {}
+          },
+          "7f8fa51d-42de-4906-bfc6-c1eecd40e805": {
+            "type": "sku",
+            "settings": {}
+          },
+          "2f990e5b-46e4-41a0-b586-2b55f993f7b3": {
+            "type": "rating",
+            "settings": {}
+          },
+          "ed2907f0-9661-4902-84fd-a98ea4dea449": {
+            "type": "discount",
+            "settings": {}
+          },
+          "f1c3e35e-c441-400c-ad78-842e59e9ea33": {
+            "type": "vendor",
+            "settings": {}
+          },
+          "5d03f691-d499-4a82-8d2b-9eb2e537804c": {
+            "type": "tags",
+            "settings": {}
+          },
+          "d4435ed6-3539-40ba-8e7e-eac40590b0a6": {
+            "type": "weight",
+            "settings": {}
+          },
+          "3c376d2f-9a55-4d2c-aa8d-42e7495d8e63": {
+            "type": "stock",
+            "settings": {}
+          },
+          "b26cf878-4731-4679-bfb1-7ec5ad3bdc14": {
+            "type": "description",
+            "settings": {}
+          }
         },
         "block_order": [
           "1a467f3b-826c-4f31-9b7a-b697c6eec670",
@@ -167,8 +217,14 @@
             }
           }
         },
-        "block_order": ["information-drawer-0", "information-drawer-1"],
-        "settings": { "heading": "Need help", "show_icons": true }
+        "block_order": [
+          "information-drawer-0",
+          "information-drawer-1"
+        ],
+        "settings": {
+          "heading": "Need help",
+          "show_icons": true
+        }
       }
     },
     "content_for_index": [],
@@ -176,7 +232,7 @@
       "primary": {
         "settings": {
           "background": "#ffffff",
-          "alternate_background": "#f1f1f1",
+          "alternate_background": "#f8f8f8",
           "background_gradient": "",
           "heading": "#2056AE",
           "highlight_color": "#ffca10",
@@ -194,11 +250,11 @@
           "button_border_hover": "#2056AE",
           "secondary_button_bg": "#ffffff",
           "secondary_button_shadow": "#000000",
-          "secondary_button_text": "#121212",
-          "secondary_button_border": "#121212",
-          "secondary_button_bg_hover": "#000000",
+          "secondary_button_text": "#004290",
+          "secondary_button_border": "#004290",
+          "secondary_button_bg_hover": "#004290",
           "secondary_button_text_hover": "#ffffff",
-          "secondary_button_border_hover": "#000000",
+          "secondary_button_border_hover": "#004290",
           "input_bg": "#ffffff",
           "input_text": "#121212",
           "input_border": "#e7e7e7",
@@ -381,7 +437,7 @@
       "header_icon": "#ffffff",
       "header_cart_count_bg": "#5c5c5c",
       "search_input_color": "#2056AE",
-      "background_footer": "#1e2832",
+      "background_footer": "#f8f8f8",
       "footer_text": "#ffffff",
       "footer_link": "#a6a6a6",
       "btn_bg_color": "#2c3844",
@@ -420,7 +476,7 @@
         "primary": {
           "settings": {
             "background": "#ffffff",
-            "alternate_background": "#f1f1f1",
+            "alternate_background": "#f8f8f8",
             "background_gradient": "",
             "heading": "#2056AE",
             "highlight_color": "#ffca10",
@@ -900,14 +956,34 @@
         "product-quick-view": {
           "type": "product-quick-view",
           "blocks": {
-            "product-quick-view-0": { "type": "title", "settings": {} },
-            "product-quick-view-1": { "type": "sku", "settings": {} },
-            "product-quick-view-2": { "type": "rating", "settings": {} },
-            "product-quick-view-3": { "type": "price", "settings": {} },
-            "product-quick-view-4": { "type": "variant_picker", "settings": { "picker_type": "button" } },
+            "product-quick-view-0": {
+              "type": "title",
+              "settings": {}
+            },
+            "product-quick-view-1": {
+              "type": "sku",
+              "settings": {}
+            },
+            "product-quick-view-2": {
+              "type": "rating",
+              "settings": {}
+            },
+            "product-quick-view-3": {
+              "type": "price",
+              "settings": {}
+            },
+            "product-quick-view-4": {
+              "type": "variant_picker",
+              "settings": {
+                "picker_type": "button"
+              }
+            },
             "product-quick-view-5": {
               "type": "buttons",
-              "settings": { "show_dynamic_checkout": true, "add_multipliers": "" }
+              "settings": {
+                "show_dynamic_checkout": true,
+                "add_multipliers": ""
+              }
             }
           },
           "block_order": [
@@ -918,7 +994,10 @@
             "product-quick-view-4",
             "product-quick-view-5"
           ],
-          "settings": { "color_scheme": "", "product": "" }
+          "settings": {
+            "color_scheme": "",
+            "product": ""
+          }
         },
         "age-verification": {
           "type": "age-verification",
@@ -937,15 +1016,42 @@
         "compare-products-content": {
           "type": "compare-products-content",
           "blocks": {
-            "1a467f3b-826c-4f31-9b7a-b697c6eec670": { "type": "productimageinfo", "settings": {} },
-            "7f8fa51d-42de-4906-bfc6-c1eecd40e805": { "type": "sku", "settings": {} },
-            "2f990e5b-46e4-41a0-b586-2b55f993f7b3": { "type": "rating", "settings": {} },
-            "ed2907f0-9661-4902-84fd-a98ea4dea449": { "type": "discount", "settings": {} },
-            "f1c3e35e-c441-400c-ad78-842e59e9ea33": { "type": "vendor", "settings": {} },
-            "5d03f691-d499-4a82-8d2b-9eb2e537804c": { "type": "tags", "settings": {} },
-            "d4435ed6-3539-40ba-8e7e-eac40590b0a6": { "type": "weight", "settings": {} },
-            "3c376d2f-9a55-4d2c-aa8d-42e7495d8e63": { "type": "stock", "settings": {} },
-            "b26cf878-4731-4679-bfb1-7ec5ad3bdc14": { "type": "description", "settings": {} }
+            "1a467f3b-826c-4f31-9b7a-b697c6eec670": {
+              "type": "productimageinfo",
+              "settings": {}
+            },
+            "7f8fa51d-42de-4906-bfc6-c1eecd40e805": {
+              "type": "sku",
+              "settings": {}
+            },
+            "2f990e5b-46e4-41a0-b586-2b55f993f7b3": {
+              "type": "rating",
+              "settings": {}
+            },
+            "ed2907f0-9661-4902-84fd-a98ea4dea449": {
+              "type": "discount",
+              "settings": {}
+            },
+            "f1c3e35e-c441-400c-ad78-842e59e9ea33": {
+              "type": "vendor",
+              "settings": {}
+            },
+            "5d03f691-d499-4a82-8d2b-9eb2e537804c": {
+              "type": "tags",
+              "settings": {}
+            },
+            "d4435ed6-3539-40ba-8e7e-eac40590b0a6": {
+              "type": "weight",
+              "settings": {}
+            },
+            "3c376d2f-9a55-4d2c-aa8d-42e7495d8e63": {
+              "type": "stock",
+              "settings": {}
+            },
+            "b26cf878-4731-4679-bfb1-7ec5ad3bdc14": {
+              "type": "description",
+              "settings": {}
+            }
           },
           "block_order": [
             "1a467f3b-826c-4f31-9b7a-b697c6eec670",
