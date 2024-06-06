@@ -1,0 +1,123 @@
+{{ 'representatives-list.css' | asset_url | stylesheet_tag }}
+<div class="container section-padding">
+  {% unless shop.metaobjects.representantes.values == empty %}
+    <div class="representative-header">
+      <label for="representatives-state-selector">
+        Selecione abaixo o estado mais próximo de você.
+      </label>
+
+      <select
+        id="representatives-state-selector"
+        class="representatives-state-selector"
+        onchange="handleStateSelector()">
+        <option selected value="">Estado</option>
+        <option value="ACRE">ACRE</option>
+        <option value="ALAGOAS">ALAGOAS</option>
+        <option value="AMAPÁ">AMAPÁ</option>
+        <option value="AMAZONAS">AMAZONAS</option>
+        <option value="BAHIA">BAHIA</option>
+        <option value="DISTRITO FEDERAL">DISTRITO FEDERAL</option>
+        <option value="ESPÍRITO SANTO">ESPÍRITO SANTO</option>
+        <option value="GOIÁS">GOIÁS</option>
+        <option value="MARANHÃO">MARANHÃO</option>
+        <option value="MATO GROSSO">MATO GROSSO</option>
+        <option value="MATO GROSSO DO SUL">MATO GROSSO DO SUL</option>
+        <option value="MINAS GERAIS">MINAS GERAIS</option>
+        <option value="PARANÁ">PARANÁ</option>
+        <option value="PARAÍBA">PARAÍBA</option>
+        <option value="PARÁ">PARÁ</option>
+        <option value="PERNAMBUCO">PERNAMBUCO</option>
+        <option value="PIAUÍ">PIAUÍ</option>
+        <option value="RIO DE JANEIRO">RIO DE JANEIRO</option>
+        <option value="RIO GRANDE DO NORTE">RIO GRANDE DO NORTE</option>
+        <option value="RIO GRANDE DO SUL">RIO GRANDE DO SUL</option>
+        <option value="RONDÔNIA">RONDÔNIA</option>
+        <option value="RORAÍMA">RORAÍMA</option>
+        <option value="SANTA CATARINA">SANTA CATARINA</option>
+        <option value="SERGIPE">SERGIPE</option>
+        <option value="SÃO PAULO">SÃO PAULO</option>
+        <option value="TOCANTINS">TOCANTINS</option>
+      </select>
+    </div>
+
+    <ul class="list-unstyled representatives-list">
+      {% for representative in shop.metaobjects.representantes.values %}
+        <li class="unstyled-link representatives-list-item" data-state="{{ representative.estado.value |  join: ','  }}">
+          <div class="representatives-list-item-data">
+            <h3>{{ representative.nome }}</h3>
+
+            {% if representative.atuacao != null and representative.atuacao != "" %}
+              <div class="representatives-list-item-info">
+                <div>
+                  {% render 'icon-bag' %}
+                </div>
+                <p>{{ representative.atuacao }}</p>
+              </div>
+            {% endif %}
+
+            {% if representative.endereco != null and representative.endereco != "" %}
+              <div class="representatives-list-item-info">
+                <div>
+                  {% render 'icon-pin' %}
+                </div>
+                <p>{{ representative.endereco }}</p>
+              </div>
+            {% endif %}
+          </div>
+          {% if representative.email != null and representative.email != "" or representative.telefone.value != empty %}
+            <div class="representatives-list-item-contact">
+              <h6>Contatos</h6>
+
+              {% unless representative.telefone.value == empty %}
+                <div class="representatives-list-item-info">
+                  <div>
+                    {% render 'icon-phone' %}
+                  </div>
+
+                  <p>
+                    {% for telefone in representative.telefone.value %}
+                      <a class="unstyled-link" href="tel:{{ telefone }}">
+                        {{ telefone }}
+                        {% unless forloop.last %}
+                          /
+                        {% endunless -%}
+                      </a>
+                    {% endfor %}
+                  </p>
+                </div>
+              {% endunless %}
+
+              {% if representative.email != null and representative.email != "" %}
+                <div class="representatives-list-item-info">
+                  <div>
+                    {% render 'icon-email' %}
+                  </div>
+
+                  <a class="unstyled-link" href="mailto:{{ representative.email }}">
+                    {{ representative.email }}
+                  </a>
+                </div>
+              {% endif %}
+            </div>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endunless %}
+</div>
+<script
+  type="text/javascript"
+  src="{{ 'representatives-list.js' | asset_url }}"
+  defer="defer"></script>
+{% schema %}
+  {
+    "name": "Lista de Representantes",
+    "tag": "section",
+    "disabled_on": {
+      "groups": ["header", "footer"]
+    },
+    "class": "representatives-list-section",
+    "settings": [],
+    "presets": []
+  }
+{% endschema %}
