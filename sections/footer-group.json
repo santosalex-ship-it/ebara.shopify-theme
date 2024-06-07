@@ -5,6 +5,30 @@
     "footer": {
       "type": "footer",
       "blocks": {
+        "link_list_P4cgGq": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Institucional",
+            "menu": "footer-institucionais",
+            "image_link": ""
+          }
+        },
+        "link_list_F4CiEQ": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Ajuda e Suporte",
+            "menu": "footer",
+            "image_link": ""
+          }
+        },
+        "link_list_bCUtbq": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Catálogo",
+            "menu": "footer",
+            "image_link": ""
+          }
+        },
         "contact_4fQEmr": {
           "type": "contact",
           "settings": {
@@ -12,27 +36,6 @@
             "store_info": "<p>Em caso de dúvida entre em contato através do nosso e-mail.<\/p>",
             "contact_no": "(19) 3641-9145",
             "mail_id": "asv.ebas@ebara.com"
-          }
-        },
-        "link_list_P4cgGq": {
-          "type": "link_list",
-          "settings": {
-            "heading": "Institucional",
-            "menu": "footer"
-          }
-        },
-        "link_list_F4CiEQ": {
-          "type": "link_list",
-          "settings": {
-            "heading": "Ajuda e Suporte",
-            "menu": "footer"
-          }
-        },
-        "link_list_bCUtbq": {
-          "type": "link_list",
-          "settings": {
-            "heading": "Catálogo",
-            "menu": "footer"
           }
         },
         "a9017598-dfcd-4fcc-9e8d-f8a387a3c163": {
