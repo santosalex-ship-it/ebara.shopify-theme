@@ -17,13 +17,13 @@ function debounce(fn, wait = 300) {
     };
 }
 
-Shopify.bind = function(fn, scope) {
-    return function() {
+Shopify.bind = function (fn, scope) {
+    return function () {
         return fn.apply(scope, arguments);
     };
 };
 
-Shopify.setSelectorByValue = function(selector, value) {
+Shopify.setSelectorByValue = function (selector, value) {
     for (var i = 0, count = selector.options.length; i < count; i++) {
         var option = selector.options[i];
         if (value == option.value || value == option.innerHTML) {
@@ -33,13 +33,13 @@ Shopify.setSelectorByValue = function(selector, value) {
     }
 };
 
-Shopify.addListener = function(target, eventName, callback) {
+Shopify.addListener = function (target, eventName, callback) {
     target.addEventListener ?
         target.addEventListener(eventName, callback, false) :
         target.attachEvent("on" + eventName, callback);
 };
 
-Shopify.postLink = function(path, options) {
+Shopify.postLink = function (path, options) {
     options = options || {};
     var method = options["method"] || "post";
     var params = options["parameters"] || {};
@@ -60,7 +60,7 @@ Shopify.postLink = function(path, options) {
     document.body.removeChild(form);
 };
 
-Shopify.CountryProvinceSelector = function(
+Shopify.CountryProvinceSelector = function (
     country_domid,
     province_domid,
     options
@@ -82,20 +82,20 @@ Shopify.CountryProvinceSelector = function(
 };
 
 Shopify.CountryProvinceSelector.prototype = {
-    initCountry: function() {
+    initCountry: function () {
         var value = this.countryEl.getAttribute("data-default");
         Shopify.setSelectorByValue(this.countryEl, value);
         this.countryHandler();
     },
 
-    initProvince: function() {
+    initProvince: function () {
         var value = this.provinceEl.getAttribute("data-default");
         if (value && this.provinceEl.options.length > 0) {
             Shopify.setSelectorByValue(this.provinceEl, value);
         }
     },
 
-    countryHandler: function(e) {
+    countryHandler: function (e) {
         var opt = this.countryEl.options[this.countryEl.selectedIndex];
         var raw = opt.getAttribute("data-provinces");
         var provinces = JSON.parse(raw);
@@ -115,13 +115,13 @@ Shopify.CountryProvinceSelector.prototype = {
         }
     },
 
-    clearOptions: function(selector) {
+    clearOptions: function (selector) {
         while (selector.firstChild) {
             selector.removeChild(selector.firstChild);
         }
     },
 
-    setOptions: function(selector, values) {
+    setOptions: function (selector, values) {
         for (var i = 0, count = values.length; i < values.length; i++) {
             var opt = document.createElement("option");
             opt.value = values[i];
@@ -179,8 +179,8 @@ class CustomerAddresses {
             new Shopify.CountryProvinceSelector(
                 "AddressCountry_new",
                 "AddressProvince_new", {
-                    hideElement: "AddressProvinceContainer_new",
-                }
+                hideElement: "AddressProvinceContainer_new",
+            }
             );
             this.elements.countrySelects.forEach((select) => {
                 const formId = select.dataset.formId;
@@ -188,8 +188,8 @@ class CustomerAddresses {
                 new Shopify.CountryProvinceSelector(
                     `AddressCountry_${formId}`,
                     `AddressProvince_${formId}`, {
-                        hideElement: `AddressProvinceContainer_${formId}`,
-                    }
+                    hideElement: `AddressProvinceContainer_${formId}`,
+                }
                 );
             });
         }
@@ -268,11 +268,11 @@ class ShapeOverlays {
         for (var i = 0; i < this.numPoints; i++) {
             const thisEase = this.isOpened ?
                 i == 1 ?
-                ease.cubicOut :
-                ease.cubicInOut :
+                    ease.cubicOut :
+                    ease.cubicInOut :
                 i == 1 ?
-                ease.cubicInOut :
-                ease.cubicOut;
+                    ease.cubicInOut :
+                    ease.cubicOut;
             points[i] =
                 thisEase(
                     Math.min(
@@ -287,9 +287,8 @@ class ShapeOverlays {
         for (var i = 0; i < this.numPoints - 1; i++) {
             const p = ((i + 1) / (this.numPoints - 1)) * 100;
             const cp = p - ((1 / (this.numPoints - 1)) * 100) / 2;
-            str += `C ${cp} ${points[i]} ${cp} ${points[i + 1]} ${p} ${
-        points[i + 1]
-      } `;
+            str += `C ${cp} ${points[i]} ${cp} ${points[i + 1]} ${p} ${points[i + 1]
+                } `;
         }
         str += this.isOpened ? `V 0 H 0` : `V 100 H 0`;
         return str;
@@ -376,8 +375,8 @@ function openCloseAddressDetails(event) {
     }
 }
 var DOMAnimations = {
-    slideUp: function(element, duration = 500) {
-        return new Promise(function(resolve, reject) {
+    slideUp: function (element, duration = 500) {
+        return new Promise(function (resolve, reject) {
             element.style.height = element.offsetHeight + "px";
             element.style.transitionProperty = `height, margin, padding`;
             element.style.transitionDuration = duration + "ms";
@@ -388,7 +387,7 @@ var DOMAnimations = {
             element.style.paddingBottom = 0;
             element.style.marginTop = 0;
             element.style.marginBottom = 0;
-            window.setTimeout(function() {
+            window.setTimeout(function () {
                 element.style.display = "none";
                 element.style.removeProperty("height");
                 element.style.removeProperty("padding-top");
@@ -403,8 +402,8 @@ var DOMAnimations = {
         });
     },
 
-    slideDown: function(element, duration = 500) {
-        return new Promise(function(resolve, reject) {
+    slideDown: function (element, duration = 500) {
+        return new Promise(function (resolve, reject) {
             element.style.removeProperty("display");
             let display = window.getComputedStyle(element).display;
 
@@ -426,7 +425,7 @@ var DOMAnimations = {
             element.style.removeProperty("padding-bottom");
             element.style.removeProperty("margin-top");
             element.style.removeProperty("margin-bottom");
-            window.setTimeout(function() {
+            window.setTimeout(function () {
                 element.style.removeProperty("height");
                 element.style.removeProperty("overflow");
                 element.style.removeProperty("transition-duration");
@@ -435,7 +434,7 @@ var DOMAnimations = {
         });
     },
 
-    slideToggle: function(element, duration = 500) {
+    slideToggle: function (element, duration = 500) {
         if (window.getComputedStyle(element).display === "none") {
             return this.slideDown(element, duration);
         } else {
@@ -443,7 +442,7 @@ var DOMAnimations = {
         }
     },
 
-    classToggle: function(element, className) {
+    classToggle: function (element, className) {
         if (element.classList.contains(className)) {
             element.classList.remove(className);
         } else {
@@ -490,14 +489,14 @@ function getCookie(cname) {
 }
 
 if (!Element.prototype.fadeIn) {
-    Element.prototype.fadeIn = function() {
+    Element.prototype.fadeIn = function () {
         let ms = !isNaN(arguments[0]) ? arguments[0] : 400,
             func =
-            typeof arguments[0] === "function" ?
-            arguments[0] :
-            typeof arguments[1] === "function" ?
-            arguments[1] :
-            null;
+                typeof arguments[0] === "function" ?
+                    arguments[0] :
+                    typeof arguments[1] === "function" ?
+                        arguments[1] :
+                        null;
 
         this.style.opacity = 0;
         this.style.filter = "alpha(opacity=0)";
@@ -506,7 +505,7 @@ if (!Element.prototype.fadeIn) {
 
         let $this = this,
             opacity = 0,
-            timer = setInterval(function() {
+            timer = setInterval(function () {
                 opacity += 50 / ms;
                 if (opacity >= 1) {
                     clearInterval(timer);
@@ -521,18 +520,18 @@ if (!Element.prototype.fadeIn) {
 }
 
 if (!Element.prototype.fadeOut) {
-    Element.prototype.fadeOut = function() {
+    Element.prototype.fadeOut = function () {
         let ms = !isNaN(arguments[0]) ? arguments[0] : 400,
             func =
-            typeof arguments[0] === "function" ?
-            arguments[0] :
-            typeof arguments[1] === "function" ?
-            arguments[1] :
-            null;
+                typeof arguments[0] === "function" ?
+                    arguments[0] :
+                    typeof arguments[1] === "function" ?
+                        arguments[1] :
+                        null;
 
         let $this = this,
             opacity = 1,
-            timer = setInterval(function() {
+            timer = setInterval(function () {
                 opacity -= 50 / ms;
                 if (opacity <= 0) {
                     clearInterval(timer);
@@ -600,11 +599,11 @@ function focusElementsRotation(wrapper) {
         document.addEventListener("keydown", listFocusElements.keydown);
     };
 
-    listFocusElements.focusout = function() {
+    listFocusElements.focusout = function () {
         document.removeEventListener("keydown", listFocusElements.keydown);
     };
 
-    listFocusElements.keydown = function(e) {
+    listFocusElements.keydown = function (e) {
         if (e.code.toUpperCase() !== "TAB") return;
         if (e.target === last && !e.shiftKey) {
             e.preventDefault();
@@ -626,7 +625,7 @@ function stopFocusRotation() {
     document.removeEventListener("keydown", listFocusElements.keydown);
 }
 
-document.addEventListener("keydown", function(event) {
+document.addEventListener("keydown", function (event) {
     if (event.keyCode == 27) {
         let drawers = document.querySelectorAll("[data-side-drawer]");
     }
@@ -637,7 +636,7 @@ function playButtonClickEvent(playButton) {
     let parent_wrapper = playButton.closest("[data-video-main-wrapper]");
     let video_style = parent_wrapper.querySelector("video");
     let iframe_style = parent_wrapper.querySelector("iframe");
-    playButton.addEventListener("click", function(event) {
+    playButton.addEventListener("click", function (event) {
         event.preventDefault();
         playButton.style.display = "none";
         let videoWrapper = parent_wrapper.querySelector(".video-content-wrapper");
@@ -661,7 +660,7 @@ function playButtonClickEvent(playButton) {
 function videoPlayInit() {
     if (document.querySelectorAll("[data-video-play-button]")) {
         let playButtons = document.querySelectorAll("[data-video-play-button]");
-        Array.from(playButtons).forEach(function(playButton) {
+        Array.from(playButtons).forEach(function (playButton) {
             if (playButton) {
                 playButtonClickEvent(playButton);
             }
@@ -671,7 +670,7 @@ function videoPlayInit() {
 
 function slideshowElements(section = document) {
     let sliderElements = section.querySelectorAll("[data-slideshow]");
-    Array.from(sliderElements).forEach(function(slider) {
+    Array.from(sliderElements).forEach(function (slider) {
         slideshowInit(slider);
     });
 }
@@ -720,10 +719,10 @@ function slideshowInit(slider) {
             sliderWrapper.appendChild(flickitySlider);
         }
 
-        flkty.on("change", function(index) {
+        flkty.on("change", function (index) {
             if (!(
-                    flkty.options.autoPlay == undefined || flkty.options.autoPlay == false
-                )) {
+                flkty.options.autoPlay == undefined || flkty.options.autoPlay == false
+            )) {
                 flkty.stopPlayer();
                 flkty.playPlayer();
             }
@@ -774,14 +773,14 @@ function slideshowInit(slider) {
                 ) {
                     document.querySelector("body").classList.remove("announcement-open");
                     document.querySelector("body").classList.remove("no-scroll");
-                    Array.from(dropdown_announcement).forEach(function(
+                    Array.from(dropdown_announcement).forEach(function (
                         dropdown_announcement
                     ) {
                         dropdown_announcement.classList.remove("show");
                     });
                 }
                 if (dropdown_announcement_box) {
-                    Array.from(dropdown_announcement_box).forEach(function(
+                    Array.from(dropdown_announcement_box).forEach(function (
                         dropdown_announcement_box
                     ) {
                         if (dropdown_announcement_box.querySelector(".announcement-btn")) {
@@ -797,7 +796,7 @@ function slideshowInit(slider) {
                     ".sr-product-model-item.is-selected"
                 );
                 if (modelItem) {
-                    setTimeout(function() {
+                    setTimeout(function () {
                         let Model3D = modelItem.querySelector("model-viewer");
                         if (Model3D) {
                             if (
@@ -850,11 +849,11 @@ function customSliderArrowsEvents(section = document) {
     let paginationWrapper = section.querySelectorAll(
         "[data-slideshow-navigation-button]"
     );
-    Array.from(paginationWrapper).forEach(function(arrowbuttonclick) {
+    Array.from(paginationWrapper).forEach(function (arrowbuttonclick) {
         let customSlider = arrowbuttonclick.closest("[data-slideshow]");
         let parentSlider = Flickity.data(customSlider);
         if (parentSlider) {
-            arrowbuttonclick.addEventListener("click", function(event) {
+            arrowbuttonclick.addEventListener("click", function (event) {
                 event.preventDefault();
                 if (arrowbuttonclick.classList.contains("previous")) {
                     parentSlider.previous();
@@ -873,8 +872,8 @@ function menuDropdown() {
     if (header) {
         let item_hover = header.getElementsByClassName("nav-item-on-hover");
         let item_click = header.querySelectorAll(".nav-item-on-click.dropdown");
-        Array.from(item_hover).forEach(function(menuSelector) {
-            menuSelector.addEventListener("mouseover", function() {
+        Array.from(item_hover).forEach(function (menuSelector) {
+            menuSelector.addEventListener("mouseover", function () {
                 document.querySelector("body").classList.add("scroll-none");
                 let current = header.querySelector(".nav-item-on-hover.active");
                 if (current) {
@@ -882,18 +881,18 @@ function menuDropdown() {
                 }
                 menuSelector.classList.add("active");
             });
-            menuSelector.addEventListener("mouseout", function() {
+            menuSelector.addEventListener("mouseout", function () {
                 document.querySelector("body").classList.remove("scroll-none");
                 menuSelector.classList.remove("active");
             });
         });
-        Array.from(item_click).forEach(function(menuSelector) {
-            menuSelector.addEventListener("click", function(e) {
+        Array.from(item_click).forEach(function (menuSelector) {
+            menuSelector.addEventListener("click", function (e) {
                 e.preventDefault();
                 document.querySelector("body").classList.add("scroll-none");
                 let current = header.querySelectorAll(".nav-item-on-click.active");
                 menuSelector.classList.add("active");
-                Array.from(current).forEach(function(activeMenu) {
+                Array.from(current).forEach(function (activeMenu) {
                     if (activeMenu.classList.contains("active")) {
                         activeMenu.classList.remove("active");
                     }
@@ -909,7 +908,7 @@ var searchTyping;
 function search_drawer(section = document) {
     let searchSelectors = section.querySelectorAll("[data-search-open]");
     if (searchSelectors) {
-        Array.from(searchSelectors).forEach(function(searchSelector) {
+        Array.from(searchSelectors).forEach(function (searchSelector) {
             searchSelector.addEventListener("click", (e) => {
                 e.preventDefault();
                 var searchDrawer = document.querySelector(
@@ -951,12 +950,12 @@ function search_drawer(section = document) {
     }
     // search input
     let searchInputElements = section.querySelectorAll("[data-search-input]");
-    Array.from(searchInputElements).forEach(function(searchInput) {
+    Array.from(searchInputElements).forEach(function (searchInput) {
         let searchParent = searchInput.closest("[data-search-parent]");
         searchInput.addEventListener("keyup", (event) => {
             event.preventDefault();
             clearTimeout(searchTyping);
-            searchTyping = setTimeout(function() {
+            searchTyping = setTimeout(function () {
                 if (searchParent) {
                     let searchTerm = searchParent.querySelector(
                         "[data-search-input]"
@@ -990,14 +989,14 @@ function search_drawer(section = document) {
     });
 
     let searchInputResetBtns = section.querySelectorAll("[data-search-reset]");
-    Array.from(searchInputResetBtns).forEach(function(searchInputResetBtn) {
+    Array.from(searchInputResetBtns).forEach(function (searchInputResetBtn) {
         searchInputResetBtn.addEventListener("click", (event) => {
             event.preventDefault();
             clearTimeout(searchTyping);
             searchInputResetBtn
                 .closest("form")
                 .querySelector("[data-search-input]").value = "";
-            setTimeout(function() {
+            setTimeout(function () {
                 searchInputResetBtn
                     .closest("form")
                     .querySelector("[data-search-input]")
@@ -1008,13 +1007,13 @@ function search_drawer(section = document) {
     });
 
     let searchBySpeechs = section.querySelectorAll("[data-speech-search]");
-    Array.from(searchBySpeechs).forEach(function(searchBySpeech) {
+    Array.from(searchBySpeechs).forEach(function (searchBySpeech) {
         initSpeectRecognition(searchBySpeech);
     });
 }
 
 // searchResult funtion
-var __searchResult = function(searchTerm, searchparent) {
+var __searchResult = function (searchTerm, searchparent) {
     if (searchparent) {
         let resultContainer = searchparent.querySelector("[data-result-container]");
         let suggestionContainer = searchparent.querySelector(
@@ -1037,13 +1036,13 @@ var __searchResult = function(searchTerm, searchparent) {
                 resultContainer.classList.remove("hidden");
                 resultContainer.innerHTML = preLoadLoadGif;
                 fetch(
-                        mainSearchUrl +
-                        "/suggest?section_id=predictive-search&q=" +
-                        searchTerm +
-                        "&resources[type]=" +
-                        predictiveSearchTypes +
-                        "&resources[limit]=10&resources[limit_scope]=each"
-                    )
+                    mainSearchUrl +
+                    "/suggest?section_id=predictive-search&q=" +
+                    searchTerm +
+                    "&resources[type]=" +
+                    predictiveSearchTypes +
+                    "&resources[limit]=10&resources[limit_scope]=each"
+                )
                     .then((response) => {
                         return response.text();
                     })
@@ -1115,7 +1114,7 @@ function initSpeectRecognition(searchSpeech) {
             searchSpeech.classList.remove("active");
         });
 
-        searchSpeech.addEventListener("click", function(evt) {
+        searchSpeech.addEventListener("click", function (evt) {
             evt.preventDefault();
             if (listening) {
                 speechRecognition.stop();
@@ -1142,9 +1141,9 @@ function initSpeectRecognition(searchSpeech) {
 function search_drawer_tab() {
     let elements = document.querySelectorAll(".predictive-tab-item");
     if (elements) {
-        Array.from(elements).forEach(function(element) {
-            setTimeout(function() {
-                element.addEventListener("click", function(event) {
+        Array.from(elements).forEach(function (element) {
+            setTimeout(function () {
+                element.addEventListener("click", function (event) {
                     event.preventDefault();
                     if (element.classList.contains("is-selected")) return false;
                     let parent = element.closest(".shopify-section");
@@ -1177,11 +1176,11 @@ function search_drawer_tab() {
 function variant_selector(section = document) {
     let elements = section.querySelectorAll("[data-product-loop-variants]");
     let selectIds = section.querySelectorAll('[name="id"]');
-    Array.from(selectIds).forEach(function(selectId) {
+    Array.from(selectIds).forEach(function (selectId) {
         selectId.removeAttribute("disabled");
     });
-    Array.from(elements).forEach(function(element) {
-        element.addEventListener("change", function() {
+    Array.from(elements).forEach(function (element) {
+        element.addEventListener("change", function () {
             //get parent options
             let productWrapper = this.closest("[data-product-wrapper]");
             let productSection = productWrapper.closest(".shopify-section");
@@ -1198,13 +1197,13 @@ function variant_selector(section = document) {
             if (productOptions) {
                 if (option_type == "button") {
                     // create array of selected options
-                    options = productOptions.map(function(option) {
+                    options = productOptions.map(function (option) {
                         return Array.from(option.querySelectorAll("input")).find(
                             (radio) => radio.checked
                         ).value;
                     });
                 } else {
-                    options = productOptions.map(function(option) {
+                    options = productOptions.map(function (option) {
                         return Array.from(option.querySelectorAll("[data-option]")).find(
                             (option) => option.selected
                         ).value;
@@ -1240,12 +1239,12 @@ function variant_selector(section = document) {
             if (productSection.querySelector("[data-sticky-products]")) {
                 Array.from(
                     productSection.querySelectorAll("[data-form-error]")
-                ).forEach(function(errorContainer) {
+                ).forEach(function (errorContainer) {
                     errorContainer.classList.add("hidden");
                     errorContainer.textContent = "";
                 });
             } else {
-                Array.from(productWrapper.querySelectorAll("[data-form-error]")).forEach(function(errorContainer) {
+                Array.from(productWrapper.querySelectorAll("[data-form-error]")).forEach(function (errorContainer) {
                     errorContainer.classList.add("hidden");
                     errorContainer.textContent = "";
                 });
@@ -1296,7 +1295,7 @@ function variant_selector(section = document) {
                     );
                 }
                 let selectIds = productWrapper.querySelectorAll('[name="id"]');
-                Array.from(selectIds).forEach(function(selectId) {
+                Array.from(selectIds).forEach(function (selectId) {
                     selectId.value = currentVariant.id;
                     selectId.dispatchEvent(new Event("change", { bubbles: true }));
                 });
@@ -1371,7 +1370,7 @@ function variant_selector(section = document) {
                 ProductButtonText(productWrapper, currentVariant, "");
             }
             if (productSection.querySelector("[data-sticky-products]")) {
-                setTimeout(function() {
+                setTimeout(function () {
                     updateStickyOptions(
                         productWrapper,
                         productSection.querySelector("[data-sticky-products]"),
@@ -1419,7 +1418,7 @@ function onloadVariants(section = document) {
     //get parent options
     Array.from(
         section.querySelectorAll("[data-product_variant_options]")
-    ).forEach(function(optionsParent) {
+    ).forEach(function (optionsParent) {
         if (optionsParent.closest("[data-sticky-products]")) return false;
         let productWrapper = optionsParent.closest("[data-product-wrapper]");
         let productSection = productWrapper.closest(".shopify-section");
@@ -1431,13 +1430,13 @@ function onloadVariants(section = document) {
         if (productOptions) {
             if (option_type == "button") {
                 // create array of selected options
-                options = productOptions.map(function(option) {
+                options = productOptions.map(function (option) {
                     return Array.from(option.querySelectorAll("input")).find(
                         (radio) => radio.checked
                     ).value;
                 });
             } else {
-                options = productOptions.map(function(option) {
+                options = productOptions.map(function (option) {
                     return Array.from(option.querySelectorAll("[data-option]")).find(
                         (option) => option.selected
                     ).value;
@@ -1488,7 +1487,7 @@ function onloadVariants(section = document) {
             }
         }
         if (productSection.querySelector("[data-sticky-products]")) {
-            setTimeout(function() {
+            setTimeout(function () {
                 updateStickyOptions(
                     productWrapper,
                     productSection.querySelector("[data-sticky-products]"),
@@ -1501,11 +1500,11 @@ function onloadVariants(section = document) {
 
 function stickyProductOptions(section = document) {
     let productContainers = section.querySelectorAll("[data-sticky-products]");
-    Array.from(productContainers).forEach(function(container) {
+    Array.from(productContainers).forEach(function (container) {
         var stickyProductOptions =
             container.getElementsByClassName("productOption");
         if (stickyProductOptions.length > 0) {
-            Array.from(stickyProductOptions).forEach(function(productOption) {
+            Array.from(stickyProductOptions).forEach(function (productOption) {
                 productOption.addEventListener("change", () => {
                     let option_type = productOption
                         .closest("[data-product_variant_options]")
@@ -1548,7 +1547,7 @@ function updateStickyOptions(
         let divContent = document.createElement("div");
         divContent.innerHTML = getproductoptionsHtmls;
         let optionsId = divContent.querySelectorAll(".productOption");
-        Array.from(optionsId).forEach(function(option) {
+        Array.from(optionsId).forEach(function (option) {
             let optionsId = "sticky-" + option.id;
             option.setAttribute("id", optionsId);
             if (option_type == "button") {
@@ -1642,8 +1641,8 @@ function updateOptionsAvailability(
     if (optionSelectors && optionSelectors[0]) {
         productOptions[0]["values"].forEach((value, valueIndex) => {
             const combinationExists = product.some(
-                    (variant) => variant["option1"] === value && variant
-                ),
+                (variant) => variant["option1"] === value && variant
+            ),
                 availableVariantExists = product.some(
                     (variant) => variant["option1"] === value && variant["available"]
                 );
@@ -1657,16 +1656,16 @@ function updateOptionsAvailability(
             if (optionSelectors[1]) {
                 productOptions[1]["values"].forEach((value2, valueIndex2) => {
                     const combinationExists2 = product.some(
-                            (variant) =>
+                        (variant) =>
                             variant["option2"] === value2 &&
                             variant["option1"] === selectedVariant["option1"] &&
                             variant
-                        ),
+                    ),
                         availableVariantExists2 = product.some(
                             (variant) =>
-                            variant["option2"] === value2 &&
-                            variant["option1"] === selectedVariant["option1"] &&
-                            variant["available"]
+                                variant["option2"] === value2 &&
+                                variant["option1"] === selectedVariant["option1"] &&
+                                variant["available"]
                         );
                     classAddToSelector(
                         optionSelectors[1],
@@ -1678,18 +1677,18 @@ function updateOptionsAvailability(
                     if (optionSelectors[2]) {
                         productOptions[2]["values"].forEach((value3, valueIndex3) => {
                             const combinationExists3 = product.some(
-                                    (variant) =>
+                                (variant) =>
                                     variant["option3"] === value3 &&
                                     variant["option1"] === selectedVariant["option1"] &&
                                     variant["option2"] === selectedVariant["option2"] &&
                                     variant
-                                ),
+                            ),
                                 availableVariantExists3 = product.some(
                                     (variant) =>
-                                    variant["option3"] === value3 &&
-                                    variant["option1"] === selectedVariant["option1"] &&
-                                    variant["option2"] === selectedVariant["option2"] &&
-                                    variant["available"]
+                                        variant["option3"] === value3 &&
+                                        variant["option1"] === selectedVariant["option1"] &&
+                                        variant["option2"] === selectedVariant["option2"] &&
+                                        variant["available"]
                                 );
                             classAddToSelector(
                                 optionSelectors[2],
@@ -1715,7 +1714,7 @@ function updateInventroyBar(
     let productInventorys = document.querySelectorAll(
         "[data-product-inventory-bar-wrapper]"
     );
-    Array.from(productInventorys).forEach(function(productInventory) {
+    Array.from(productInventorys).forEach(function (productInventory) {
         if (productInventory) {
             let quantity = productInventory.dataset.stock;
             quantity = parseInt(quantity);
@@ -1776,8 +1775,8 @@ function collectionSwatch(section = document) {
     let elements = section.querySelectorAll(
         "[data-swatch-colors] .variant-option"
     );
-    Array.from(elements).forEach(function(element) {
-        element.addEventListener("change", function(e) {
+    Array.from(elements).forEach(function (element) {
+        element.addEventListener("change", function (e) {
             e.preventDefault();
             //get parent options
             let optionParent = element.closest("[data-swatch-colors]");
@@ -1805,13 +1804,13 @@ function updatePrice(productSection, selectedVariant) {
     let parentSection = productSection;
     if (
         productSection
-        .closest(".shopify-section")
-        .querySelector("[data-sticky-products]")
+            .closest(".shopify-section")
+            .querySelector("[data-sticky-products]")
     ) {
         parentSection = productSection.closest(".shopify-section");
     }
     const selectors = parentSection.querySelectorAll("[data-price]");
-    Array.from(selectors).forEach(function(priceContainer) {
+    Array.from(selectors).forEach(function (priceContainer) {
         let savingStatus = priceContainer.dataset.savingStatus;
         let savingtype = priceContainer.dataset.savingType;
         let savingContainer = priceContainer.querySelector("[data-price-saving]");
@@ -1843,7 +1842,7 @@ function updatePrice(productSection, selectedVariant) {
         let variantSkuContainers =
             productSection.querySelectorAll("[data-variant-sku]");
         if (variantSkuContainers) {
-            Array.from(variantSkuContainers).forEach(function(variantSkuContainer) {
+            Array.from(variantSkuContainers).forEach(function (variantSkuContainer) {
                 if (variantSkuContainer) {
                     variantSkuContainer.innerHTML = variantSku;
                 }
@@ -1858,8 +1857,8 @@ function updatePrice(productSection, selectedVariant) {
                     Shopify.formatMoney(selectedVariant.unit_price, moneyFormat) + " / ";
                 unitpriceText +=
                     selectedVariant.reference_value == 1 ?
-                    "" :
-                    selectedVariant.unit_price_measurement.reference_value;
+                        "" :
+                        selectedVariant.unit_price_measurement.reference_value;
                 unitpriceText +=
                     selectedVariant.unit_price_measurement.reference_unit + "</p>";
                 unitPriceSelector.innerHTML = unitpriceText;
@@ -1892,8 +1891,8 @@ function ProductButtonText(productWrapper, selectedVariant, variantInventory) {
     var termsConditionCheckbox = "";
     if (
         productWrapper
-        .closest(".shopify-section")
-        .querySelector("[data-sticky-products]")
+            .closest(".shopify-section")
+            .querySelector("[data-sticky-products]")
     ) {
         parentSection = productWrapper.closest(".shopify-section");
     }
@@ -1903,7 +1902,7 @@ function ProductButtonText(productWrapper, selectedVariant, variantInventory) {
         );
     }
     const selectors = parentSection.querySelectorAll("[data-add-to-cart]");
-    Array.from(selectors).forEach(function(cartButton) {
+    Array.from(selectors).forEach(function (cartButton) {
         if (cartButton.classList.contains('bundle-product-button')) return false;
         let cartButtonText = cartButton.querySelector("span");
         if (selectedVariant) {
@@ -1985,7 +1984,7 @@ function thumbnailChange(section = document) {
     let anchorList = section.querySelectorAll(anchorSelector);
     if (anchorList) {
         anchorList.forEach((link) => {
-            link.onclick = function(e) {
+            link.onclick = function (e) {
                 e.preventDefault();
                 let destination = link
                     .closest("[data-product-media]")
@@ -2010,11 +2009,11 @@ function bundleProductInit(section = document) {
     let bundleWrapper = section.querySelector('[data-product-bundle-wrapper]');
     if (bundleWrapper) {
         let productGrids = bundleWrapper.querySelectorAll('[data-product-grid]');
-        Array.from(productGrids).forEach(function(productGrid) {
+        Array.from(productGrids).forEach(function (productGrid) {
             let variantElement = productGrid.querySelector('[data-bundle-product-options]');
 
             if (variantElement) {
-                variantElement.addEventListener('change', function() {
+                variantElement.addEventListener('change', function () {
                     let selectedOption = variantElement.options[variantElement.selectedIndex];
                     if (selectedOption) {
                         let productId = productGrid.querySelector('.bundle-product-id');
@@ -2040,7 +2039,7 @@ function bundleProductInit(section = document) {
 
             let addToBundleBtn = productGrid.querySelector('[data-add-to-bundle]');
             if (addToBundleBtn) {
-                addToBundleBtn.addEventListener('click', function() {
+                addToBundleBtn.addEventListener('click', function () {
                     let productId = productGrid.querySelector('.bundle-product-id');
                     if (productId) {
                         if (addToBundleBtn.classList.contains('active')) {
@@ -2114,7 +2113,7 @@ function pickUpAvialabiliy(parentSection, variant) {
                     }
                     SidedrawerEventInit(parentSection);
                 })
-                .catch((e) => {});
+                .catch((e) => { });
         } else {
             pickupContent.innerHTML = "";
             pickupDrawer.innerHTML = "";
@@ -2129,7 +2128,7 @@ function SidedrawerEventInit(section = document) {
     let sideDraweropenElements = section.querySelectorAll(
         "[data-side-drawer-open]"
     );
-    Array.from(sideDraweropenElements).forEach(function(element) {
+    Array.from(sideDraweropenElements).forEach(function (element) {
         element.addEventListener("click", (event) => {
             event.preventDefault();
             if (section.classList && section.classList.contains("product__wrapper")) {
@@ -2200,7 +2199,7 @@ function SidedrawerEventInit(section = document) {
     let sideDrawercloseElements = section.querySelectorAll(
         "[data-side-drawer-close]"
     );
-    Array.from(sideDrawercloseElements).forEach(function(element) {
+    Array.from(sideDrawercloseElements).forEach(function (element) {
         element.addEventListener("click", (event) => {
             event.preventDefault();
 
@@ -2217,22 +2216,22 @@ function SidedrawerEventInit(section = document) {
                     recommendProducts.querySelector(".cart-recommandation-popup-inner") &&
                     recommendProducts.classList.contains("active")
                 ) {
-                    setTimeout(function() {
+                    setTimeout(function () {
                         recommendProducts.classList.remove("active");
                     }, 200);
-                    setTimeout(function() {
+                    setTimeout(function () {
                         sideDrawer.classList.remove("sidebar-visible", "popup-visible");
                         document.querySelector("body").classList.remove("no-scroll");
                         document.querySelector("body").classList.remove("popup-open");
                     }, 1000);
-                    setTimeout(function() {
+                    setTimeout(function () {
                         sideDrawer.style.display = "flex";
                     }, 500);
-                    setTimeout(function() {
+                    setTimeout(function () {
                         sideDrawer.style.display = "none";
                     }, 1500);
                 } else {
-                    setTimeout(function() {
+                    setTimeout(function () {
                         sideDrawer.style.display = "none";
                     }, 500);
                     sideDrawer.classList.remove("sidebar-visible", "popup-visible");
@@ -2287,8 +2286,8 @@ function get_header_height() {
                 .querySelector("body")
                 .style.setProperty("--headerHeight", `${stickyType.offsetHeight}px`);
         }
-        window.addEventListener("resize", function() {
-            setTimeout(function() {
+        window.addEventListener("resize", function () {
+            setTimeout(function () {
                 let stickyType = headerHeight.closest(".main-header");
                 let headerHeightset = stickyType.getBoundingClientRect().height;
                 if (stickyType.classList.contains("sticky-header")) {
@@ -2307,7 +2306,7 @@ function get_header_height() {
 
 function quickviewElements(section = document) {
     let quickviewElements = section.querySelectorAll("[data-quick-view]");
-    Array.from(quickviewElements).forEach(function(element) {
+    Array.from(quickviewElements).forEach(function (element) {
         initQuickviewAction(element);
     });
 }
@@ -2326,7 +2325,7 @@ function initQuickviewAction(element) {
             preLoadLoadGif;
         element.classList.add("disabled");
 
-        setTimeout(function() {
+        setTimeout(function () {
             document
                 .querySelector(".quickview-drawer")
                 .classList.add("sidebar-visible");
@@ -2348,7 +2347,7 @@ function initQuickviewAction(element) {
                     // setTimeout(function () {
                     popContainer.querySelector(".quickview-drawer-content").innerHTML =
                         sectionInnerHTML.innerHTML;
-                    setTimeout(function() {
+                    setTimeout(function () {
                         document.querySelector("body").classList.add("no-scroll");
                         onloadVariants(popContainer);
                         variant_selector(popContainer);
@@ -2369,7 +2368,7 @@ function initQuickviewAction(element) {
                 }
                 productTermhandler();
             })
-            .catch((e) => {});
+            .catch((e) => { });
     });
 }
 
@@ -2378,7 +2377,7 @@ function accordion() {
     var i;
 
     for (i = 0; i < acc.length; i++) {
-        acc[i].addEventListener("click", function() {
+        acc[i].addEventListener("click", function () {
             this.classList.toggle("active");
             var panel = this.nextElementSibling;
             if (panel.style.maxHeight) {
@@ -2390,7 +2389,7 @@ function accordion() {
     }
     let get = document.querySelector(".modal__close-button");
     if (get) {
-        get.addEventListener("click", function() {
+        get.addEventListener("click", function () {
             this.closest(".announcement-bar--content")
                 .querySelector(".active")
                 .classList.remove("active");
@@ -2401,12 +2400,12 @@ function accordion() {
 
 function lookbook(section = document) {
     let active = section.querySelectorAll(".hotspot-dot");
-    Array.from(active).forEach(function(active) {
-        active.addEventListener("click", function(e) {
+    Array.from(active).forEach(function (active) {
+        active.addEventListener("click", function (e) {
             e.preventDefault();
             let current = section.querySelectorAll(".product-hotspot.active");
             active.parentElement.classList.add("active");
-            Array.from(current).forEach(function(activeMenu) {
+            Array.from(current).forEach(function (activeMenu) {
                 if (activeMenu.classList.contains("active")) {
                     activeMenu.classList.remove("active");
                 }
@@ -2422,7 +2421,7 @@ function marqueeTextAutoplay(section = document) {
         let resizedMobile = false;
         let resizedDesktop = false;
         marqueeTextAutoplayInit(element);
-        window.addEventListener("resize", function() {
+        window.addEventListener("resize", function () {
             if (window.innerWidth > 767 && resizedDesktop == false) {
                 marqueeTextAutoplayInit(element);
                 resizedDesktop = true;
@@ -2469,7 +2468,7 @@ function countDownInit(element) {
         day = hour * 24,
         year = day * 365;
     var clearCountDown;
-    clearCountDown = setInterval(function() {
+    clearCountDown = setInterval(function () {
         let days = element.querySelector(".days");
         let lowest_price = element.closest(".lowest-price-offer");
         let saleParent = element.closest("[data-counter-sale]");
@@ -2517,7 +2516,7 @@ function countDownInit(element) {
 
 function getCountDownElments(section = document) {
     let countDownElements = section.querySelectorAll("[data-countdown-timer]");
-    Array.from(countDownElements).forEach(function(element) {
+    Array.from(countDownElements).forEach(function (element) {
         countDownInit(element);
     });
 }
@@ -2525,12 +2524,12 @@ function getCountDownElments(section = document) {
 function vertical_scroll(section = document) {
     let carouselElements = section.querySelectorAll("[data-carousal-container]");
 
-    Array.from(carouselElements).forEach(function(carousel) {
+    Array.from(carouselElements).forEach(function (carousel) {
         let slideButtons = carousel.querySelectorAll(".button_selector");
         let sectionCarousal = carousel.querySelector("[data-carousal]");
         let slidesSpeed = sectionCarousal.getAttribute("data-speed");
-        Array.from(slideButtons).forEach(function(element) {
-            element.addEventListener("click", function(e) {
+        Array.from(slideButtons).forEach(function (element) {
+            element.addEventListener("click", function (e) {
                 e.preventDefault();
                 let current = carousel.querySelector(".button_selector.selected");
                 let button_index = element.getAttribute("data-index");
@@ -2578,7 +2577,7 @@ function autoplay_slides(carousel) {
 
 function getcollageElments(section = document) {
     let collageElements = section.querySelectorAll("[data-testimonial-collage]");
-    Array.from(collageElements).forEach(function(element) {
+    Array.from(collageElements).forEach(function (element) {
         testimonial_collage(element);
     });
 }
@@ -2586,14 +2585,14 @@ function getcollageElments(section = document) {
 function testimonial_collage(element) {
     let bigItem = element.querySelectorAll(".testimonial-item");
     let smallItemWrapper = element.querySelectorAll(".testimonial-logo-wrapper");
-    Array.from(bigItem).forEach(function(bigItem) {
+    Array.from(bigItem).forEach(function (bigItem) {
         let bigItemAttribute = bigItem.getAttribute("data-index");
-        Array.from(smallItemWrapper).forEach(function(Itemsmall) {
+        Array.from(smallItemWrapper).forEach(function (Itemsmall) {
             let small_item_hover = Itemsmall.querySelectorAll(
                 ".testimonial-logo-holder"
             );
-            Array.from(small_item_hover).forEach(function(smallItem) {
-                smallItem.addEventListener("mouseover", function() {
+            Array.from(small_item_hover).forEach(function (smallItem) {
+                smallItem.addEventListener("mouseover", function () {
                     let smallItemAttribute = smallItem.getAttribute("data-index");
                     if (smallItem.classList.contains("active")) {
                         return false;
@@ -2622,8 +2621,8 @@ function tab_media_item() {
     let elements = document.querySelectorAll("[data-tab-media]");
     let dataIndex = "";
     if (elements) {
-        Array.from(elements).forEach(function(element) {
-            element.addEventListener("click", function(event) {
+        Array.from(elements).forEach(function (element) {
+            element.addEventListener("click", function (event) {
                 if (element.classList.contains("active")) return false;
                 let parent = element.closest(".shopify-section");
                 dataIndex = element.getAttribute("data-index");
@@ -2632,7 +2631,7 @@ function tab_media_item() {
                 if (currentActiveTab) {
                     currentActiveTab.classList.remove("active", "left", "right");
                 }
-                elements.forEach(function(innerelement, index) {
+                elements.forEach(function (innerelement, index) {
                     innerelement.classList.remove("left", "right");
                     if (dataIndex > index) {
                         innerelement.classList.add("left");
@@ -2654,15 +2653,16 @@ function initStoreLocator(section = document) {
         "&callback=initStoreMap";
     script.async = true;
     script.defer = true;
+    script.loading = 'async'
     document.body.appendChild(script);
 }
 // Initialize store locator
 async function getGeoDetails(geocoder, address) {
-    let getAddress = new Promise(function(resolve, reject) {
+    let getAddress = new Promise(function (resolve, reject) {
         geocoder.geocode({
-                address: address,
-            },
-            function(results, status) {
+            address: address,
+        },
+            function (results, status) {
                 if (status === "OK") {
                     resolve([
                         results[0].geometry.location.lat(),
@@ -2679,7 +2679,7 @@ async function getGeoDetails(geocoder, address) {
 
 function initStoreMap(section = document) {
     let storeLocatorItems = section.querySelectorAll("[data-store-locator-map]");
-    Array.from(storeLocatorItems).forEach(function(mapSelector) {
+    Array.from(storeLocatorItems).forEach(function (mapSelector) {
         setTimeout(() => {
             let geocoder = new google.maps.Geocoder();
             const storeLocatorItems = mapSelector
@@ -2733,7 +2733,7 @@ function initStoreMap(section = document) {
 
             let address = activeItem.getAttribute("data-address");
             let geoDetail = getGeoDetails(geocoder, address);
-            geoDetail.then(function(address) {
+            geoDetail.then(function (address) {
                 if (geoDetail != null) {
                     updateMap(address[0], address[1]);
                 }
@@ -2750,7 +2750,7 @@ function initStoreMap(section = document) {
 
                     item.classList.add("active");
                     let geoDetail = getGeoDetails(geocoder, address);
-                    geoDetail.then(function(address) {
+                    geoDetail.then(function (address) {
                         if (geoDetail != null) {
                             updateMap(address[0], address[1]);
                         }
@@ -2763,7 +2763,7 @@ function initStoreMap(section = document) {
 // Collapsible content
 function getAllDetails(section = document) {
     var details = section.querySelectorAll("details");
-    Array.from(details).forEach(function(detail) {
+    Array.from(details).forEach(function (detail) {
         detailsInit(detail);
     });
 }
@@ -2841,9 +2841,8 @@ class Accordion {
         // Set the element as "being expanding"
         this.isExpanding = true;
         const startHeight = `${this.el.offsetHeight}px`;
-        const endHeight = `${
-      this.summary.offsetHeight + this.content.offsetHeight
-    }px`;
+        const endHeight = `${this.summary.offsetHeight + this.content.offsetHeight
+            }px`;
 
         if (this.animation) {
             this.animation.cancel();
@@ -2884,13 +2883,13 @@ function videoBanner() {
     let radius = 20;
     let radiusincrement = 0;
     if (!imgbg) return false;
-    window.addEventListener("scroll", function() {
+    window.addEventListener("scroll", function () {
         if (isOnScreen(imgbg)) {
             increment = increment + 0.1;
             radiusincrement = radiusincrement + 1;
-            if (documentScrollTop < document.documentElement.scrollTop) {}
+            if (documentScrollTop < document.documentElement.scrollTop) { }
         } else {
-            if (documentScrollTop > document.documentElement.scrollTop) {}
+            if (documentScrollTop > document.documentElement.scrollTop) { }
         }
         documentScrollTop = document.documentElement.scrollTop;
     });
@@ -2901,7 +2900,7 @@ function initHotspot(section = document) {
     let crossProduct = section.querySelectorAll(".product-cross-icon");
     if (crossProduct) {
         Array.from(crossProduct).forEach((crossproduct) => {
-            crossproduct.addEventListener("click", function(e) {
+            crossproduct.addEventListener("click", function (e) {
                 e.preventDefault();
                 crossproduct
                     .closest(".hotspot-product-main-inner.active")
@@ -2915,7 +2914,7 @@ function initHotspot(section = document) {
     }
     if (hotspotId) {
         Array.from(hotspotId).forEach((product) => {
-            product.addEventListener("click", function(event) {
+            product.addEventListener("click", function (event) {
                 event.preventDefault();
                 if (this.classList.contains("active")) {
                     this.classList.remove("active");
@@ -2979,7 +2978,7 @@ function detect_active_testimonial() {
 }
 
 function testimonialInit() {
-    $("#testimonial-dots li").click(function() {
+    $("#testimonial-dots li").click(function () {
         $("#testimonial-dots li").removeClass("active");
         $(this).addClass("active");
         var get_slide = $(this).attr("data-class");
@@ -2987,7 +2986,7 @@ function testimonialInit() {
             .hide()
             .prependTo("#testimonial-cards")
             .fadeIn();
-        $.each($(".testimonial-item"), function(index, dp_item) {
+        $.each($(".testimonial-item"), function (index, dp_item) {
             // var item_height = $(dp_item).height();
             // $('.testimonial-slides').css('height',item_height+30);
             $(dp_item).attr("data-position", index + 1);
@@ -3012,14 +3011,14 @@ function vertical_carousal_scroll() {
 
 function collectionCarousal() {
     $(".collection-carousel-item.hover-effect").hover(
-        function() {
+        function () {
             $(this)
                 .closest(".collection-carousel-wrapper")
                 .find(".collection-carousel-item")
                 .addClass("sibling");
             $(this).removeClass("sibling");
         },
-        function() {
+        function () {
             $(".collection-carousel-item").removeClass("sibling");
         }
     );
@@ -3030,7 +3029,7 @@ function productRecommendations() {
     const productRecommendationsSections = document.querySelectorAll(
         "[product-recommendations]"
     );
-    Array.from(productRecommendationsSections).forEach(function(
+    Array.from(productRecommendationsSections).forEach(function (
         productRecommendationsSection
     ) {
         productRecommendationsInit(productRecommendationsSection);
@@ -3077,7 +3076,7 @@ function productRecommendationsInit(productRecommendationsSection) {
 // Recently viewed products
 function recentlyViewedProducts() {
     let rvpWrappers = document.querySelectorAll("[data-recent-viewed-products]");
-    Array.from(rvpWrappers).forEach(function(rvp) {
+    Array.from(rvpWrappers).forEach(function (rvp) {
         let currentProduct = parseInt(rvp.dataset.product);
         let section = rvp.closest(".shopify-section");
         let cookieName = "starlite-recently-viewed-products";
@@ -3142,7 +3141,7 @@ ytApiLoaded = true;
 
 function onYouTubeIframeAPIReady() {
     let youTubeVideos = document.querySelectorAll(".youtubeVideo");
-    Array.from(youTubeVideos).forEach(function(video) {
+    Array.from(youTubeVideos).forEach(function (video) {
         let divId = video.getAttribute("id");
         let vidId = video.getAttribute("data-id");
         //creates the player object
@@ -3200,18 +3199,18 @@ function onYouTubePlayerStateChange(event) {
 }
 
 function mp4VideoReady() {
-    document.querySelectorAll("video").forEach(function(video) {
-        video.onplay = function() {
+    document.querySelectorAll("video").forEach(function (video) {
+        video.onplay = function () {
             closeVideoMedia();
         };
     });
 }
 
 function vimeoVideoReady(section = document) {
-    section.querySelectorAll(".sr-vimeo-video").forEach(function(video) {
+    section.querySelectorAll(".sr-vimeo-video").forEach(function (video) {
         let divId = video.getAttribute("id");
         let player = new Vimeo.Player(divId);
-        player.on("play", function() {
+        player.on("play", function () {
             closeVideoMedia();
         });
     });
@@ -3219,7 +3218,7 @@ function vimeoVideoReady(section = document) {
 
 function customDropdownElements(section = document) {
     let customDropdowns = section.querySelectorAll(".detail-box");
-    Array.from(customDropdowns).forEach(function(dropdown) {
+    Array.from(customDropdowns).forEach(function (dropdown) {
         let dropdownButton = dropdown.querySelector(".detail-summary");
         if (dropdownButton) {
             dropdownButton.addEventListener("click", (event) => {
@@ -3240,7 +3239,7 @@ function customDropdownElements(section = document) {
                 );
                 // }
             });
-            dropdown.onkeydown = function(e) {
+            dropdown.onkeydown = function (e) {
                 if (dropdownButton.tagName != "BUTTON") {
                     if (e.keyCode == 13 || e.keyCode == 32) {
                         dropdownButton.click();
@@ -3261,7 +3260,7 @@ function customDropdownElements(section = document) {
                 // }
             });
         }
-        document.addEventListener("click", function(event) {
+        document.addEventListener("click", function (event) {
             let element = event.target;
             if (dropdown.contains(element) || element === dropdown) {
                 return false;
@@ -3284,11 +3283,11 @@ function onHoverMenuElements(section = document) {
     let onHoverMenuItems = section.querySelectorAll(
         ".categories-submenu-item"
     );
-    Array.from(onHoverMenuItems).forEach(function(menuElement) {
+    Array.from(onHoverMenuItems).forEach(function (menuElement) {
         menuElement.addEventListener("mouseover", () => {
             Array.from(
                 section.querySelectorAll(".categories-inner--submenu")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 if (menuElement.classList.contains("sub-category-menu")) {
                     let index = menuElement.dataset.index;
                     let contentElement = document.querySelector(
@@ -3308,7 +3307,7 @@ function onHoverMenuElements(section = document) {
     let onHoverMainNavElements = section.querySelectorAll(
         ".custom-details-disclosure"
     );
-    Array.from(onHoverMainNavElements).forEach(function(navElement) {
+    Array.from(onHoverMainNavElements).forEach(function (navElement) {
 
         navElement.addEventListener("mouseover", () => {
             // let delay = 0.1;
@@ -3323,17 +3322,17 @@ function onHoverMenuElements(section = document) {
             }
             Array.from(
                 document.querySelectorAll("[data-search-input]")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.value = '';
             });
             Array.from(
                 document.querySelectorAll("[data-result-container]")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.classList.add('hidden');
             });
             Array.from(
                 document.querySelectorAll("[data-search-drawer]")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.classList.add('hidden');
                 element.classList.remove('active');
             });
@@ -3341,7 +3340,7 @@ function onHoverMenuElements(section = document) {
 
             Array.from(
                 section.querySelectorAll(".category-custom-details-disclosure")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 if (element.hasAttribute("open")) {
                     element.classList.remove("open");
                     element.removeAttribute("open");
@@ -3351,7 +3350,7 @@ function onHoverMenuElements(section = document) {
 
             Array.from(
                 section.querySelectorAll(".custom-details-disclosure")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 if (navElement == element) {
                     navElement.setAttribute("open", '');
                     navElement.classList.add("open");
@@ -3361,7 +3360,7 @@ function onHoverMenuElements(section = document) {
                     element.classList.remove("open");
                     Array.from(
                         element.querySelectorAll(".sub-menu-custom-details-disclosure")
-                    ).forEach(function(childElement) {
+                    ).forEach(function (childElement) {
                         childElement.removeAttribute("open");
                     });
                 }
@@ -3382,11 +3381,11 @@ function onHoverMenuElements(section = document) {
     let onHoverSubMenuElements = section.querySelectorAll(
         ".sub-menu-custom-details-disclosure"
     );
-    Array.from(onHoverSubMenuElements).forEach(function(subMenuElement) {
+    Array.from(onHoverSubMenuElements).forEach(function (subMenuElement) {
         subMenuElement.addEventListener("mouseover", () => {
             Array.from(
                 document.querySelectorAll(".sub-menu-custom-details-disclosure")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 if (subMenuElement == element) {
                     element.setAttribute("open", "");
                 } else {
@@ -3398,24 +3397,24 @@ function onHoverMenuElements(section = document) {
     let categoriesSelectors = section.querySelectorAll(
         ".category-custom-details-disclosure"
     );
-    Array.from(categoriesSelectors).forEach(function(categoriesSelector) {
+    Array.from(categoriesSelectors).forEach(function (categoriesSelector) {
         categoriesSelector.addEventListener("click", () => {
-            setTimeout(function() {
+            setTimeout(function () {
                 if (categoriesSelector.hasAttribute("open")) {
 
                     Array.from(
                         document.querySelectorAll("[data-search-input]")
-                    ).forEach(function(element) {
+                    ).forEach(function (element) {
                         element.value = '';
                     });
                     Array.from(
                         document.querySelectorAll("[data-result-container]")
-                    ).forEach(function(element) {
+                    ).forEach(function (element) {
                         element.classList.add('hidden');
                     });
                     Array.from(
                         document.querySelectorAll("[data-search-drawer]")
-                    ).forEach(function(element) {
+                    ).forEach(function (element) {
                         element.classList.add('hidden');
                         element.classList.remove('active');
                     });
@@ -3432,14 +3431,14 @@ function onHoverMenuElements(section = document) {
 function collectionTabs(section = document) {
     let tabs = section.querySelectorAll(".product-tab-item");
     setTimeout(() => {
-        Array.from(section.querySelectorAll('.tab-contents-item.hidden')).forEach(function(tabContent) {
-            Array.from(tabContent.querySelectorAll('[data-product-grid]')).forEach(function(item) {
+        Array.from(section.querySelectorAll('.tab-contents-item.hidden')).forEach(function (tabContent) {
+            Array.from(tabContent.querySelectorAll('[data-product-grid]')).forEach(function (item) {
                 item.classList.remove('aos-animate');
             })
         })
     }, 1000);
 
-    Array.from(tabs).forEach(function(tab) {
+    Array.from(tabs).forEach(function (tab) {
         tab.addEventListener("click", () => {
             let parentSection = tab.closest('.shopify-section');
             let current = parentSection.querySelector(".product-tab-item.active");
@@ -3451,17 +3450,17 @@ function collectionTabs(section = document) {
             let sectionElement = parentSection.querySelector('#' + activeTab);
             // 👇️ hides element (still takes up space on the page)
             let contents = parentSection.querySelectorAll(".tab-contents-item");
-            Array.from(contents).forEach(function(content) {
+            Array.from(contents).forEach(function (content) {
                 if (content.id === activeTab) {
                     content.classList.remove("hidden");
                     setTimeout(() => {
-                        Array.from(content.querySelectorAll('[data-product-grid]')).forEach(function(item) {
+                        Array.from(content.querySelectorAll('[data-product-grid]')).forEach(function (item) {
                             item.classList.add('aos-animate');
                         })
                     }, 100);
                 } else {
                     content.classList.add("hidden");
-                    Array.from(content.querySelectorAll('[data-product-grid]')).forEach(function(item) {
+                    Array.from(content.querySelectorAll('[data-product-grid]')).forEach(function (item) {
                         item.classList.remove('aos-animate');
                     })
                 }
@@ -3494,7 +3493,7 @@ function featuredImages(section = document) {
     let featuredImageWrapper = section.querySelectorAll(
         "[data-featured-image-wrapper]"
     );
-    Array.from(featuredImageWrapper).forEach(function(wrapper) {
+    Array.from(featuredImageWrapper).forEach(function (wrapper) {
         let windowTop = window.pageYOffset;
         let elementBottom = wrapper.offsetTop + wrapper.offsetHeight;
         let windowBottom = windowTop + window.innerHeight;
@@ -3517,10 +3516,10 @@ function featuredImages(section = document) {
                     "transform: translate3d(0px, -20vw, 0px";
             }
         }
-        window.addEventListener("scroll", function() {
+        window.addEventListener("scroll", function () {
             if (isOnScreen(wrapper)) {
                 Array.from(wrapper.querySelectorAll("[data-featured-image]")).forEach(
-                    function(fImage) {
+                    function (fImage) {
                         let min = 0;
                         if (fImage.classList.contains("item-second")) {
                             min = -10;
@@ -3549,7 +3548,7 @@ function featuredImages(section = document) {
 function announcementCollapsiblecontent(section = document) {
     let toggle_btn = section.querySelectorAll(".announcement-btn");
     let contents = section.querySelectorAll(".announcement-dropdown");
-    Array.from(toggle_btn).forEach(function(btn) {
+    Array.from(toggle_btn).forEach(function (btn) {
         btn.addEventListener("click", () => {
             let current = section.querySelector(".announcement-btn.active");
             // if (current) {
@@ -3569,7 +3568,7 @@ function announcementCollapsiblecontent(section = document) {
             let activeTab = btn.getAttribute("data-toggle");
             //let sectionElement = document.getElementById(activeTab);
             // 👇️ hides element (still takes up space on the page)
-            Array.from(contents).forEach(function(content) {
+            Array.from(contents).forEach(function (content) {
                 if (content.id === activeTab) {
                     content.classList.toggle("show");
                 } else {
@@ -3583,7 +3582,7 @@ function announcementCollapsiblecontent(section = document) {
 function headerNavigationPosition(section = document) {
     if (window.innerWidth < 992) return false;
     let allNavigations = section.querySelectorAll("[data-navigation-item]");
-    Array.from(allNavigations).forEach(function(navItem) {
+    Array.from(allNavigations).forEach(function (navItem) {
         navItem.classList.remove("left-menu");
         let windowSize = window.innerWidth - 200;
         let currentPosition = navItem.offsetLeft + navItem.clientWidth;
@@ -3598,9 +3597,9 @@ function headerNavigationPosition(section = document) {
     });
 }
 window.addEventListener("resize", (event) => {
-    setTimeout(function() {
+    setTimeout(function () {
         let sliderElements = document.querySelectorAll("[data-slideshow]");
-        Array.from(sliderElements).forEach(function(selector) {
+        Array.from(sliderElements).forEach(function (selector) {
             if (!selector.classList.contains("flickity-enabled")) {
                 slideshowInit(selector);
             }
@@ -3627,8 +3626,8 @@ window.addEventListener("resize", (event) => {
         if (document.querySelector(".category-custom-details-disclosure")) {
             if (
                 document
-                .querySelector(".category-custom-details-disclosure")
-                .hasAttribute("open")
+                    .querySelector(".category-custom-details-disclosure")
+                    .hasAttribute("open")
             ) {
                 document
                     .querySelector(".category-custom-details-disclosure")
@@ -3646,7 +3645,7 @@ function outSideClickTrigger(section = document) {
     let elementList = section.querySelectorAll(
         "[data-humburger-body],[data-hamburger-menu],.compare-modal-content,[data-button-compare],[data-quick-view],.side-drawer-content,.product-menus-list-item,[data-side-drawer-open],.sr-product-model-item,.header-top-wrap,.header-search,.search-content,[data-search-open],.header-categories-wrapper,.category-custom-details-disclosure,.custom-details-disclosure,.sub-menu-custom-details-disclosure, .announcement-dropdown,.popup-content-inner,[data-cart-drwaer-body]"
     );
-    Array.from(elementList).forEach(function(element) {
+    Array.from(elementList).forEach(function (element) {
         element.addEventListener("mouseover", () => {
             mouse_is_inside = true;
         });
@@ -3656,7 +3655,7 @@ function outSideClickTrigger(section = document) {
         });
     });
 
-    document.addEventListener("click", function() {
+    document.addEventListener("click", function () {
         if (!mouse_is_inside) {
             document.querySelector("body").classList.remove("no-scroll");
             document.querySelector("body").classList.remove("popup-open");
@@ -3693,19 +3692,19 @@ function outSideClickTrigger(section = document) {
             }
             Array.from(
                 document.querySelectorAll(".categories-inner--submenu")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.classList.add("hidden");
             });
             Array.from(
                 document.querySelectorAll(".category-custom-details-disclosure")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.removeAttribute("open");
                 document.querySelector("body").classList.remove("megamenu-open");
             });
         }
     });
 
-    document.addEventListener("keyup", function(event) {
+    document.addEventListener("keyup", function (event) {
         if (event.keyCode == 27) {
             let searchDrawer = document.querySelector("[data-search-drawer]");
             if (searchDrawer) {
@@ -3740,21 +3739,21 @@ function outSideClickTrigger(section = document) {
             }
             Array.from(
                 document.querySelectorAll(".categories-inner--submenu")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.classList.add("hidden");
             });
             Array.from(
                 document.querySelectorAll(".category-custom-details-disclosure")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.removeAttribute("open");
                 document.querySelector("body").classList.remove("megamenu-open");
             });
             let sideDraweropenElements =
                 section.querySelectorAll("[data-side-drawer]");
-            Array.from(sideDraweropenElements).forEach(function(sideDrawer) {
+            Array.from(sideDraweropenElements).forEach(function (sideDrawer) {
                 if (sideDrawer.classList.contains("collection-filter-sidebar"))
                     return false;
-                setTimeout(function() {
+                setTimeout(function () {
                     sideDrawer.style.display = "none";
                 }, 300);
                 sideDrawer.classList.remove("sidebar-visible", "popup-visible");
@@ -3764,8 +3763,8 @@ function outSideClickTrigger(section = document) {
                     if (previousFocusElement.classList.contains("product-quickview")) {
                         if (
                             previousFocusElement
-                            .closest("[data-product-grid]")
-                            .querySelector(".product-title")
+                                .closest("[data-product-grid]")
+                                .querySelector(".product-title")
                         ) {
                             previousFocusElement
                                 .closest("[data-product-grid]")
@@ -3790,16 +3789,16 @@ function outSideClickTrigger(section = document) {
         }
     });
 
-    document.addEventListener("mouseover", function() {
+    document.addEventListener("mouseover", function () {
         if (!mouse_is_inside) {
             Array.from(
                 document.querySelectorAll(".categories-inner--submenu")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.classList.add("hidden");
             });
             Array.from(
                 document.querySelectorAll(".custom-details-disclosure")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.removeAttribute("open");
                 element.classList.remove("open");
                 element
@@ -3808,7 +3807,7 @@ function outSideClickTrigger(section = document) {
             });
             Array.from(
                 document.querySelectorAll(".sub-menu-custom-details-disclosure")
-            ).forEach(function(element) {
+            ).forEach(function (element) {
                 element.removeAttribute("open");
             });
         }
@@ -3836,7 +3835,7 @@ function onScrollImageWithText() {
     lastScroll = st <= 0 ? 0 : st;
     let imageCarousels = document.querySelectorAll("[data-image-with-text-grid]");
     if (imageCarousels) {
-        Array.from(imageCarousels).forEach(function(imageCarousel) {
+        Array.from(imageCarousels).forEach(function (imageCarousel) {
             const original_width = imageCarousel.offsetWidth;
             let children = imageCarousel.getElementsByClassName(
                 "image-with-text-content"
@@ -3878,10 +3877,10 @@ function scrollTop() {
     if (!back_to_top) {
         return false;
     } else {
-        back_to_top.addEventListener("click", function() {
+        back_to_top.addEventListener("click", function () {
             topFunction();
         });
-        window.onscroll = function() {
+        window.onscroll = function () {
             if (document.documentElement.scrollTop > 900) {
                 back_to_top.classList.remove("hidden");
                 back_to_top.classList.add("show");
@@ -3905,9 +3904,9 @@ function productOnHoverQucikviewButton(section = document) {
     let hoverelements = document.querySelectorAll(
         ".product-card-item[data-product-hover]"
     );
-    Array.from(hoverelements).forEach(function(hoverelement) {
+    Array.from(hoverelements).forEach(function (hoverelement) {
         if (hoverelement) {
-            hoverelement.addEventListener("mouseover", function(element) {
+            hoverelement.addEventListener("mouseover", function (element) {
                 let heightBase = 0;
                 if (window.innerWidth > 1024) {
                     if (hoverelement.querySelector(".product-quickview-button")) {
@@ -3919,13 +3918,13 @@ function productOnHoverQucikviewButton(section = document) {
                         heightBase = imageHeight + infoHeight;
                         const actionsHeight =
                             hoverelement.querySelector(".product-quickview-button")
-                            .offsetHeight || 0;
+                                .offsetHeight || 0;
                         const heightExpanded = heightBase + actionsHeight;
                         hoverelement.querySelector(".product-card").style.height =
                             heightExpanded + "px";
                         hoverelement.style.height = heightBase + "px";
                         if (!hoverelement.closest(".flickity-enabled")) {
-                            Array.from(hoverelements).forEach(function(element) {
+                            Array.from(hoverelements).forEach(function (element) {
                                 element.querySelector(".product-card").style.zIndex = "1";
                             });
                             hoverelement.querySelector(".product-card").style.zIndex = "2";
@@ -3933,13 +3932,13 @@ function productOnHoverQucikviewButton(section = document) {
                     }
                 }
             });
-            hoverelement.addEventListener("mouseleave", function(element) {
+            hoverelement.addEventListener("mouseleave", function (element) {
                 if (window.innerWidth > 1024) {
                     if (hoverelement.querySelector(".product-quickview-button")) {
                         hoverelement.querySelector(".product-card").style.height = null;
                         hoverelement.style.height = null;
                         if (!hoverelement.closest(".flickity-enabled")) {
-                            Array.from(hoverelements).forEach(function(element) {
+                            Array.from(hoverelements).forEach(function (element) {
                                 element.querySelector(".product-card").style.zIndex = null;
                             });
                             hoverelement.querySelector(".product-card").style.zIndex = null;
@@ -4012,7 +4011,7 @@ function updateCompareProducts(currentElement, method) {
         if (method == "add") {
             if (!cvProducts.includes(getProductid)) {
                 cvProducts.push(getProductid);
-                Array.from(select_checkbox).forEach(function(checked_box) {
+                Array.from(select_checkbox).forEach(function (checked_box) {
                     let getProductid = parseInt(
                         checked_box.getAttribute("data-product-id")
                     );
@@ -4043,7 +4042,7 @@ function updateCompareProducts(currentElement, method) {
                 let index = cvProducts.indexOf(getProductid);
                 if (index > -1) {
                     cvProducts.splice(index, 1);
-                    Array.from(select_checkbox).forEach(function(checked_box) {
+                    Array.from(select_checkbox).forEach(function (checked_box) {
                         checked_box.setAttribute("checked", false);
                         checked_box.closest(".compare-checkbox").classList.remove("checked_label");
                         let getProductid = parseInt(
@@ -4111,8 +4110,8 @@ function updateCompareProducts(currentElement, method) {
 
 function compareBarViewToggle(section = document) {
     let toggleButtons = section.querySelectorAll(".compact-view-button");
-    Array.from(toggleButtons).forEach(function(toggleButton) {
-        toggleButton.addEventListener("click", function(event) {
+    Array.from(toggleButtons).forEach(function (toggleButton) {
+        toggleButton.addEventListener("click", function (event) {
             if (toggleButton.parentElement.classList.contains("compact-view")) {
                 toggleButton.parentElement.classList.remove("compact-view");
             } else {
@@ -4148,12 +4147,12 @@ function getCompareGridData(products) {
                     .getAttribute("data-products-count");
                 let removeItems = document.querySelectorAll("[data-remove-icon]");
                 removeCompareGridData(removeItems);
-                setTimeout(function() {
+                setTimeout(function () {
                     if (modelProductcount == 0) {
                         if (
                             compareModelInfo
-                            .closest("[data-compare-product-wrapper]")
-                            .querySelector(".compare-basket")
+                                .closest("[data-compare-product-wrapper]")
+                                .querySelector(".compare-basket")
                         ) {
                             compareModelInfo
                                 .closest("[data-compare-product-wrapper]")
@@ -4162,8 +4161,8 @@ function getCompareGridData(products) {
                         }
                         if (
                             compareModelInfo
-                            .closest("[data-compare-product-wrapper]")
-                            .querySelector(".compare-modal-results")
+                                .closest("[data-compare-product-wrapper]")
+                                .querySelector(".compare-modal-results")
                         ) {
                             compareModelInfo.querySelector(
                                 ".compare-modal-results"
@@ -4171,8 +4170,8 @@ function getCompareGridData(products) {
                         }
                         if (
                             compareModelInfo
-                            .closest("[data-compare-product-wrapper]")
-                            .querySelector(".empty-modal-info")
+                                .closest("[data-compare-product-wrapper]")
+                                .querySelector(".empty-modal-info")
                         ) {
                             compareModelInfo
                                 .querySelector(".compare-modal-results")
@@ -4185,8 +4184,8 @@ function getCompareGridData(products) {
                         if (compareModelInfo.closest(".compare-modal-results")) {
                             if (
                                 compareModelInfo
-                                .closest(".compare-modal-results")
-                                .querySelector(".compare-modal-results")
+                                    .closest(".compare-modal-results")
+                                    .querySelector(".compare-modal-results")
                             ) {
                                 compareModelInfo.querySelector(
                                     ".compare-modal-results"
@@ -4194,8 +4193,8 @@ function getCompareGridData(products) {
                             }
                             if (
                                 compareModelInfo
-                                .closest(".compare-modal-results")
-                                .querySelector(".empty-modal-info")
+                                    .closest(".compare-modal-results")
+                                    .querySelector(".empty-modal-info")
                             ) {
                                 compareModelInfo
                                     .querySelector(".compare-modal-results")
@@ -4215,8 +4214,8 @@ function getCompareGridData(products) {
 }
 
 function removeCompareGridData(removeItems) {
-    Array.from(removeItems).forEach(function(element) {
-        element.addEventListener("click", function(event) {
+    Array.from(removeItems).forEach(function (element) {
+        element.addEventListener("click", function (event) {
             event.preventDefault();
             let cookieName = "products-compare";
             //let getProductid = currentElement.getAttribute('data-product-id');
@@ -4235,11 +4234,11 @@ function removeCompareGridData(removeItems) {
             let select_checkbox = document.querySelectorAll(
                 '.js-compare-checkbox[data-product-id="' + removeProductId + '"]'
             );
-            Array.from(select_checkbox).forEach(function(checked_box) {
+            Array.from(select_checkbox).forEach(function (checked_box) {
                 if (
                     checked_box
-                    .closest(".compare-checkbox")
-                    .classList.contains("checked_label")
+                        .closest(".compare-checkbox")
+                        .classList.contains("checked_label")
                 ) {
                     checked_box
                         .closest(".compare-checkbox")
@@ -4263,8 +4262,8 @@ function removeCompareGridData(removeItems) {
                     .classList.remove("open");
                 if (
                     document
-                    .querySelector("body")
-                    .classList.contains("compare-popup-open")
+                        .querySelector("body")
+                        .classList.contains("compare-popup-open")
                 ) {
                     document.querySelector("body").classList.remove("compare-popup-open");
                     document.querySelector("body").classList.remove("no-scroll");
@@ -4302,7 +4301,7 @@ function compareButtonContent(section = document) {
     let compareWrapper = section.querySelector(
         ".compare-modal-content[data-side-drawer]"
     );
-    compareButton.addEventListener("click", function() {
+    compareButton.addEventListener("click", function () {
         if (compareWrapper) {
             if (compareWrapper.classList.contains("popup")) {
                 compareWrapper.classList.add("popup-visible");
@@ -4334,7 +4333,7 @@ function checkedboxCookies() {
         }
     }
 
-    Array.from(select_checkbox).forEach(function(checked_box) {
+    Array.from(select_checkbox).forEach(function (checked_box) {
         let getProductid = parseInt(checked_box.getAttribute("data-product-id"));
         if (cvProducts.includes(getProductid)) {
             checked_box.setAttribute("checked", true);
@@ -4364,7 +4363,7 @@ function CloseCompareModel(section = document) {
     let CloseCompareModelElements = section.querySelectorAll(
         "[data-compare-model-close]"
     );
-    Array.from(CloseCompareModelElements).forEach(function(drawer_element) {
+    Array.from(CloseCompareModelElements).forEach(function (drawer_element) {
         drawer_element.addEventListener("click", (event) => {
             event.preventDefault();
             let sideDrawers = drawer_element.closest("[data-side-drawer]");
@@ -4375,8 +4374,8 @@ function CloseCompareModel(section = document) {
                 }
                 if (
                     document
-                    .querySelector("body")
-                    .classList.contains("compare-popup-open")
+                        .querySelector("body")
+                        .classList.contains("compare-popup-open")
                 ) {
                     document.querySelector("body").classList.remove("compare-popup-open");
                     document.querySelector("body").classList.remove("no-scroll");
@@ -4386,7 +4385,7 @@ function CloseCompareModel(section = document) {
     });
     let close_button = document.querySelector("#closeButton");
     if (close_button) {
-        close_button.addEventListener("click", function(e) {
+        close_button.addEventListener("click", function (e) {
             document.querySelector(".compare-basket").classList.remove("open");
         });
     }
@@ -4423,16 +4422,16 @@ function showMoremedia(section = document) {
     let showMoreButton = document.getElementById("showMoreButton");
     let mediaItems = document.querySelectorAll(".featured_product_image_item");
     if (showMoreButton) {
-        showMoreButton.addEventListener("click", function() {
+        showMoreButton.addEventListener("click", function () {
             let allMediaVisible = showMoreButton.textContent === "Show More";
-            mediaItems.forEach(function(mediaItem, index) {
+            mediaItems.forEach(function (mediaItem, index) {
                 if (index > 3) {
                     mediaItem.classList.toggle("hidden-media", !allMediaVisible);
                 }
             });
             showMoreButton.textContent = allMediaVisible ? "Show Less" : "Show More";
             if (allMediaVisible) {
-                setTimeout(function() {
+                setTimeout(function () {
                     let lastMediaItem = mediaItems[mediaItems.length - 1];
                     lastMediaItem.scrollIntoView();
                 }, 100);
@@ -4466,13 +4465,13 @@ function mobileNavigation(_section = document) {
     if (header) {
         let mobileMenuSelector = header.querySelector("[data-mobile-menu]");
         if (mobileMenuSelector) {
-            mobileMenuSelector.addEventListener("click", function(event) {
+            mobileMenuSelector.addEventListener("click", function (event) {
                 event.preventDefault();
                 if (mobileMenuSelector.classList.contains("active")) {
                     mobileMenuSelector.classList.remove("active");
                     document.querySelector("body").classList.remove("nav-open");
                     setTimeout(() => {
-                        Array.from(header.querySelectorAll(".child")).forEach(function(
+                        Array.from(header.querySelectorAll(".child")).forEach(function (
                             menu
                         ) {
                             DOMAnimations.slideUp(menu);
@@ -4483,7 +4482,7 @@ function mobileNavigation(_section = document) {
                     document.querySelector("body").classList.add("nav-open");
                 }
             });
-            document.addEventListener("click", function(event) {
+            document.addEventListener("click", function (event) {
                 let element = event.target;
                 if (
                     mobileMenuSelector.contains(element) ||
@@ -4497,7 +4496,7 @@ function mobileNavigation(_section = document) {
                         mobileMenuSelector.classList.remove("active");
                         document.querySelector("body").classList.remove("nav-open");
                         setTimeout(() => {
-                            Array.from(header.querySelectorAll(".child")).forEach(function(
+                            Array.from(header.querySelectorAll(".child")).forEach(function (
                                 menu
                             ) {
                                 DOMAnimations.slideUp(menu);
@@ -4509,8 +4508,8 @@ function mobileNavigation(_section = document) {
         }
 
         let subMenuSelectors = header.querySelectorAll("[data-submenu-trigger]");
-        Array.from(subMenuSelectors).forEach(function(subMenu) {
-            subMenu.addEventListener("click", function(event) {
+        Array.from(subMenuSelectors).forEach(function (subMenu) {
+            subMenu.addEventListener("click", function (event) {
                 event.preventDefault();
                 let subChildSelector = subMenu.dataset.submenuTrigger;
                 let subChild = header.querySelector(
@@ -4533,8 +4532,8 @@ function mobileNavigation(_section = document) {
         });
 
         let menuTabs = header.querySelectorAll(".menu-tab");
-        Array.from(menuTabs).forEach(function(tab) {
-            tab.addEventListener("click", function(event) {
+        Array.from(menuTabs).forEach(function (tab) {
+            tab.addEventListener("click", function (event) {
                 event.preventDefault();
                 if (tab.classList.contains("active")) return false;
                 let activeMenuTab = header.querySelector(".menu-tab.active");
@@ -4546,7 +4545,7 @@ function mobileNavigation(_section = document) {
                 let currentTabContent = header.querySelector(".tabcontent.active");
                 if (currentTabContent && tabContent) {
                     Array.from(currentTabContent.querySelectorAll(".child")).forEach(
-                        function(menu) {
+                        function (menu) {
                             DOMAnimations.slideUp(menu);
                         }
                     );
@@ -4563,7 +4562,7 @@ function mobileNavigation(_section = document) {
             header.dataset.stickyType === "on_scroll"
         ) {
             let windowScrollTop = window.scrollY;
-            document.addEventListener("scroll", function() {
+            document.addEventListener("scroll", function () {
                 let scrollHeight = header.offsetHeight * 2;
                 if (window.scrollY > scrollHeight) {
                     if (windowScrollTop > window.scrollY) {
@@ -4579,7 +4578,7 @@ function mobileNavigation(_section = document) {
                             if (!document.querySelector("body").classList.contains('hamburger-open')) {
                                 header.parentElement.classList.add("sticky-header-hidden");
                             }
-                            setTimeout(function() {
+                            setTimeout(function () {
                                 header.parentElement.classList.add("scroll-sticky");
                             }, 500);
                             document
@@ -4624,11 +4623,11 @@ function mobileNavigation(_section = document) {
 
 function productGiftOptions(section = document) {
     let giftCardWrappers = section.querySelectorAll("[data-gift-card-box]");
-    Array.from(giftCardWrappers).forEach(function(giftCard) {
+    Array.from(giftCardWrappers).forEach(function (giftCard) {
         let jsCheck = giftCard.querySelector("[data-js-gift-card-selector]");
         if (jsCheck) {
             jsCheck.disabled = false;
-            jsCheck.addEventListener("click", function() {
+            jsCheck.addEventListener("click", function () {
                 let giftCardContent = giftCard.querySelector(
                     "[data-gift-card-content]"
                 );
@@ -4660,7 +4659,7 @@ function productGiftOptions(section = document) {
 function colorMode() {
     let checkboxToggles = document.querySelectorAll(".toggle-checkbox");
 
-    Array.from(checkboxToggles).forEach(function(checkboxToggle) {
+    Array.from(checkboxToggles).forEach(function (checkboxToggle) {
         checkboxToggle.addEventListener("change", () => {
             if (checkboxToggle.checked) {
                 document.querySelector("html").setAttribute("color-mode", "dark");
@@ -4678,8 +4677,8 @@ function colorMode() {
 
 function quickNav(section = document) {
     let quickNav = section.querySelectorAll(".product-filter-boxes button");
-    Array.from(quickNav).forEach(function(quickNav) {
-        quickNav.addEventListener("click", function(e) {
+    Array.from(quickNav).forEach(function (quickNav) {
+        quickNav.addEventListener("click", function (e) {
             e.preventDefault();
             quickNav
                 .closest(".product-filter-boxes")
@@ -4710,8 +4709,8 @@ function getSelectedvalue(section = document) {
             let Levelonevalues = Parentelement.querySelectorAll(
                 "li.custom-select__option"
             );
-            Array.from(Levelonevalues).forEach(function(Levelonevalue) {
-                Levelonevalue.addEventListener("click", function(e) {
+            Array.from(Levelonevalues).forEach(function (Levelonevalue) {
+                Levelonevalue.addEventListener("click", function (e) {
                     let setDatavalue = false;
                     e.preventDefault();
                     getDatavalue = this.getAttribute("data-value");
@@ -4732,7 +4731,7 @@ function getSelectedvalue(section = document) {
                             let LevelonevaluesTwo = ParentelementTwo.querySelectorAll(
                                 "li.custom-select__option"
                             );
-                            Array.from(LevelonevaluesTwo).forEach(function(LevelTwovalue) {
+                            Array.from(LevelonevaluesTwo).forEach(function (LevelTwovalue) {
                                 let getDatavalueTwo =
                                     LevelTwovalue.getAttribute("data-parent-handle");
                                 if (getDatavalueTwo.includes(getDatavalue)) {
@@ -4752,8 +4751,8 @@ function getSelectedvalue(section = document) {
                                         "disabled_btn"
                                     );
                                     let placeholderTextTwo = LevelTwovalue.closest(
-                                            ".custom-select"
-                                        )
+                                        ".custom-select"
+                                    )
                                         .querySelector("button span.text_btn")
                                         .getAttribute("data-placeholder-text");
                                     selectValueTwo.querySelector(
@@ -4773,7 +4772,7 @@ function getSelectedvalue(section = document) {
                                         .classList.remove("disabled_btn");
                                 }
 
-                                LevelTwovalue.addEventListener("click", function(e) {
+                                LevelTwovalue.addEventListener("click", function (e) {
                                     e.preventDefault();
                                     let setsecondDatavalue = false;
                                     getDatavalueThree = this.getAttribute("data-value");
@@ -4797,7 +4796,7 @@ function getSelectedvalue(section = document) {
                                                 ParentelementThree.querySelectorAll(
                                                     "li.custom-select__option"
                                                 );
-                                            Array.from(LevelonevaluesThree).forEach(function(
+                                            Array.from(LevelonevaluesThree).forEach(function (
                                                 LevelThreevalue
                                             ) {
                                                 let parentgetDatavalueThree =
@@ -4833,7 +4832,7 @@ function getSelectedvalue(section = document) {
                                                         .querySelector("[data-navigation-url]")
                                                         .classList.remove("disabled_btn");
                                                 }
-                                                LevelThreevalue.addEventListener("click", function(e) {
+                                                LevelThreevalue.addEventListener("click", function (e) {
                                                     let getUrl = this.getAttribute("data-url");
                                                     if (getUrl != "") {
                                                         let getValuetext = this.querySelector(
@@ -4950,8 +4949,8 @@ function newsletterofferPopup() {
     }
 }
 var DOMAnimations = {
-    slideUp: function(element, duration = 500) {
-        return new Promise(function(resolve, reject) {
+    slideUp: function (element, duration = 500) {
+        return new Promise(function (resolve, reject) {
             element.style.height = element.offsetHeight + "px";
             element.style.transitionProperty = `height, margin, padding`;
             element.style.transitionDuration = duration + "ms";
@@ -4962,7 +4961,7 @@ var DOMAnimations = {
             element.style.paddingBottom = 0;
             element.style.marginTop = 0;
             element.style.marginBottom = 0;
-            window.setTimeout(function() {
+            window.setTimeout(function () {
                 element.style.display = "none";
                 element.style.removeProperty("height");
                 element.style.removeProperty("padding-top");
@@ -4977,8 +4976,8 @@ var DOMAnimations = {
         });
     },
 
-    slideDown: function(element, duration = 500) {
-        return new Promise(function(resolve, reject) {
+    slideDown: function (element, duration = 500) {
+        return new Promise(function (resolve, reject) {
             element.style.removeProperty("display");
             let display = window.getComputedStyle(element).display;
 
@@ -5000,7 +4999,7 @@ var DOMAnimations = {
             element.style.removeProperty("padding-bottom");
             element.style.removeProperty("margin-top");
             element.style.removeProperty("margin-bottom");
-            window.setTimeout(function() {
+            window.setTimeout(function () {
                 element.style.removeProperty("height");
                 element.style.removeProperty("overflow");
                 element.style.removeProperty("transition-duration");
@@ -5009,7 +5008,7 @@ var DOMAnimations = {
         });
     },
 
-    slideToggle: function(element, duration = 500) {
+    slideToggle: function (element, duration = 500) {
         if (window.getComputedStyle(element).display === "none") {
             return this.slideDown(element, duration);
         } else {
@@ -5017,7 +5016,7 @@ var DOMAnimations = {
         }
     },
 
-    classToggle: function(element, className) {
+    classToggle: function (element, className) {
         if (element.classList.contains(className)) {
             element.classList.remove(className);
         } else {
@@ -5042,7 +5041,7 @@ function toggleStoredetailsPopup(event) {
     event.preventDefault();
     let element = event.target;
     let storeDetailsElements = document.querySelectorAll("[data-storedetails-dropdown]");
-    Array.from(storeDetailsElements).forEach(function(storeDetailsElement) {
+    Array.from(storeDetailsElements).forEach(function (storeDetailsElement) {
         if (storeDetailsElement) {
             DOMAnimations.slideToggle(storeDetailsElement, 250);
         }
@@ -5056,7 +5055,7 @@ function toggleStoredetailsPopup(event) {
     //     storeDetailsElement.style.display = 'none';
     // }
     // console.log(storeDetailsElement)
-    
+
 }
 
 function toggleForm(event) {
@@ -5093,7 +5092,7 @@ function closeDropdowns() {
                 );
             }
             let storeDetailsElements = document.querySelectorAll("[data-storedetails-dropdown]");
-            Array.from(storeDetailsElements).forEach(function(storeDetailsElement) {
+            Array.from(storeDetailsElements).forEach(function (storeDetailsElement) {
                 if (storeDetailsElement) {
                     DOMAnimations.slideUp(storeDetailsElement);
                 }
@@ -5104,9 +5103,9 @@ function closeDropdowns() {
 
 function imagesBanner(section = document) {
     let bannerSelector = section.querySelectorAll("[data-banner-text]");
-    Array.from(bannerSelector).forEach(function(bannerSelector) {
+    Array.from(bannerSelector).forEach(function (bannerSelector) {
         let parentSection = bannerSelector.closest(".shopify-section");
-        bannerSelector.addEventListener("mouseover", function(e) {
+        bannerSelector.addEventListener("mouseover", function (e) {
             let textAttribute = bannerSelector.dataset.blockId;
             let activeImageSelector = parentSection.querySelector(
                 `[data-banner-image].active`
@@ -5136,7 +5135,7 @@ function imagesBanner(section = document) {
     });
 }
 
-document.addEventListener("scroll", function() {
+document.addEventListener("scroll", function () {
     announementHeightOnScroll();
     closeVideoMedia();
     if (
@@ -5152,7 +5151,7 @@ document.addEventListener("scroll", function() {
         }
     }
 });
-document.addEventListener("resize", function() {
+document.addEventListener("resize", function () {
     productCardHoverInit();
 });
 
@@ -5170,7 +5169,7 @@ function stickyAddToCartInit(section = document) {
             //         stickyBar.style.display = 'none';
             //     })
             // }
-            window.addEventListener("scroll", function(event) {
+            window.addEventListener("scroll", function (event) {
                 if (
                     isOnScreen(mainProductForm, true) ||
                     window.scrollY < formScrollTop
@@ -5199,11 +5198,11 @@ function stickyProductContentSlide(section = document) {
             DOMAnimations.slideToggle(StickyContent, 500);
         });
         if (stickyBar.querySelector('[data-sticky-product-close]')) {
-            stickyBar.querySelector('[data-sticky-product-close]').addEventListener('click', function(event) {
+            stickyBar.querySelector('[data-sticky-product-close]').addEventListener('click', function (event) {
                 event.preventDefault();
                 if (stickyBar.classList.contains("sticky-visible")) {
                     stickyBar.classList.remove("sticky-visible");
-                    setTimeout(function() {
+                    setTimeout(function () {
                         stickyBar.style.display = 'none';
                     }, 400)
                 }
@@ -5218,20 +5217,20 @@ function categoriesSidebar() {
     let categoriesClosebutton = document.querySelector("[data-categories-close]");
     let sidebarOverlay = document.querySelector("[data-sidebar-overlay]");
     if (categoriesButton) {
-        categoriesButton.addEventListener("click", function(event) {
+        categoriesButton.addEventListener("click", function (event) {
             event.preventDefault();
             this.closest("[data-categories-wrapper]").classList.add("active");
             document.querySelector("body").classList.add("sidebar-category-overlay");
         });
     }
     if (categoriesClosebutton) {
-        categoriesClosebutton.addEventListener("click", function(event) {
+        categoriesClosebutton.addEventListener("click", function (event) {
             event.preventDefault();
             let categoriesWrapperActive = document.querySelector(
                 "[data-categories-wrapper].active"
             );
             if (categoriesWrapper.classList.contains("active")) {
-                setTimeout(function() {
+                setTimeout(function () {
                     if (categoriesWrapperActive) {
                         categoriesWrapperActive.classList.remove("active");
                     }
@@ -5245,7 +5244,7 @@ function categoriesSidebar() {
         });
     }
     if (sidebarOverlay) {
-        sidebarOverlay.addEventListener("click", function(event) {
+        sidebarOverlay.addEventListener("click", function (event) {
             event.preventDefault();
             categoriesClosebutton.click();
         });
@@ -5256,7 +5255,7 @@ function headerHamburgerMenu(section = document) {
     if (document.querySelector("[data-hamburger-menu]")) {
         let hamburgerheader = document.querySelector("[data-hamburger-menu]");
 
-        hamburgerheader.addEventListener("click", function(event) {
+        hamburgerheader.addEventListener("click", function (event) {
             event.preventDefault();
             // hamburgerheader.closest("header").style.zIndex =100;
             let hamburgerBodyElement = hamburgerheader.getAttribute("href");
@@ -5276,9 +5275,9 @@ function headerHamburgerMenu(section = document) {
                     }, 200);
                     setTimeout(() => {
                         if (menuStatus == 'open') {
-                            Array.from(menuitems).forEach(function(menuitem) {
+                            Array.from(menuitems).forEach(function (menuitem) {
                                 menuitem.classList.add("animation")
-                                setTimeout(function() {
+                                setTimeout(function () {
                                     menuitem.classList.add("animated")
                                 }, 100)
                             })
@@ -5291,16 +5290,16 @@ function headerHamburgerMenu(section = document) {
         })
 
         let hamburgerMenuCloses = document.querySelectorAll("[data-hamburger-menu-close]");
-        Array.from(hamburgerMenuCloses).forEach(function(hamburgerMenuClose) {
+        Array.from(hamburgerMenuCloses).forEach(function (hamburgerMenuClose) {
 
-            hamburgerMenuClose.addEventListener("click", function(event) {
+            hamburgerMenuClose.addEventListener("click", function (event) {
                 event.preventDefault();
                 // hamburgerMenuClose.closest("header").style.zIndex =6;
                 let hamburgerBodyElement = document.querySelector("[data-humburger-body]")
                 setTimeout(() => {
                     hamburgerBodyElement.style.display = 'none';
                     let menuitems = hamburgerBodyElement.querySelectorAll("[data-menu-items]");
-                    Array.from(menuitems).forEach(function(menuitem) {
+                    Array.from(menuitems).forEach(function (menuitem) {
                         menuitem.classList.remove("animation", "animated")
                     })
                 }, 500);
@@ -5315,16 +5314,16 @@ function headerHamburgerMenu(section = document) {
 
 function hamburgerHoverMenu() {
     let hamburgerMenuItems = document.querySelectorAll("[data-menu-items]");
-    Array.from(hamburgerMenuItems).forEach(function(hamburgerMenuItem) {
+    Array.from(hamburgerMenuItems).forEach(function (hamburgerMenuItem) {
         if (hamburgerMenuItem) {
-            hamburgerMenuItem.addEventListener("mouseover", function(event) {
+            hamburgerMenuItem.addEventListener("mouseover", function (event) {
                 hamburgerMenuItem.classList.add("active");
                 if (hamburgerMenuItem.querySelector(".dropdown-menus-main")) {
                     hamburgerMenuItem.querySelector(".dropdown-menus-main").classList.add("active");
                 }
             })
 
-            hamburgerMenuItem.addEventListener("mouseleave", function(event) {
+            hamburgerMenuItem.addEventListener("mouseleave", function (event) {
                 hamburgerMenuItem.classList.remove("active");
                 if (hamburgerMenuItem.querySelector(".dropdown-menus-main")) {
                     hamburgerMenuItem.querySelector(".dropdown-menus-main").classList.remove("active");
@@ -5334,9 +5333,9 @@ function hamburgerHoverMenu() {
     })
 
     let hamburgerSubmenuItems = document.querySelectorAll("[data-menu-dropdown]");
-    Array.from(hamburgerSubmenuItems).forEach(function(hamburgerSubmenuItem) {
+    Array.from(hamburgerSubmenuItems).forEach(function (hamburgerSubmenuItem) {
         if (hamburgerSubmenuItem) {
-            hamburgerSubmenuItem.addEventListener("click", function(event) {
+            hamburgerSubmenuItem.addEventListener("click", function (event) {
                 if (hamburgerSubmenuItem.closest(".dropdown-menus-inner").classList.contains("active")) {
                     hamburgerSubmenuItem.closest(".dropdown-menus-inner").classList.remove("active");
                 } else {
@@ -5351,7 +5350,7 @@ function hamburgerHoverMenu() {
 
 function initBeforeAfter(section = document) {
     let cursors = section.querySelectorAll("#before-after-cursor-point");
-    Array.from(cursors).forEach(function(cursor) {
+    Array.from(cursors).forEach(function (cursor) {
         beforeAfterImage(cursor);
     });
 }
@@ -5361,7 +5360,7 @@ function beforeAfterImage(cursor) {
     if (!cursor.offsetParent) {
         return false;
     }
-    cursor.addEventListener("input", function() {
+    cursor.addEventListener("input", function () {
         let firstImage = parentSection.querySelector(".before-after-main-image");
         firstImage.style.clipPath = `polygon(0 0, ${this.value}% 0, ${this.value}% 100%, 0% 100%)`;
         firstImage.closest(".before-after-wrapper").style.setProperty("--position", this.value + "%");
@@ -5370,8 +5369,8 @@ function beforeAfterImage(cursor) {
 }
 
 function windowResize() {
-    window.addEventListener("resize", function() {
-        setTimeout(function() {
+    window.addEventListener("resize", function () {
+        setTimeout(function () {
             initBeforeAfter();
         }, 500);
     });
@@ -5408,19 +5407,19 @@ function imageWithCarousel(section = document) {
 
 function addMultiplier(section = document) {
     let productWrappers = section.querySelectorAll("[data-product-wrapper]");
-    Array.from(productWrappers).forEach(function(productWrapper) {
+    Array.from(productWrappers).forEach(function (productWrapper) {
         let multiplierValues = productWrapper.querySelectorAll(
             "[data-add-multiplier]"
         );
-        Array.from(multiplierValues).forEach(function(multiplier) {
+        Array.from(multiplierValues).forEach(function (multiplier) {
             if (multiplier) {
-                multiplier.addEventListener("click", function(event) {
+                multiplier.addEventListener("click", function (event) {
                     event.preventDefault();
                     let quantityValue = this.getAttribute("data-value");
                     multiplier
                         .closest("[data-product-wrapper]")
                         .querySelector("[data-quantity-input]").value = quantityValue;
-                    setTimeout(function() {
+                    setTimeout(function () {
                         multiplier
                             .closest("[data-product-wrapper]")
                             .querySelector("[data-add-to-cart]")
@@ -5435,8 +5434,8 @@ function addMultiplier(section = document) {
 function productTermhandler() {
     let productTerms = document.querySelectorAll("[data-product-terms]");
     if (productTerms) {
-        Array.from(productTerms).forEach(function(productTerm) {
-            productTerm.addEventListener("click", function(event) {
+        Array.from(productTerms).forEach(function (productTerm) {
+            productTerm.addEventListener("click", function (event) {
                 if (productTerm.checked) {
                     productTerm
                         .closest(".pdp-form-action-wrapper")
@@ -5444,8 +5443,8 @@ function productTermhandler() {
                         .removeAttribute("disabled");
                     if (
                         productTerm
-                        .closest(".shopify-section")
-                        .querySelector(".product-add-to-cart-sticky-content")
+                            .closest(".shopify-section")
+                            .querySelector(".product-add-to-cart-sticky-content")
                     ) {
                         productTerm
                             .closest(".shopify-section")
@@ -5461,8 +5460,8 @@ function productTermhandler() {
                         .setAttribute("disabled", true);
                     if (
                         productTerm
-                        .closest(".shopify-section")
-                        .querySelector(".product-add-to-cart-sticky-content")
+                            .closest(".shopify-section")
+                            .querySelector(".product-add-to-cart-sticky-content")
                     ) {
                         productTerm
                             .closest(".shopify-section")
@@ -5480,22 +5479,22 @@ let badgesInterval = bdageAnimationSeconds * 1000 + 500;
 
 function badgesAnimation(section = document) {
     let getBadges = section.querySelectorAll(".product-card-badges");
-    Array.from(getBadges).forEach(function(getBadge) {
+    Array.from(getBadges).forEach(function (getBadge) {
         let badgeIndex = 0;
         let customBadges = getBadge.querySelectorAll(".custom-badge");
         if (customBadges.length > 1) {
-            Array.from(customBadges).forEach(function(custombadge, index) {
+            Array.from(customBadges).forEach(function (custombadge, index) {
                 if (index != 0) {
                     custombadge.style.display = "none";
                 }
             });
-            setInterval(function() {
+            setInterval(function () {
                 customBadges[badgeIndex].fadeOut(500);
                 badgeIndex = badgeIndex + 1;
                 if (badgeIndex >= customBadges.length) {
                     badgeIndex = 0;
                 }
-                setTimeout(function() {
+                setTimeout(function () {
                     customBadges[badgeIndex].fadeIn(500);
                 }, 550);
             }, badgesInterval);
@@ -5546,12 +5545,12 @@ class DeferredMedia extends HTMLElement {
         let placeholderMedia = this.querySelector(".deferred-media-placeholder");
         if (placeholderMedia) {
             if (this.dataset.type == "vimeo") {
-                setTimeout(function() {
+                setTimeout(function () {
                     placeholderMedia.style.display = 'none';
                 }, 2000)
             }
             if (this.querySelector("video")) {
-                this.querySelector("video").addEventListener("playing", function() {
+                this.querySelector("video").addEventListener("playing", function () {
                     placeholderMedia.style.display = 'none';
                 });
             }
@@ -5610,10 +5609,10 @@ customElements.define("deferred-slider", DeferredSlider);
 
 function markeranimation(section = document) {
     let markervalue = section.querySelectorAll('.marker-svg path');
-    Array.from(markervalue).forEach(function(marker) {
+    Array.from(markervalue).forEach(function (marker) {
         if (isOnScreen(marker)) {
             if (marker.closest(".marker-svg")) {
-                setTimeout(function() {
+                setTimeout(function () {
                     marker.closest(".marker-svg").classList.add("marker-animation")
                 }, 500)
 
@@ -5623,22 +5622,22 @@ function markeranimation(section = document) {
     })
 }
 
-function announcementSocialWidth(){
+function announcementSocialWidth() {
     let socialMediaIcons = document.querySelector(".announcement-bar-left");
-    if(socialMediaIcons){
-    let socialiconsinnerwidth = socialMediaIcons.offsetWidth;
-    let body_element = document.querySelector("body");
-    body_element.style.setProperty('--announce-social-width',socialiconsinnerwidth+'px');
+    if (socialMediaIcons) {
+        let socialiconsinnerwidth = socialMediaIcons.offsetWidth;
+        let body_element = document.querySelector("body");
+        body_element.style.setProperty('--announce-social-width', socialiconsinnerwidth + 'px');
     }
-  }
+}
 
-window.addEventListener('scroll', function() {
+window.addEventListener('scroll', function () {
     document.querySelectorAll("section").forEach((section) => {
         let markervalue = section.querySelectorAll('.marker-svg path');
-        Array.from(markervalue).forEach(function(marker) {
+        Array.from(markervalue).forEach(function (marker) {
             if (isOnScreen(marker)) {
                 if (marker.closest(".marker-svg")) {
-                    setTimeout(function() {
+                    setTimeout(function () {
                         marker.closest(".marker-svg").classList.add("marker-animation")
                     }, 500)
 
@@ -5648,10 +5647,10 @@ window.addEventListener('scroll', function() {
         });
         if (isOnScreen(section)) {
             if (section.classList.contains("before-after-image")) {
-                setTimeout(function() {
+                setTimeout(function () {
                     if (!section.classList.contains('section-in-view')) {
                         section.querySelector(".before-after-wrapper").classList.add("animating")
-                        setTimeout(function() {
+                        setTimeout(function () {
                             section.querySelector(".before-after-wrapper").classList.remove("animating")
                         }, 1000)
                     }
@@ -5659,7 +5658,7 @@ window.addEventListener('scroll', function() {
 
                 }, 1000)
             } else {
-                setTimeout(function() {
+                setTimeout(function () {
                     section.classList.add("section-in-view");
                 }, 500)
             }
@@ -5668,7 +5667,7 @@ window.addEventListener('scroll', function() {
     });
 });
 
-document.addEventListener("shopify:block:select", function(event) {
+document.addEventListener("shopify:block:select", function (event) {
     let _block = event.target;
     let slider = _block.closest("[data-slideshow]");
     if (slider && slider.classList.contains("flickity-enabled")) {
@@ -5733,7 +5732,7 @@ document.addEventListener("shopify:block:select", function(event) {
 
 });
 
-document.addEventListener("shopify:section:select", function(event) {
+document.addEventListener("shopify:section:select", function (event) {
     let _section = event.target;
     let quick_drawer = _section.querySelector("[data-quick-drawer]");
     if (quick_drawer) {
@@ -5749,7 +5748,7 @@ document.addEventListener("shopify:section:select", function(event) {
     }
 
     if (_section.classList.contains("age-verification")) {
-        setTimeout(function() {
+        setTimeout(function () {
             if (_section.childElementCount == 0) {
                 _section.classList.remove("active");
                 document.querySelector("body").classList.remove("no-scroll");
@@ -5760,7 +5759,7 @@ document.addEventListener("shopify:section:select", function(event) {
         }, 100);
     }
     if (_section.classList.contains("newsletter-popup")) {
-        setTimeout(function() {
+        setTimeout(function () {
             if (_section.childElementCount <= 1) {
                 _section.classList.remove("active");
                 document.querySelector("body").classList.remove("no-scroll");
@@ -5784,7 +5783,7 @@ document.addEventListener("shopify:section:select", function(event) {
     }
 });
 
-document.addEventListener("shopify:section:deselect", function(event) {
+document.addEventListener("shopify:section:deselect", function (event) {
     let _section = event.target;
     if (aosAnimation) {
         if (AOS) {
@@ -5829,7 +5828,7 @@ document.addEventListener("shopify:section:deselect", function(event) {
 
 });
 
-document.addEventListener("shopify:section:load", function(event) {
+document.addEventListener("shopify:section:load", function (event) {
     let _section = event.target;
     let videoPlayButton = _section.querySelector("[data-video-play-button]");
 
@@ -5845,14 +5844,14 @@ document.addEventListener("shopify:section:load", function(event) {
     }
     mobileNavigation(_section);
     let sliders = _section.querySelectorAll("[data-slideshow]");
-    Array.from(sliders).forEach(function(selector) {
+    Array.from(sliders).forEach(function (selector) {
         if (selector && !selector.classList.contains("flickity-enabled")) {
             slideshowInit(selector);
         }
     });
     if (_section.classList.contains("age-verification")) {
         if (_section.childElementCount == 0) {
-            setTimeout(function() {
+            setTimeout(function () {
                 _section.classList.remove("active");
                 document.querySelector("body").classList.remove("no-scroll");
             }, 100);
@@ -5860,7 +5859,7 @@ document.addEventListener("shopify:section:load", function(event) {
     }
     if (_section.classList.contains("newsletter-popup")) {
         if (_section.childElementCount <= 1) {
-            setTimeout(function() {
+            setTimeout(function () {
                 _section.classList.remove("active");
                 document.querySelector("body").classList.remove("no-scroll");
             }, 100);
@@ -5948,21 +5947,21 @@ document.addEventListener("shopify:section:load", function(event) {
             AOS.refreshHard();
         }
     }
-    window.addEventListener('scroll', function() {
+    window.addEventListener('scroll', function () {
         document.querySelectorAll("section").forEach((section) => {
             if (isOnScreen(section)) {
 
                 if (section.classList.contains("before-after-image")) {
-                    setTimeout(function() {
+                    setTimeout(function () {
                         section.classList.add("section-in-view");
 
                         section.querySelector(".before-after-wrapper").classList.add("animating")
-                        setTimeout(function() {
+                        setTimeout(function () {
                             section.querySelector(".before-after-wrapper").classList.remove("animating")
                         }, 1000)
                     }, 1000)
                 } else {
-                    setTimeout(function() {
+                    setTimeout(function () {
                         section.classList.add("section-in-view");
                     }, 500)
                 }
@@ -5971,7 +5970,7 @@ document.addEventListener("shopify:section:load", function(event) {
         });
     });
 });
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
     announementHeightOnScroll();
     videoPlayInit();
     stickyformqty();
@@ -6000,7 +5999,7 @@ document.addEventListener("DOMContentLoaded", function() {
     onHoverMenuElements();
     headerNavigationPosition();
     customDropdownElements();
-    let observer = new IntersectionObserver(function(entries) {
+    let observer = new IntersectionObserver(function (entries) {
         let ele = entries.filter((entry) => entry.isIntersecting);
         let body_element = document.querySelector("body");
         if (ele.length > 0) {
@@ -6070,8 +6069,8 @@ document.addEventListener("DOMContentLoaded", function() {
 
 function revealCollection(section = document) {
     let revealSelector = section.querySelectorAll("[data-reveal]");
-    Array.from(revealSelector).forEach(function(revealSelector) {
-        revealSelector.addEventListener("mouseover", function(e) {
+    Array.from(revealSelector).forEach(function (revealSelector) {
+        revealSelector.addEventListener("mouseover", function (e) {
             if (window.innerWidth < 768) return false;
             let revealImageSelector = revealSelector.querySelector(
                 "[data-reveal-image]"
@@ -6081,7 +6080,7 @@ function revealCollection(section = document) {
                 revealImageSelector.classList.add("active");
             }
         });
-        revealSelector.addEventListener("mousemove", function(e) {
+        revealSelector.addEventListener("mousemove", function (e) {
             if (window.innerWidth < 768) return false;
             let revealImageSelector = revealSelector.querySelector("img");
             if (revealImageSelector) {
@@ -6091,7 +6090,7 @@ function revealCollection(section = document) {
                 revealImageSelector.style.translate = `${x}px ${y}px`;
             }
         });
-        revealSelector.addEventListener("mouseout", function(e) {
+        revealSelector.addEventListener("mouseout", function (e) {
             if (window.innerWidth < 768) return false;
             let revealImageSelector = revealSelector.querySelector(
                 "[data-reveal-image]"
@@ -6099,7 +6098,7 @@ function revealCollection(section = document) {
             if (revealImageSelector) {
                 revealSelector.classList.remove("active");
                 revealImageSelector.classList.remove("active");
-                setTimeout(function() {
+                setTimeout(function () {
                     revealImageSelector.style.translate = `0px 0px`;
                 }, 500);
             }
@@ -6109,8 +6108,8 @@ function revealCollection(section = document) {
 
 function toggleVideoAudio(section = document) {
     let toggleSelectors = section.querySelectorAll("[data-video-audio]");
-    Array.from(toggleSelectors).forEach(function(element) {
-        element.addEventListener("click", function(e) {
+    Array.from(toggleSelectors).forEach(function (element) {
+        element.addEventListener("click", function (e) {
             let parent = element.closest(".short-video-content");
             if (parent.querySelector("video")) {
                 if (element.classList.contains("active")) {
@@ -6128,7 +6127,7 @@ function toggleVideoAudio(section = document) {
 function cartTermhandlerClick() {
     let cartTerms = document.querySelector("[data-cart-terms]");
     if (cartTerms) {
-        cartTerms.addEventListener("click", function(event) {
+        cartTerms.addEventListener("click", function (event) {
             cartTermsHandler();
         });
     }
@@ -6189,241 +6188,241 @@ if (typeof ImageWithTextCarousel !== 'function') {
 
 
         CarouselAnimation(e) {
-                const sliderOffset = this.parentElement.getBoundingClientRect().y + window.scrollY,
-                    scrollTop = window.scrollY,
-                    sliderHeight = Math.min(this.slides[0].children.offsetHeight, window.innerHeight + (!this.classList.contains('vertical-slider--no-padding') ? (10 * 2) : 0) - 0);
-                this.parentElement.classList.add('has-children-' + this.slides.length);
-                this.slides.forEach((item, i) => {
-                            let slideY = (scrollTop - sliderOffset + (window.innerHeight - sliderHeight)) - (sliderHeight * i),
-                                slideYXZ = slideY - (window.innerHeight - sliderHeight);
-                            if (item.media[0] && item.parent.getBoundingClientRect().y < window.innerHeight && item.parent.getBoundingClientRect().y > -window.innerHeight) {
-                                if (scrollTop <= sliderOffset) {
-                                    if (i == 0 || (item.parent.getBoundingClientRect().y + item.parent.offsetHeight <= window.innerHeight)) {
-                                        if (this.classList.contains('fullwidth-wrapper')) {
-                                            item.media.forEach(elm => {
-                                                        elm.style.transform = `${this.paralex ? `translateY(0)` : ''}`;
-              });
-              }else{
-              item.media.forEach(elm=>{
-                elm.style.transform = `${this.zoomEffect ? `scale(1)` : ''} ${this.paralex ? `translateY(0)` : ''}`;
-              });
-              item.children.style.transform = `scale(1)`;
-              }
-            } else {
-              if(this.classList.contains('fullwidth-wrapper')){
-                item.media.forEach(elm=>{
-                  const mediaScale = (100 - (slideY * 100 / sliderHeight) / 12);
-                  elm.style.transform = `${this.paralex ? `translateY(${mediaScale <= 100 ? 0 : slideY/2}px)` : ''}`;
-                });
-              }else{
-                item.media.forEach(elm=>{
-                  const mediaScale = (100 - (slideY * 100 / sliderHeight) / 12);
-                  elm.style.transform = `${this.zoomEffect ? `scale(${Math.max(100, mediaScale)}%)` : ''} ${this.paralex ? `translateY(${mediaScale <= 100 ? 0 : slideY/2}px)` : ''}`;
-                });
-                item.children.style.transform = `${this.zoomEffect ? `scale(1)` : ''}`;                
-              }
-            }
-          } else if ( slideY < 0 ) {
-            if(this.classList.contains('fullwidth-wrapper')){
-              item.media.forEach(elm=>{
-                elm.style.transform = `${this.paralex ? `translateY(${slideY/2}px)` : ''}`;
-              });
-            }else{
-              item.media.forEach(elm=>{
-                elm.style.transform = `${this.zoomEffect ? `scale(${(100 - (slideY * 100 / sliderHeight) / 12)}%)` : ''} ${this.paralex ? `translateY(${slideY/2}px)` : ''}`;
-              });
-            }
-          } else if ( slideY >= 0 && slideYXZ <= 0 ) {
-            if(this.classList.contains('fullwidth-wrapper')){
-              item.media.forEach(elm=>{
-                elm.style.transform = `${this.paralex ? `translateY(0)` : ''}`;
-              });
-            }else{
-              item.media.forEach(elm=>{
-                elm.style.transform = `${this.zoomEffect ? `scale(1)` : ''} ${this.paralex ? `translateY(0)` : ''}`;
-              });
-              item.children.style.transform = `${this.zoomEffect ? `scale(1)` : ''}`;
-            }
-          } else if ( slideYXZ > 0 && i != this.slides.length - 1 ) {
-            if(this.classList.contains('fullwidth-wrapper')){
-              item.media.forEach(elm=>{
-                elm.style.transform = `${this.paralex ? `translateY(${-slideYXZ/4}px)` : ''}`;
-              });
-            }else{
-              item.media.forEach(elm=>{
-                elm.style.transform = `${this.paralex ? `translateY(${-slideYXZ/4}px)` : ''}`;
-              });
-               item.children.style.transform = `${this.zoomEffect ? `scale(${(100 - (slideYXZ * 100 / sliderHeight) / 40)}%)` : ''}`;
-            }
-          } 
-        }
-      });
+            const sliderOffset = this.parentElement.getBoundingClientRect().y + window.scrollY,
+                scrollTop = window.scrollY,
+                sliderHeight = Math.min(this.slides[0].children.offsetHeight, window.innerHeight + (!this.classList.contains('vertical-slider--no-padding') ? (10 * 2) : 0) - 0);
+            this.parentElement.classList.add('has-children-' + this.slides.length);
+            this.slides.forEach((item, i) => {
+                let slideY = (scrollTop - sliderOffset + (window.innerHeight - sliderHeight)) - (sliderHeight * i),
+                    slideYXZ = slideY - (window.innerHeight - sliderHeight);
+                if (item.media[0] && item.parent.getBoundingClientRect().y < window.innerHeight && item.parent.getBoundingClientRect().y > -window.innerHeight) {
+                    if (scrollTop <= sliderOffset) {
+                        if (i == 0 || (item.parent.getBoundingClientRect().y + item.parent.offsetHeight <= window.innerHeight)) {
+                            if (this.classList.contains('fullwidth-wrapper')) {
+                                item.media.forEach(elm => {
+                                    elm.style.transform = `${this.paralex ? `translateY(0)` : ''}`;
+                                });
+                            } else {
+                                item.media.forEach(elm => {
+                                    elm.style.transform = `${this.zoomEffect ? `scale(1)` : ''} ${this.paralex ? `translateY(0)` : ''}`;
+                                });
+                                item.children.style.transform = `scale(1)`;
+                            }
+                        } else {
+                            if (this.classList.contains('fullwidth-wrapper')) {
+                                item.media.forEach(elm => {
+                                    const mediaScale = (100 - (slideY * 100 / sliderHeight) / 12);
+                                    elm.style.transform = `${this.paralex ? `translateY(${mediaScale <= 100 ? 0 : slideY / 2}px)` : ''}`;
+                                });
+                            } else {
+                                item.media.forEach(elm => {
+                                    const mediaScale = (100 - (slideY * 100 / sliderHeight) / 12);
+                                    elm.style.transform = `${this.zoomEffect ? `scale(${Math.max(100, mediaScale)}%)` : ''} ${this.paralex ? `translateY(${mediaScale <= 100 ? 0 : slideY / 2}px)` : ''}`;
+                                });
+                                item.children.style.transform = `${this.zoomEffect ? `scale(1)` : ''}`;
+                            }
+                        }
+                    } else if (slideY < 0) {
+                        if (this.classList.contains('fullwidth-wrapper')) {
+                            item.media.forEach(elm => {
+                                elm.style.transform = `${this.paralex ? `translateY(${slideY / 2}px)` : ''}`;
+                            });
+                        } else {
+                            item.media.forEach(elm => {
+                                elm.style.transform = `${this.zoomEffect ? `scale(${(100 - (slideY * 100 / sliderHeight) / 12)}%)` : ''} ${this.paralex ? `translateY(${slideY / 2}px)` : ''}`;
+                            });
+                        }
+                    } else if (slideY >= 0 && slideYXZ <= 0) {
+                        if (this.classList.contains('fullwidth-wrapper')) {
+                            item.media.forEach(elm => {
+                                elm.style.transform = `${this.paralex ? `translateY(0)` : ''}`;
+                            });
+                        } else {
+                            item.media.forEach(elm => {
+                                elm.style.transform = `${this.zoomEffect ? `scale(1)` : ''} ${this.paralex ? `translateY(0)` : ''}`;
+                            });
+                            item.children.style.transform = `${this.zoomEffect ? `scale(1)` : ''}`;
+                        }
+                    } else if (slideYXZ > 0 && i != this.slides.length - 1) {
+                        if (this.classList.contains('fullwidth-wrapper')) {
+                            item.media.forEach(elm => {
+                                elm.style.transform = `${this.paralex ? `translateY(${-slideYXZ / 4}px)` : ''}`;
+                            });
+                        } else {
+                            item.media.forEach(elm => {
+                                elm.style.transform = `${this.paralex ? `translateY(${-slideYXZ / 4}px)` : ''}`;
+                            });
+                            item.children.style.transform = `${this.zoomEffect ? `scale(${(100 - (slideYXZ * 100 / sliderHeight) / 40)}%)` : ''}`;
+                        }
+                    }
+                }
+            });
 
-      this.slideRaf = true;
+            this.slideRaf = true;
+
+        }
 
     }
 
-  }
-
-  if ( typeof customElements.get('image-with-text-carousel') == 'undefined' ) {
-  customElements.define('image-with-text-carousel', ImageWithTextCarousel);
- }
+    if (typeof customElements.get('image-with-text-carousel') == 'undefined') {
+        customElements.define('image-with-text-carousel', ImageWithTextCarousel);
+    }
 
 }
 
 
-function needHelpTabs(section = document){
-  let tabHeadings = section.querySelectorAll('[data-help-tab]');
-  Array.from(tabHeadings).forEach(function(tabHead){
-    tabHead.addEventListener('click',function(){
-      if(tabHead.classList.contains('active')) return false;
-      let helpTabWrapper = tabHead.closest('[data-help-tab-wrapper]')
-      if(helpTabWrapper){
-        let helpTabContent = helpTabWrapper.querySelector('#' + tabHead.dataset.tab);
-        if(helpTabContent){
-          let activeTabContent = helpTabWrapper.querySelector('.help-list-tab-content-item.active');
-          if(activeTabContent){
-            activeTabContent.classList.remove('active');
-            activeTabContent.fadeOut(100)
-          }
-          let activeTabHead = helpTabWrapper.querySelector('.help-list-tab-item.active');
-          if(activeTabHead){
-            activeTabHead.classList.remove('active');
-          }
-          tabHead.classList.add('active');
-          helpTabContent.classList.add('active');
-          setTimeout(() => {
-            helpTabContent.fadeIn(300)
-          }, 200);
-        }
-      }
+function needHelpTabs(section = document) {
+    let tabHeadings = section.querySelectorAll('[data-help-tab]');
+    Array.from(tabHeadings).forEach(function (tabHead) {
+        tabHead.addEventListener('click', function () {
+            if (tabHead.classList.contains('active')) return false;
+            let helpTabWrapper = tabHead.closest('[data-help-tab-wrapper]')
+            if (helpTabWrapper) {
+                let helpTabContent = helpTabWrapper.querySelector('#' + tabHead.dataset.tab);
+                if (helpTabContent) {
+                    let activeTabContent = helpTabWrapper.querySelector('.help-list-tab-content-item.active');
+                    if (activeTabContent) {
+                        activeTabContent.classList.remove('active');
+                        activeTabContent.fadeOut(100)
+                    }
+                    let activeTabHead = helpTabWrapper.querySelector('.help-list-tab-item.active');
+                    if (activeTabHead) {
+                        activeTabHead.classList.remove('active');
+                    }
+                    tabHead.classList.add('active');
+                    helpTabContent.classList.add('active');
+                    setTimeout(() => {
+                        helpTabContent.fadeIn(300)
+                    }, 200);
+                }
+            }
+        })
     })
-  })
 }
 
 function stickyFooterInit(section = document) {
-  const stickyFooter = section.querySelector("[data-footer-sticky]");
-  if(stickyFooter){
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            document.body.classList.add('footer-sticky');
-            observer.unobserve(stickyFooter);
-          }
-        });
-      },
-      { rootMargin: `0px 0px ${document.body.scrollHeight / 3}px 0px` }
-    );
-    observer.observe(stickyFooter)
-  }
+    const stickyFooter = section.querySelector("[data-footer-sticky]");
+    if (stickyFooter) {
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        document.body.classList.add('footer-sticky');
+                        observer.unobserve(stickyFooter);
+                    }
+                });
+            },
+            { rootMargin: `0px 0px ${document.body.scrollHeight / 3}px 0px` }
+        );
+        observer.observe(stickyFooter)
+    }
 }
 
 function isOnScreenVisible(elm) {
-  const rect = elm.getBoundingClientRect();
-  const viewHeight = Math.max(document.documentElement.clientHeight, window.innerHeight);
-  return !(rect.bottom < 0 || rect.top - viewHeight >= 0);
+    const rect = elm.getBoundingClientRect();
+    const viewHeight = Math.max(document.documentElement.clientHeight, window.innerHeight);
+    return !(rect.bottom < 0 || rect.top - viewHeight >= 0);
 }
 function getOffsetTop(elm) {
-  if (!elm.getClientRects().length) {
-    return 0;
-  }
-  const rect = elm.getBoundingClientRect();
-  const win = elm.ownerDocument.defaultView;
-  return rect.top + win.pageYOffset;
+    if (!elm.getClientRects().length) {
+        return 0;
+    }
+    const rect = elm.getBoundingClientRect();
+    const win = elm.ownerDocument.defaultView;
+    return rect.top + win.pageYOffset;
 }
 function timelineScrollItem(currentSlideMedia, scrollValue) {
-  // currentSlideMedia.style.height = `${scrollValue}px`;
+    // currentSlideMedia.style.height = `${scrollValue}px`;
 }
 
 function timelineScrollContent() {
 
-  if (window.innerWidth > 767) {
-    var sliderItems = document.querySelectorAll("[data-timeline-container]");
-    var currentScroll = window.scrollY;
-    var scrollEnabled = true;
-    var screenHeight = Math.min(window.innerHeight, window.screen.availHeight);
-    Array.from(sliderItems).forEach(function (slideritem) {
-      var slides = slideritem.querySelectorAll('.timeline-step');
-      var slidesMediaItem = slideritem.querySelectorAll('.timeline-main-image');
-      slides.forEach((elm, key) => {
-        // if (key == 0 || window.scrollY >= getOffsetTop(elm)) {
-        //   slidesMediaItem[key].style.height = `100%`;
-        // } else {
-        //   slidesMediaItem[key].style.height = `0`;
-        // }
-      });
-      let previous = -1,
-        currentOld = -1;
-      let scrollHelper = () => {
-        const scrollTop = window.scrollY >= 0 ? window.scrollY : 0;
-        const sliderTop = getOffsetTop(slideritem);
-        if (scrollEnabled) {
-          let current = 0;
-          if (scrollTop < getOffsetTop(slideritem) && !slideritem.classList.contains('normal-position')) {
-            slideritem.classList.add('normal-position');
-          }
-          slides.forEach((elm, key) => {
-            if (isOnScreenVisible(elm)) {
-              current = key;
-            }
-          });
-          if (current != currentOld) {
-            if (currentScroll < scrollTop && currentOld > 0) {
-              timelineScrollItem(slidesMediaItem[currentOld], screenHeight);
-            } else if (currentScroll > window.scrollY && currentOld > 0) {
-              timelineScrollItem(slidesMediaItem[currentOld], 0);
-            }
-            currentOld = current;
-            previous = current - 1;
-          }
-          if (current == 0 && scrollTop + screenHeight >= sliderTop + slideritem.offsetHeight && !slideritem.classList.contains('normal-position')) {
-            slideritem.classList.add('normal-position');
-          } else if (current > 0) {
-            const scrollValue = (scrollTop - sliderTop) - screenHeight * (current - 1);
-            if (scrollTop + screenHeight >= sliderTop + slideritem.offsetHeight && !slideritem.classList.contains('normal-position')) {
-              slideritem.classList.add('normal-position');
-            } else if (scrollTop + screenHeight < sliderTop + slideritem.offsetHeight && slideritem.classList.contains('normal-position')) {
-              slideritem.classList.remove('normal-position');
-            }
-            if (!slideritem.classList.contains('normal-position')) {
-              timelineScrollItem(slidesMediaItem[current], scrollValue);
-            }
-          }
+    if (window.innerWidth > 767) {
+        var sliderItems = document.querySelectorAll("[data-timeline-container]");
+        var currentScroll = window.scrollY;
+        var scrollEnabled = true;
+        var screenHeight = Math.min(window.innerHeight, window.screen.availHeight);
+        Array.from(sliderItems).forEach(function (slideritem) {
+            var slides = slideritem.querySelectorAll('.timeline-step');
+            var slidesMediaItem = slideritem.querySelectorAll('.timeline-main-image');
+            slides.forEach((elm, key) => {
+                // if (key == 0 || window.scrollY >= getOffsetTop(elm)) {
+                //   slidesMediaItem[key].style.height = `100%`;
+                // } else {
+                //   slidesMediaItem[key].style.height = `0`;
+                // }
+            });
+            let previous = -1,
+                currentOld = -1;
+            let scrollHelper = () => {
+                const scrollTop = window.scrollY >= 0 ? window.scrollY : 0;
+                const sliderTop = getOffsetTop(slideritem);
+                if (scrollEnabled) {
+                    let current = 0;
+                    if (scrollTop < getOffsetTop(slideritem) && !slideritem.classList.contains('normal-position')) {
+                        slideritem.classList.add('normal-position');
+                    }
+                    slides.forEach((elm, key) => {
+                        if (isOnScreenVisible(elm)) {
+                            current = key;
+                        }
+                    });
+                    if (current != currentOld) {
+                        if (currentScroll < scrollTop && currentOld > 0) {
+                            timelineScrollItem(slidesMediaItem[currentOld], screenHeight);
+                        } else if (currentScroll > window.scrollY && currentOld > 0) {
+                            timelineScrollItem(slidesMediaItem[currentOld], 0);
+                        }
+                        currentOld = current;
+                        previous = current - 1;
+                    }
+                    if (current == 0 && scrollTop + screenHeight >= sliderTop + slideritem.offsetHeight && !slideritem.classList.contains('normal-position')) {
+                        slideritem.classList.add('normal-position');
+                    } else if (current > 0) {
+                        const scrollValue = (scrollTop - sliderTop) - screenHeight * (current - 1);
+                        if (scrollTop + screenHeight >= sliderTop + slideritem.offsetHeight && !slideritem.classList.contains('normal-position')) {
+                            slideritem.classList.add('normal-position');
+                        } else if (scrollTop + screenHeight < sliderTop + slideritem.offsetHeight && slideritem.classList.contains('normal-position')) {
+                            slideritem.classList.remove('normal-position');
+                        }
+                        if (!slideritem.classList.contains('normal-position')) {
+                            timelineScrollItem(slidesMediaItem[current], scrollValue);
+                        }
+                    }
 
-        }
-        currentScroll = scrollTop;
-      }
+                }
+                currentScroll = scrollTop;
+            }
 
-      window.addEventListener('scroll', scrollHelper, { passive: true });
-      scrollHelper();
-    })
-  }
+            window.addEventListener('scroll', scrollHelper, { passive: true });
+            scrollHelper();
+        })
+    }
 
 }
 
 
 
-function footerDropdownCheck(){
-  window.addEventListener("scroll", function () {
-    let windowCenter = window.innerHeight / 2;
-    if (document.querySelector('.footer-bottom')) {
-      let elementScrollTop = document.querySelector('.footer-bottom').getBoundingClientRect().top;
-      if (isOnScreen(document.querySelector('.footer-bottom'))) {
-        if(elementScrollTop < windowCenter){
-          document.querySelector('.footer-bottom').classList.add('bottom')
+function footerDropdownCheck() {
+    window.addEventListener("scroll", function () {
+        let windowCenter = window.innerHeight / 2;
+        if (document.querySelector('.footer-bottom')) {
+            let elementScrollTop = document.querySelector('.footer-bottom').getBoundingClientRect().top;
+            if (isOnScreen(document.querySelector('.footer-bottom'))) {
+                if (elementScrollTop < windowCenter) {
+                    document.querySelector('.footer-bottom').classList.add('bottom')
+                }
+                else {
+                    document.querySelector('.footer-bottom').classList.remove('bottom')
+                }
+            }
         }
-        else{
-          document.querySelector('.footer-bottom').classList.remove('bottom')
-        }
-      }
-    }
-  });
+    });
 }
 window.addEventListener("resize", function () {
-  if (window.innerWidth > 767) {
-    timelineScrollContent();
-  }
+    if (window.innerWidth > 767) {
+        timelineScrollContent();
+    }
 });
 
 class OdoMeter extends HTMLElement {
@@ -6451,10 +6450,10 @@ class OdoMeter extends HTMLElement {
         $({ Counter: 0 }).animate({ Counter: $el.data('counter') }, {
             duration: 2000,
             easing: 'swing',
-            step: function() {
+            step: function () {
                 $el.text(Math.ceil(this.Counter));
             },
-            complete: function() {
+            complete: function () {
                 $el.text($el.data('counter'));
             }
 

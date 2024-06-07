@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "branches-list": {
+      "type": "branches-list",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "branches-list"
+  ]
+}

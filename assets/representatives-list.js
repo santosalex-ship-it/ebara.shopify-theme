@@ -1,4 +1,4 @@
-const handleStateSelector = () => {
+const handleRepresentativesStateSelector = () => {
   const selectedState = document.getElementById("representatives-state-selector").value;
 
   const representativesListItems = document.querySelectorAll('.representatives-list li');
