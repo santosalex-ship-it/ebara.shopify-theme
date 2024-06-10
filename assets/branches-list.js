@@ -4,6 +4,46 @@ let AdvancedMarkerClass
 const brasilCoordinates = { lat: -14.58226, lng: -55.51321 }
 const mapDefaultZoom = 3.58
 
+const hideModal = () => {
+  const modalElement = document.querySelector('.map-modal');
+  modalElement.classList.add('hide');
+}
+
+const showModal = (lat, lng) => {
+  const chosenElement = document.querySelector(`[data-latitude="${lat}"][data-longitude="${lng}"]`);
+  if (!chosenElement) return;
+
+  const branchName = chosenElement.querySelector('.branches-list-left h3').textContent
+  const branchImage = chosenElement.querySelector('.image-wrapper').innerHTML
+  const branchAddress = chosenElement.querySelector('.branches-list-center>.address').innerHTML
+  const branchPhones = chosenElement.querySelector('.branches-list-center>.phones').innerHTML
+
+  const modalElement = document.querySelector('.map-modal');
+  const modalTitleElement = modalElement.querySelector('.map-modal-title')
+  const modalImageElement = modalElement.querySelector('.image-wrapper')
+  const modalAddressElement = modalElement.querySelector('.addess-content')
+  const modalPhonesElement = modalElement.querySelector('.phones-content')
+
+  modalTitleElement.innerHTML = branchName
+  modalImageElement.innerHTML = branchImage
+  modalAddressElement.innerHTML = branchAddress
+  modalPhonesElement.innerHTML = branchPhones
+
+  modalElement.classList.remove('hide');
+}
+
+const showOnMap = (lat, lng) => {
+  for (let i = 0; i < markers.length; i++) {
+    markers[i].setMap(null);
+  }
+
+  addMarker({ lat, lng })
+  map.setCenter({ lat, lng })
+  map.setZoom(6)
+
+  showModal(lat, lng)
+}
+
 const addMarker = async (position) => {
   if (!AdvancedMarkerClass) {
     const { AdvancedMarkerElement } = await google.maps.importLibrary("marker")
@@ -11,6 +51,7 @@ const addMarker = async (position) => {
   }
 
   const newMarker = new AdvancedMarkerClass({ position, map });
+  newMarker.addListener("click", () => showModal(position.lat, position.lng))
 
   markers.push(newMarker);
 }
@@ -102,6 +143,7 @@ const handleBranchesStateSelector = () => {
     citySelectorElement.innerHTML += `<option value="${city}">${city}</option>`
   });
 
+  hideModal()
   updateMapMarkers()
 }
 
@@ -124,19 +166,11 @@ const handleBranchesCitySelector = () => {
       item.classList.remove('hide');
     else
       item.classList.add('hide');
+
+    hideModal()
   });
 
   updateMapMarkers()
-}
-
-const showOnMap = (lat, lng) => {
-  for (let i = 0; i < markers.length; i++) {
-    markers[i].setMap(null);
-  }
-
-  addMarker({ lat, lng })
-  map.setCenter({ lat, lng })
-  map.setZoom(6)
 }
 
 const verifyGoogle = () => {

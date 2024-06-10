@@ -2,6 +2,10 @@
 <div class="container section-padding">
   {% unless shop.metaobjects.filiais.values == empty %}
     <div class="branches-list-header">
+      <h2 class="branches-title">
+        CONHEÇA NOSSAS FÁBRICAS E FILIAIS
+      </h2>
+
       <label for="branches-state-selector">
         Localize a filial mais próxima de você!
       </label>
@@ -35,18 +39,22 @@
     </div>
 
     <div class="map-wrapper">
-      <div id="map"></div>
       <div class="map-modal hide" role="dialog">
         <h3 class="map-modal-title"></h3>
 
+        <div class="image-wrapper"></div>
+
         <div class="map-modal-address">
           {% render 'icon-pin' %}
+          <p class="addess-content"></p>
         </div>
 
         <div class="map-modal-phones">
           {% render 'icon-phone' %}
+          <p class="phones-content"></p>
         </div>
       </div>
+      <div id="map"></div>
     </div>
 
     <ul class="list-unstyled branches-list">
@@ -56,20 +64,26 @@
           data-state="{{ filial.estado }}"
           data-city="{{ filial.cidade }}"
           data-longitude="{{ filial.longitude }}"
-          data-latitude="{{ filial.latitude }}">
+          data-latitude="{{ filial.latitude }}"
+          data-image="{{ filial.imagem }}">
           <div class="branches-list-left">
             {% render 'icon-pin' %}
             <h3>{{ filial.nome }}</h3>
           </div>
 
+          <div class="image-wrapper" style="display: none;">
+            {% render 'lazy-image'
+              , image: filial.imagem %}
+          </div>
+
           <div class="branches-list-center">
-            <p>
+            <p class="address">
               {% for enderecoLine in filial.endereco.value %}
                 {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
               {% endfor %}
             </p>
 
-            <p>
+            <p class="phones">
               {% for telefone in filial.telefone.value %}
                 <a class="unstyled-link" href="tel:{{ telefone }}">
                   {{ telefone }}
@@ -103,7 +117,13 @@
       "groups": ["header", "footer"]
     },
     "class": "branches-list-section",
-    "settings": [],
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "t:global.general_labels.title"
+      }
+    ],
     "presets": []
   }
 {% endschema %}

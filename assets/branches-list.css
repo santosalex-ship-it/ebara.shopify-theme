@@ -8,19 +8,34 @@
   position: relative;
 }
 
-.map-modal.hide {
-  display: none;
+.map-wrapper .map-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  padding: 24px 20px;
+  border: 1px solid #ddd;
+  background-color: #fff;
 }
 
-.map-wrapper .map-modal {
-  position: absolute;
-  width: 410px;
-  height: 100%;
-  background-color: #fff;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  z-index: 2;
+.map-modal-address,
+.map-modal-phones {
+  display: flex;
+  gap: 8px;
+}
+
+.map-modal-address>svg,
+.map-modal-phones>svg {
+  width: 24px;
+  min-width: 24px;
+}
+
+.map-modal.hide {
+  display: none !important;
+}
+
+.map-modal-title {
+  font-size: 20px;
 }
 
 .branches-list-header {
@@ -37,6 +52,12 @@
   flex-direction: column;
   gap: 16px;
   width: 100%;
+}
+
+.branches-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 23px;
 }
 
 .branches-list-header label {
@@ -119,6 +140,16 @@
 }
 
 @media (min-width: 900px) {
+  .map-wrapper .map-modal {
+    position: absolute;
+    width: 410px;
+    height: 100%;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 2;
+  }
+
   .branches-list-header-selectors {
     flex-direction: row;
     justify-content: stretch;
