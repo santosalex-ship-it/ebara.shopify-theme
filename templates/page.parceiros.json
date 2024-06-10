@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "partners-list": {
+      "type": "partners-list",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "partners-list"
+  ]
+}
