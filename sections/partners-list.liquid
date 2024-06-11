@@ -1,94 +1,98 @@
 {{ 'partners-list.css' | asset_url | stylesheet_tag }}
 <div class="container section-padding">
-  {% unless shop.metaobjects.parceiros.values == empty %}
-    <div class="partners-list-header">
-      <h2 class="partners-title">
-        ENCONTRE UM PARCEIRO
-      </h2>
+  <div class="institutional-page-wrapper">
+    <div style="flex-grow: 1">
+      {% unless shop.metaobjects.parceiros.values == empty %}
+        <div class="partners-list-header">
+          <h2 class="partners-title">
+            ENCONTRE UM PARCEIRO
+          </h2>
 
-      <label for="partners-state-selector">
-        Localize um parceiro mais próximo
-      </label>
+          <label for="partners-state-selector">
+            Localize um parceiro mais próximo
+          </label>
 
-      <div class="partners-list-header-selectors">
-        <select
-          id="partners-list-state-selector"
-          class="partners-list-state-selector"
-          onchange="handlePartnersStateSelector()">
-          <option selected value="">Estado</option>
-          {% assign listed_states = "" | split: "," %}
+          <div class="partners-list-header-selectors">
+            <select
+              id="partners-list-state-selector"
+              class="partners-list-state-selector"
+              onchange="handlePartnersStateSelector()">
+              <option selected value="">Estado</option>
+              {% assign listed_states = "" | split: "," %}
 
+              {% for parceiro in shop.metaobjects.parceiros.values %}
+                {% if listed_states contains parceiro.estado %}
+                  {%- continue -%}
+                {% else %}
+                  <option value="{{ parceiro.estado }}">{{ parceiro.estado }}</option>
+                  {% assign listed_states = listed_states | append: parceiro.estado | append: "," %}
+                {% endif %}
+              {% endfor %}
+            </select>
+
+            <select
+              disabled
+              id="partners-list-city-selector"
+              class="partners-list-city-selector"
+              onchange="handlePartnersCitySelector()">
+              <option selected value="">Cidade</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div id="map"></div>
+        </div>
+
+        <ul class="list-unstyled partners-list">
           {% for parceiro in shop.metaobjects.parceiros.values %}
-            {% if listed_states contains parceiro.estado %}
-              {%- continue -%}
-            {% else %}
-              <option value="{{ parceiro.estado }}">{{ parceiro.estado }}</option>
-              {% assign listed_states = listed_states | append: parceiro.estado | append: "," %}
-            {% endif %}
+            <li
+              class="unstyled-link partners-list-item"
+              data-state="{{ parceiro.estado }}"
+              data-city="{{ parceiro.cidade }}"
+              data-longitude="{{ parceiro.longitude }}"
+              data-latitude="{{ parceiro.latitude }}"
+              data-image="{{ parceiro.imagem }}">
+              <div class="partners-list-left">
+                {% render 'icon-pin' %}
+                <h3>{{ parceiro.nome }}</h3>
+              </div>
+
+              <div class="image-wrapper" style="display: none;">
+                {% render 'lazy-image'
+                  , image: parceiro.imagem %}
+              </div>
+
+              <div class="partners-list-center">
+                <p class="address">
+                  {% for enderecoLine in parceiro.endereco.value %}
+                    {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
+                  {% endfor %}
+                </p>
+
+                <p class="phones">
+                  {% for telefone in parceiro.telefone.value %}
+                    <a class="unstyled-link" href="tel:{{ telefone }}">
+                      {{ telefone }}
+                      {% unless forloop.last %}
+                        /
+                      {% endunless -%}
+                    </a>
+                  {% endfor %}
+                </p>
+              </div>
+
+              <div class="partners-list-right">
+                <button class="show-on-map-button {% unless parceiro.longitude != blank and parceiro.latitude != blank %}invisible{% endunless %}" onclick="showOnMap({{ parceiro.latitude }}, {{ parceiro.longitude }})">
+                  Ver no mapa
+                </button>
+              </div>
+            </li>
           {% endfor %}
-        </select>
-
-        <select
-          disabled
-          id="partners-list-city-selector"
-          class="partners-list-city-selector"
-          onchange="handlePartnersCitySelector()">
-          <option selected value="">Cidade</option>
-        </select>
-      </div>
+        </ul>
+      {% endunless %}
     </div>
-
-    <div class="map-wrapper">
-      <div id="map"></div>
-    </div>
-
-    <ul class="list-unstyled partners-list">
-      {% for parceiro in shop.metaobjects.parceiros.values %}
-        <li
-          class="unstyled-link partners-list-item"
-          data-state="{{ parceiro.estado }}"
-          data-city="{{ parceiro.cidade }}"
-          data-longitude="{{ parceiro.longitude }}"
-          data-latitude="{{ parceiro.latitude }}"
-          data-image="{{ parceiro.imagem }}">
-          <div class="partners-list-left">
-            {% render 'icon-pin' %}
-            <h3>{{ parceiro.nome }}</h3>
-          </div>
-
-          <div class="image-wrapper" style="display: none;">
-            {% render 'lazy-image'
-              , image: parceiro.imagem %}
-          </div>
-
-          <div class="partners-list-center">
-            <p class="address">
-              {% for enderecoLine in parceiro.endereco.value %}
-                {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
-              {% endfor %}
-            </p>
-
-            <p class="phones">
-              {% for telefone in parceiro.telefone.value %}
-                <a class="unstyled-link" href="tel:{{ telefone }}">
-                  {{ telefone }}
-                  {% unless forloop.last %}
-                    /
-                  {% endunless -%}
-                </a>
-              {% endfor %}
-            </p>
-          </div>
-
-          <div class="partners-list-right">
-            <button class="show-on-map-button {% unless parceiro.longitude != blank and parceiro.latitude != blank %}invisible{% endunless %}" onclick="showOnMap({{ parceiro.latitude }}, {{ parceiro.longitude }})">
-              Ver no mapa
-            </button>
-          </div>
-        </li>
-      {% endfor %}
-    </ul>
-  {% endunless %}
+  </div>
 </div>
 <script
   type="text/javascript"

@@ -3509,6 +3509,8 @@ body.hamburger-open main#MainContent {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    padding-top: 0;
+    padding-bottom: 70px;
 }
 
 .institutional-sidebar {
@@ -3637,9 +3639,17 @@ body.hamburger-open main#MainContent {
     .institutional-page-wrapper {
         flex-direction: row;
         width: 1255px;
+        max-width: 1255px;
         margin: 0 auto;
         overflow: hidden;
         gap: 40px;
+    }
+
+    .institutional-content {
+        width: calc(100% - 430px);
+        padding-right: 80px;
+        padding-top: 40px;
+        float: right;
     }
 
     .institutional-sidebar {

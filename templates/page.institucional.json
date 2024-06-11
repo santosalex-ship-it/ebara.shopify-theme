@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "institutional": {
+      "type": "institutional",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "institutional"
+  ]
+}

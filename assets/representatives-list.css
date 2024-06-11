@@ -1,8 +1,3 @@
-.representatives-list-section {
-  --padding-top: 0px;
-  --padding-bottom: 70px;
-}
-
 .representative-header {
   display: flex;
   flex-direction: column;
