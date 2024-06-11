@@ -1,0 +1,29 @@
+<div class="container section-padding">
+  <div class="institutional-page-wrapper">
+    <div>
+      {% render 'pages-side-menu' %}
+    </div>
+
+    <div class="institutional-content">
+      {{ section.settings.content }}
+    </div>
+  </div>
+</div>
+{% schema %}
+  {
+    "name": "Institucional",
+    "tag": "section",
+    "disabled_on": {
+      "groups": ["header", "footer"]
+    },
+    "class": "institutional",
+    "settings": [
+      {
+        "type": "html",
+        "id": "content",
+        "label": "Content"
+      }
+    ],
+    "presets": []
+  }
+{% endschema %}

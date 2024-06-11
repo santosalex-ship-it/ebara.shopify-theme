@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "representatives-list": {
+      "type": "representatives-list",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "representatives-list"
+  ]
+}

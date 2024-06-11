@@ -1,0 +1,43 @@
+<button class="institutional-menu-toggle" onclick="sidebarButtonToggle()">
+  ESCOLHA O ASSUNTO
+</button>
+
+<div class="institutional-sidebar hide-mobile">
+  {% if settings.institutional-first-side-menu.links.size != 0 %}
+    <div class="institutional-sidebar-group">
+      <h3>{{ settings.institutional-side-menu-first-title }}</h3>
+      <ul class="list-unstyled">
+        {% for link in settings.institutional-first-side-menu.links %}
+          <li>
+            <a
+              class="unstyled-link institutional-sidebar-link"
+              href="{{ link.url }}"
+              aria-label="{{ link.title }}"
+              tabindex="0">
+              {{- link.title | escape -}}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endif %}
+
+  {% if settings.institutional-second-side-menu.links.size != 0 %}
+    <div class="institutional-sidebar-group">
+      <h3>{{ settings.institutional-side-menu-second-title }}</h3>
+      <ul class="list-unstyled">
+        {% for link in settings.institutional-second-side-menu.links %}
+          <li>
+            <a
+              class="unstyled-link institutional-sidebar-link"
+              href="{{ link.url }}"
+              aria-label="{{ link.title }}"
+              tabindex="0">
+              {{- link.title | escape -}}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endif %}
+</div>
