@@ -4,8 +4,8 @@
     "theme_name": "Starlite",
     "theme_version": "3.3.0",
     "theme_author": "Shine Dezign Infonet",
-    "theme_documentation_url": "https://shinedezign.gitbook.io/starlite-documentation/",
-    "theme_support_url": "https://shinedezigninfonet.com/theme-contact-us"
+    "theme_documentation_url": "https:\/\/shinedezign.gitbook.io\/starlite-documentation\/",
+    "theme_support_url": "https:\/\/shinedezigninfonet.com\/theme-contact-us"
   },
   {
     "name": "t:settings_schema.colors.name",
@@ -1388,7 +1388,7 @@
         "id": "social_linkedin_link",
         "label": "t:settings_schema.social_media.settings.social_linkedin_link.label",
         "info": "t:settings_schema.social_media.settings.social_linkedin_link.info",
-        "default": "https://www.linkedin.com/company/ebara-bombas-america-do-sul"
+        "default": "https:\/\/www.linkedin.com\/company\/ebara-bombas-america-do-sul"
       },
       {
         "type": "text",
@@ -1401,7 +1401,7 @@
         "id": "social_youtube_link",
         "label": "t:settings_schema.social_media.settings.social_youtube_link.label",
         "info": "t:settings_schema.social_media.settings.social_youtube_link.info",
-        "default": "https://www.youtube.com/c/EBARABombasAm%C3%A9ricadoSulEBAS"
+        "default": "https:\/\/www.youtube.com\/c\/EBARABombasAm%C3%A9ricadoSulEBAS"
       }
     ]
   },

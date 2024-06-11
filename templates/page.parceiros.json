@@ -2,11 +2,13 @@
   "sections": {
     "main-page": {
       "type": "main-page",
-      "settings": {}
+      "settings": {
+      }
     },
     "partners-list": {
       "type": "partners-list",
-      "settings": {}
+      "settings": {
+      }
     }
   },
   "order": [

@@ -2,11 +2,13 @@
   "sections": {
     "main-page": {
       "type": "main-page",
-      "settings": {}
+      "settings": {
+      }
     },
     "branches-list": {
       "type": "branches-list",
-      "settings": {}
+      "settings": {
+      }
     }
   },
   "order": [

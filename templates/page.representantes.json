@@ -2,11 +2,13 @@
   "sections": {
     "main-page": {
       "type": "main-page",
-      "settings": {}
+      "settings": {
+      }
     },
     "representatives-list": {
       "type": "representatives-list",
-      "settings": {}
+      "settings": {
+      }
     }
   },
   "order": [
