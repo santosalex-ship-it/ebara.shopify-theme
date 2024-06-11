@@ -52,19 +52,23 @@
         "blocks": {
           "product-quick-view-0": {
             "type": "title",
-            "settings": {}
+            "settings": {
+            }
           },
           "product-quick-view-1": {
             "type": "sku",
-            "settings": {}
+            "settings": {
+            }
           },
           "product-quick-view-2": {
             "type": "rating",
-            "settings": {}
+            "settings": {
+            }
           },
           "product-quick-view-3": {
             "type": "price",
-            "settings": {}
+            "settings": {
+            }
           },
           "product-quick-view-4": {
             "type": "variant_picker",
@@ -99,11 +103,11 @@
           "age_verification_pop_enable": false,
           "age_verification_position": "flex-end|flex-end",
           "age_verification_heading": "Age Verification",
-          "age_verification_description": "<p>Create your own style with our variety of collections with Mens Women.</p>",
+          "age_verification_description": "<p>Create your own style with our variety of collections with Mens Women.<\/p>",
           "approve_btn_text": "I am over 18",
           "decline_btn_text": "I am under 18",
           "decline_heading": "Come back when you're older",
-          "decline_sub_heading": "<p>Sorry, the content of this store can't be seen by a younger audience. Come back when you're older.</p>",
+          "decline_sub_heading": "<p>Sorry, the content of this store can't be seen by a younger audience. Come back when you're older.<\/p>",
           "age_decline_btn_text": "Oops, I entered incorrectly"
         }
       },
@@ -112,39 +116,48 @@
         "blocks": {
           "1a467f3b-826c-4f31-9b7a-b697c6eec670": {
             "type": "productimageinfo",
-            "settings": {}
+            "settings": {
+            }
           },
           "7f8fa51d-42de-4906-bfc6-c1eecd40e805": {
             "type": "sku",
-            "settings": {}
+            "settings": {
+            }
           },
           "2f990e5b-46e4-41a0-b586-2b55f993f7b3": {
             "type": "rating",
-            "settings": {}
+            "settings": {
+            }
           },
           "ed2907f0-9661-4902-84fd-a98ea4dea449": {
             "type": "discount",
-            "settings": {}
+            "settings": {
+            }
           },
           "f1c3e35e-c441-400c-ad78-842e59e9ea33": {
             "type": "vendor",
-            "settings": {}
+            "settings": {
+            }
           },
           "5d03f691-d499-4a82-8d2b-9eb2e537804c": {
             "type": "tags",
-            "settings": {}
+            "settings": {
+            }
           },
           "d4435ed6-3539-40ba-8e7e-eac40590b0a6": {
             "type": "weight",
-            "settings": {}
+            "settings": {
+            }
           },
           "3c376d2f-9a55-4d2c-aa8d-42e7495d8e63": {
             "type": "stock",
-            "settings": {}
+            "settings": {
+            }
           },
           "b26cf878-4731-4679-bfb1-7ec5ad3bdc14": {
             "type": "description",
-            "settings": {}
+            "settings": {
+            }
           }
         },
         "block_order": [
@@ -158,7 +171,8 @@
           "3c376d2f-9a55-4d2c-aa8d-42e7495d8e63",
           "b26cf878-4731-4679-bfb1-7ec5ad3bdc14"
         ],
-        "settings": {}
+        "settings": {
+        }
       },
       "newsletter-offer-popup": {
         "type": "newsletter-offer-popup",
@@ -195,7 +209,7 @@
             "settings": {
               "heading": "Heading",
               "icon": "shipping",
-              "description": "<p>Description here</p>",
+              "description": "<p>Description here<\/p>",
               "image_position": "bottom",
               "background_color": "",
               "heading_color": "",
@@ -208,7 +222,7 @@
             "settings": {
               "heading": "Heading",
               "icon": "shipping",
-              "description": "<p>Description here</p>",
+              "description": "<p>Description here<\/p>",
               "image_position": "bottom",
               "background_color": "",
               "heading_color": "",
@@ -227,7 +241,9 @@
         }
       }
     },
-    "content_for_index": [],
+    "content_for_index": [
+
+    ],
     "color_schemes": {
       "primary": {
         "settings": {
@@ -958,19 +974,23 @@
           "blocks": {
             "product-quick-view-0": {
               "type": "title",
-              "settings": {}
+              "settings": {
+              }
             },
             "product-quick-view-1": {
               "type": "sku",
-              "settings": {}
+              "settings": {
+              }
             },
             "product-quick-view-2": {
               "type": "rating",
-              "settings": {}
+              "settings": {
+              }
             },
             "product-quick-view-3": {
               "type": "price",
-              "settings": {}
+              "settings": {
+              }
             },
             "product-quick-view-4": {
               "type": "variant_picker",
@@ -1005,11 +1025,11 @@
             "age_verification_pop_enable": false,
             "age_verification_position": "flex-end|flex-end",
             "age_verification_heading": "Age Verification",
-            "age_verification_description": "<p>Create your own style with our variety of collections with Mens Women.</p>",
+            "age_verification_description": "<p>Create your own style with our variety of collections with Mens Women.<\/p>",
             "approve_btn_text": "I am over 18",
             "decline_btn_text": "I am under 18",
             "decline_heading": "Come back when you're older",
-            "decline_sub_heading": "<p>Sorry, the content of this store can't be seen by a younger audience. Come back when you're older.</p>",
+            "decline_sub_heading": "<p>Sorry, the content of this store can't be seen by a younger audience. Come back when you're older.<\/p>",
             "age_decline_btn_text": "Oops, I entered incorrectly"
           }
         },
@@ -1018,39 +1038,48 @@
           "blocks": {
             "1a467f3b-826c-4f31-9b7a-b697c6eec670": {
               "type": "productimageinfo",
-              "settings": {}
+              "settings": {
+              }
             },
             "7f8fa51d-42de-4906-bfc6-c1eecd40e805": {
               "type": "sku",
-              "settings": {}
+              "settings": {
+              }
             },
             "2f990e5b-46e4-41a0-b586-2b55f993f7b3": {
               "type": "rating",
-              "settings": {}
+              "settings": {
+              }
             },
             "ed2907f0-9661-4902-84fd-a98ea4dea449": {
               "type": "discount",
-              "settings": {}
+              "settings": {
+              }
             },
             "f1c3e35e-c441-400c-ad78-842e59e9ea33": {
               "type": "vendor",
-              "settings": {}
+              "settings": {
+              }
             },
             "5d03f691-d499-4a82-8d2b-9eb2e537804c": {
               "type": "tags",
-              "settings": {}
+              "settings": {
+              }
             },
             "d4435ed6-3539-40ba-8e7e-eac40590b0a6": {
               "type": "weight",
-              "settings": {}
+              "settings": {
+              }
             },
             "3c376d2f-9a55-4d2c-aa8d-42e7495d8e63": {
               "type": "stock",
-              "settings": {}
+              "settings": {
+              }
             },
             "b26cf878-4731-4679-bfb1-7ec5ad3bdc14": {
               "type": "description",
-              "settings": {}
+              "settings": {
+              }
             }
           },
           "block_order": [
@@ -1064,7 +1093,8 @@
             "3c376d2f-9a55-4d2c-aa8d-42e7495d8e63",
             "b26cf878-4731-4679-bfb1-7ec5ad3bdc14"
           ],
-          "settings": {}
+          "settings": {
+          }
         },
         "newsletter-offer-popup": {
           "type": "newsletter-offer-popup",
@@ -1094,7 +1124,9 @@
           }
         }
       },
-      "content_for_index": [],
+      "content_for_index": [
+
+      ],
       "color_schemes": {
         "primary": {
           "settings": {
