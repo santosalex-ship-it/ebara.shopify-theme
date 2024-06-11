@@ -37,6 +37,7 @@
     "button_radius": true,
     "image_border": true,
     "custom_colors_options": "Color",
+    "googlemapapi": "AIzaSyANp3fHNIbXp385GCCo-xG-zd-ct3EXLDA",
     "Cart_type": "drawer",
     "recommended_popular_products": false,
     "popular_heading": "",
