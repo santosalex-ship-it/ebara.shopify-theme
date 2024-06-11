@@ -1685,6 +1685,35 @@
     ]
   },
   {
+    "name": "Páginas Institucionais",
+    "settings": [
+      {
+        "type": "text",
+        "id": "institutional-side-menu-first-title",
+        "default": "Institucional",
+        "label": "Título primeiro menu lateral"
+      },
+      {
+        "type": "link_list",
+        "id": "institutional-first-side-menu",
+        "default": "footer",
+        "label": "Links primeiro menu lateral"
+      },
+      {
+        "type": "text",
+        "id": "institutional-side-menu-second-title",
+        "default": "Ajuda e Suporte",
+        "label": "Título segundo menu lateral"
+      },
+      {
+        "type": "link_list",
+        "id": "institutional-second-side-menu",
+        "default": "footer",
+        "label": "Links segundo menu lateral"
+      }
+    ]
+  },
+  {
     "name": "t:settings_schema.search.name",
     "settings": [
       {

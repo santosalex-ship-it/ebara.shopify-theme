@@ -6401,6 +6401,10 @@ function timelineScrollContent() {
 
 }
 
+const sidebarButtonToggle = () => {
+    const institutionalSideMenu = document.querySelector('.institutional-sidebar');
+    institutionalSideMenu.classList.toggle('hide-mobile')
+}
 
 
 function footerDropdownCheck() {

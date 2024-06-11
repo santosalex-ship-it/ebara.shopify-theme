@@ -1,109 +1,117 @@
 {{ 'branches-list.css' | asset_url | stylesheet_tag }}
 <div class="container section-padding">
-  {% unless shop.metaobjects.filiais.values == empty %}
-    <div class="branches-list-header">
-      <h2 class="branches-title">
-        CONHEÇA NOSSAS FÁBRICAS E FILIAIS
-      </h2>
+  <div class="institutional-page-wrapper">
+    <div>
+      {% render 'pages-side-menu' %}
+    </div>
 
-      <label for="branches-state-selector">
-        Localize a filial mais próxima de você!
-      </label>
+    <div>
+      {% unless shop.metaobjects.filiais.values == empty %}
+        <div class="branches-list-header">
+          <h2 class="branches-title">
+            CONHEÇA NOSSAS FÁBRICAS E FILIAIS
+          </h2>
 
-      <div class="branches-list-header-selectors">
-        <select
-          id="branches-list-state-selector"
-          class="branches-list-state-selector"
-          onchange="handleBranchesStateSelector()">
-          <option selected value="">Estado</option>
-          {% assign listed_states = "" | split: "," %}
+          <label for="branches-state-selector">
+            Localize a filial mais próxima de você!
+          </label>
 
+          <div class="branches-list-header-selectors">
+            <select
+              id="branches-list-state-selector"
+              class="branches-list-state-selector"
+              onchange="handleBranchesStateSelector()">
+              <option selected value="">Estado</option>
+              {% assign listed_states = "" | split: "," %}
+
+              {% for filial in shop.metaobjects.filiais.values %}
+                {% if listed_states contains filial.estado %}
+                  {%- continue -%}
+                {% else %}
+                  <option value="{{ filial.estado }}">{{ filial.estado }}</option>
+                  {% assign listed_states = listed_states | append: filial.estado | append: "," %}
+                {% endif %}
+              {% endfor %}
+            </select>
+
+            <select
+              disabled
+              id="branches-list-city-selector"
+              class="branches-list-city-selector"
+              onchange="handleBranchesCitySelector()">
+              <option selected value="">Cidade</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div class="map-modal hide" role="dialog">
+            <h3 class="map-modal-title"></h3>
+
+            <div class="image-wrapper"></div>
+
+            <div class="map-modal-address">
+              {% render 'icon-pin' %}
+              <p class="addess-content"></p>
+            </div>
+
+            <div class="map-modal-phones">
+              {% render 'icon-phone' %}
+              <p class="phones-content"></p>
+            </div>
+          </div>
+          <div id="map"></div>
+        </div>
+
+        <ul class="list-unstyled branches-list">
           {% for filial in shop.metaobjects.filiais.values %}
-            {% if listed_states contains filial.estado %}
-              {%- continue -%}
-            {% else %}
-              <option value="{{ filial.estado }}">{{ filial.estado }}</option>
-              {% assign listed_states = listed_states | append: filial.estado | append: "," %}
-            {% endif %}
+            <li
+              class="unstyled-link branches-list-item"
+              data-state="{{ filial.estado }}"
+              data-city="{{ filial.cidade }}"
+              data-longitude="{{ filial.longitude }}"
+              data-latitude="{{ filial.latitude }}"
+              data-image="{{ filial.imagem }}">
+              <div class="branches-list-left">
+                {% render 'icon-pin' %}
+                <h3>{{ filial.nome }}</h3>
+              </div>
+
+              <div class="image-wrapper" style="display: none;">
+                {% render 'lazy-image'
+                  , image: filial.imagem %}
+              </div>
+
+              <div class="branches-list-center">
+                <p class="address">
+                  {% for enderecoLine in filial.endereco.value %}
+                    {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
+                  {% endfor %}
+                </p>
+
+                <p class="phones">
+                  {% for telefone in filial.telefone.value %}
+                    <a class="unstyled-link" href="tel:{{ telefone }}">
+                      {{ telefone }}
+                      {% unless forloop.last %}
+                        /
+                      {% endunless -%}
+                    </a>
+                  {% endfor %}
+                </p>
+              </div>
+
+              <div class="branches-list-right">
+                <button class="show-on-map-button {% unless filial.longitude != blank and filial.latitude != blank %}invisible{% endunless %}" onclick="showOnMap({{ filial.latitude }}, {{ filial.longitude }})">
+                  Ver no mapa
+                </button>
+              </div>
+            </li>
           {% endfor %}
-        </select>
-
-        <select
-          disabled
-          id="branches-list-city-selector"
-          class="branches-list-city-selector"
-          onchange="handleBranchesCitySelector()">
-          <option selected value="">Cidade</option>
-        </select>
-      </div>
+        </ul>
+      {% endunless %}
     </div>
-
-    <div class="map-wrapper">
-      <div class="map-modal hide" role="dialog">
-        <h3 class="map-modal-title"></h3>
-
-        <div class="image-wrapper"></div>
-
-        <div class="map-modal-address">
-          {% render 'icon-pin' %}
-          <p class="addess-content"></p>
-        </div>
-
-        <div class="map-modal-phones">
-          {% render 'icon-phone' %}
-          <p class="phones-content"></p>
-        </div>
-      </div>
-      <div id="map"></div>
-    </div>
-
-    <ul class="list-unstyled branches-list">
-      {% for filial in shop.metaobjects.filiais.values %}
-        <li
-          class="unstyled-link branches-list-item"
-          data-state="{{ filial.estado }}"
-          data-city="{{ filial.cidade }}"
-          data-longitude="{{ filial.longitude }}"
-          data-latitude="{{ filial.latitude }}"
-          data-image="{{ filial.imagem }}">
-          <div class="branches-list-left">
-            {% render 'icon-pin' %}
-            <h3>{{ filial.nome }}</h3>
-          </div>
-
-          <div class="image-wrapper" style="display: none;">
-            {% render 'lazy-image'
-              , image: filial.imagem %}
-          </div>
-
-          <div class="branches-list-center">
-            <p class="address">
-              {% for enderecoLine in filial.endereco.value %}
-                {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
-              {% endfor %}
-            </p>
-
-            <p class="phones">
-              {% for telefone in filial.telefone.value %}
-                <a class="unstyled-link" href="tel:{{ telefone }}">
-                  {{ telefone }}
-                  {% unless forloop.last %}
-                    /
-                  {% endunless -%}
-                </a>
-              {% endfor %}
-            </p>
-          </div>
-
-          <div class="branches-list-right">
-            <button class="show-on-map-button {% unless filial.longitude != blank and filial.latitude != blank %}invisible{% endunless %}" onclick="showOnMap({{ filial.latitude }}, {{ filial.longitude }})">
-              Ver no mapa
-            </button>
-          </div>
-        </li>
-      {% endfor %}
-    </ul>
-  {% endunless %}
+  </div>
 </div>
 <script
   type="text/javascript"
@@ -117,13 +125,7 @@
       "groups": ["header", "footer"]
     },
     "class": "branches-list-section",
-    "settings": [
-      {
-        "type": "text",
-        "id": "title",
-        "label": "t:global.general_labels.title"
-      }
-    ],
+    "settings": [],
     "presets": []
   }
 {% endschema %}

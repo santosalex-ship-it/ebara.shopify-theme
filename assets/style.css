@@ -3494,6 +3494,57 @@ body.hamburger-open main#MainContent {
 
 /* age verification popup css end */
 
+/* Institutional pages css start */
+
+.institutional-menu-toggle {
+    width: 100%;
+    border: 0;
+    background-color: rgb(var(--buttonBackground));
+    color: rgb(var(--buttonColor));
+    padding: 15px;
+    cursor: pointer;
+}
+
+.institutional-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.institutional-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 35px 25px;
+    background-color: #f8f8f8;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    border-radius: 15px;
+    transition: transform .2s ease;
+    transform: scaleY(100%);
+    transform-origin: top;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.institutional-sidebar-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 14px;
+}
+
+.institutional-sidebar-group h3 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.institutional-sidebar-link:hover {
+    text-decoration: underline;
+}
+
+/* Institutional pages css end */
+
 @keyframes marque {
     0% {
         transform: translate(0);
@@ -3509,13 +3560,11 @@ body.hamburger-open main#MainContent {
     overflow: visible;
 }
 
-
 /************17-11-23***********/
 
 .product-option.disabled+label {
     text-decoration: line-through;
 }
-
 
 /**************************/
 
@@ -3575,7 +3624,34 @@ body.hamburger-open main#MainContent {
     }
 }
 
+@media screen and (max-width: 1024px) {
+    .institutional-sidebar.hide-mobile {
+        transform: scaleY(0);
+        height: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+}
+
 @media screen and (min-width:1025px) {
+    .institutional-page-wrapper {
+        flex-direction: row;
+        width: 1255px;
+        margin: 0 auto;
+        overflow: hidden;
+        gap: 40px;
+    }
+
+    .institutional-sidebar {
+        width: 300px;
+        margin-top: 0;
+        text-align: left;
+    }
+
+    .institutional-page-wrapper .institutional-menu-toggle {
+        display: none;
+    }
+
     .flickity-button:hover {
         box-shadow: 0 2px 16px #0000001f;
     }
