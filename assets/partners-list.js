@@ -13,13 +13,18 @@ const hideAllHighlights = () => {
   }
 }
 
-const toggleHighlight = (markerView) => {
+const toggleHighlight = (markerView, position) => {
   if (markerView.content.classList.contains("highlight")) {
     hideAllHighlights();
     markerView.content.classList.remove("highlight");
     markerView.zIndex = null;
   } else {
     hideAllHighlights();
+    if (position) {
+      map.setCenter({ lat: position.lat, lng: position.lng })
+      map.setZoom(16)
+    }
+
     markerView.content.classList.add("highlight");
     markerView.zIndex = 1;
   }
@@ -35,6 +40,7 @@ const showOnMap = async (lat, lng) => {
   map.setZoom(16)
 
   toggleHighlight(newMarker)
+  document.getElementById('map')?.scrollIntoView({ behavior: 'smooth', block: 'center' })
 }
 
 const buildContent = (property) => {
@@ -76,7 +82,7 @@ const addMarker = async (position) => {
   })
 
   const newMarker = new AdvancedMarkerClass({ position, content, map });
-  newMarker.addListener("click", () => toggleHighlight(newMarker))
+  newMarker.addListener("click", () => toggleHighlight(newMarker, position))
   markers.push(newMarker);
   return newMarker;
 }

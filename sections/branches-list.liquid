@@ -64,50 +64,53 @@
         </div>
 
         <ul class="list-unstyled branches-list">
-          {% for filial in shop.metaobjects.filiais.values %}
-            <li
-              class="unstyled-link branches-list-item"
-              data-state="{{ filial.estado }}"
-              data-city="{{ filial.cidade }}"
-              data-longitude="{{ filial.longitude }}"
-              data-latitude="{{ filial.latitude }}"
-              data-image="{{ filial.imagem }}">
-              <div class="branches-list-left">
-                {% render 'icon-pin' %}
-                <h3>{{ filial.nome }}</h3>
-              </div>
+          {% paginate shop.metaobjects.filiais.values by 150 %}
+            {% assign branches = shop.metaobjects.filiais.values %}
+            {% for filial in branches %}
+              <li
+                class="unstyled-link branches-list-item"
+                data-state="{{ filial.estado }}"
+                data-city="{{ filial.cidade }}"
+                data-longitude="{{ filial.longitude }}"
+                data-latitude="{{ filial.latitude }}"
+                data-image="{{ filial.imagem }}">
+                <div class="branches-list-left">
+                  {% render 'icon-pin' %}
+                  <h3>{{ filial.nome }}</h3>
+                </div>
 
-              <div class="image-wrapper" style="display: none;">
-                {% render 'lazy-image'
-                  , image: filial.imagem %}
-              </div>
+                <div class="image-wrapper" style="display: none;">
+                  {% render 'lazy-image'
+                    , image: filial.imagem %}
+                </div>
 
-              <div class="branches-list-center">
-                <p class="address">
-                  {% for enderecoLine in filial.endereco.value %}
-                    {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
-                  {% endfor %}
-                </p>
+                <div class="branches-list-center">
+                  <p class="address">
+                    {% for enderecoLine in filial.endereco.value %}
+                      {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
+                    {% endfor %}
+                  </p>
 
-                <p class="phones">
-                  {% for telefone in filial.telefone.value %}
-                    <a class="unstyled-link" href="tel:{{ telefone }}">
-                      {{ telefone }}
-                      {% unless forloop.last %}
-                        /
-                      {% endunless -%}
-                    </a>
-                  {% endfor %}
-                </p>
-              </div>
+                  <p class="phones">
+                    {% for telefone in filial.telefone.value %}
+                      <a class="unstyled-link" href="tel:{{ telefone }}">
+                        {{ telefone }}
+                        {% unless forloop.last %}
+                          /
+                        {% endunless -%}
+                      </a>
+                    {% endfor %}
+                  </p>
+                </div>
 
-              <div class="branches-list-right">
-                <button class="show-on-map-button {% unless filial.longitude != blank and filial.latitude != blank %}invisible{% endunless %}" onclick="showOnMap({{ filial.latitude }}, {{ filial.longitude }})">
-                  Ver no mapa
-                </button>
-              </div>
-            </li>
-          {% endfor %}
+                <div class="branches-list-right">
+                  <button class="show-on-map-button {% unless filial.longitude != blank and filial.latitude != blank %}invisible{% endunless %}" onclick="showOnMap({{ filial.latitude }}, {{ filial.longitude }})">
+                    Ver no mapa
+                  </button>
+                </div>
+              </li>
+            {% endfor %}
+          {% endpaginate %}
         </ul>
       {% endunless %}
     </div>

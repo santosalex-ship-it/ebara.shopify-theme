@@ -46,67 +46,70 @@
         </div>
 
         <ul class="list-unstyled representatives-list">
-          {% for representative in shop.metaobjects.representantes.values %}
-            <li class="unstyled-link representatives-list-item" data-state="{{ representative.estado.value |  join: ','  }}">
-              <div class="representatives-list-item-data">
-                <h3>{{ representative.nome }}</h3>
+          {% paginate shop.metaobjects.representantes.values by 150 %}
+            {% assign representatives = shop.metaobjects.representantes.values %}
+            {% for representative in representatives %}
+              <li class="unstyled-link representatives-list-item" data-state="{{ representative.estado.value |  join: ','  }}">
+                <div class="representatives-list-item-data">
+                  <h3>{{ representative.nome }}</h3>
 
-                {% if representative.atuacao != null and representative.atuacao != "" %}
-                  <div class="representatives-list-item-info">
-                    <div>
-                      {% render 'icon-bag' %}
-                    </div>
-                    <p>{{ representative.atuacao }}</p>
-                  </div>
-                {% endif %}
-
-                {% if representative.endereco != null and representative.endereco != "" %}
-                  <div class="representatives-list-item-info">
-                    <div>
-                      {% render 'icon-pin' %}
-                    </div>
-                    <p>{{ representative.endereco }}</p>
-                  </div>
-                {% endif %}
-              </div>
-              {% if representative.email != null and representative.email != "" or representative.telefone.value != empty %}
-                <div class="representatives-list-item-contact">
-                  <h6>Contatos</h6>
-
-                  {% unless representative.telefone.value == empty %}
+                  {% if representative.atuacao != null and representative.atuacao != "" %}
                     <div class="representatives-list-item-info">
                       <div>
-                        {% render 'icon-phone' %}
+                        {% render 'icon-bag' %}
                       </div>
-
-                      <p>
-                        {% for telefone in representative.telefone.value %}
-                          <a class="unstyled-link" href="tel:{{ telefone }}">
-                            {{ telefone }}
-                            {% unless forloop.last %}
-                              /
-                            {% endunless -%}
-                          </a>
-                        {% endfor %}
-                      </p>
+                      <p>{{ representative.atuacao }}</p>
                     </div>
-                  {% endunless %}
+                  {% endif %}
 
-                  {% if representative.email != null and representative.email != "" %}
+                  {% if representative.endereco != null and representative.endereco != "" %}
                     <div class="representatives-list-item-info">
                       <div>
-                        {% render 'icon-email' %}
+                        {% render 'icon-pin' %}
                       </div>
-
-                      <a class="unstyled-link" href="mailto:{{ representative.email }}">
-                        {{ representative.email }}
-                      </a>
+                      <p>{{ representative.endereco }}</p>
                     </div>
                   {% endif %}
                 </div>
-              {% endif %}
-            </li>
-          {% endfor %}
+                {% if representative.email != null and representative.email != "" or representative.telefone.value != empty %}
+                  <div class="representatives-list-item-contact">
+                    <h6>Contatos</h6>
+
+                    {% unless representative.telefone.value == empty %}
+                      <div class="representatives-list-item-info">
+                        <div>
+                          {% render 'icon-phone' %}
+                        </div>
+
+                        <p>
+                          {% for telefone in representative.telefone.value %}
+                            <a class="unstyled-link" href="tel:{{ telefone }}">
+                              {{ telefone }}
+                              {% unless forloop.last %}
+                                /
+                              {% endunless -%}
+                            </a>
+                          {% endfor %}
+                        </p>
+                      </div>
+                    {% endunless %}
+
+                    {% if representative.email != null and representative.email != "" %}
+                      <div class="representatives-list-item-info">
+                        <div>
+                          {% render 'icon-email' %}
+                        </div>
+
+                        <a class="unstyled-link" href="mailto:{{ representative.email }}">
+                          {{ representative.email }}
+                        </a>
+                      </div>
+                    {% endif %}
+                  </div>
+                {% endif %}
+              </li>
+            {% endfor %}
+          {% endpaginate %}
         </ul>
       {% endunless %}
     </div>

@@ -30,6 +30,9 @@ const showModal = (lat, lng) => {
   modalPhonesElement.innerHTML = branchPhones
 
   modalElement.classList.remove('hide');
+
+  map.setCenter({ lat, lng })
+  map.setZoom(6)
 }
 
 const showOnMap = (lat, lng) => {
@@ -42,6 +45,7 @@ const showOnMap = (lat, lng) => {
   map.setZoom(6)
 
   showModal(lat, lng)
+  document.getElementById('map')?.scrollIntoView({ behavior: 'smooth', block: 'center' })
 }
 
 const addMarker = async (position) => {
