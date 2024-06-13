@@ -5873,7 +5873,6 @@ document.addEventListener("shopify:section:load", function (event) {
     }
     getATCelement(_section);
     announcementSocialWidth(_section);
-    stickyformqty(_section);
     customSliderArrowsEvents(_section);
     collectionCarousal(_section);
     menuDropdown(_section);
@@ -5973,7 +5972,6 @@ document.addEventListener("shopify:section:load", function (event) {
 document.addEventListener("DOMContentLoaded", function () {
     announementHeightOnScroll();
     videoPlayInit();
-    stickyformqty();
     toggleVideoAudio();
     announcementSocialWidth();
     slideshowElements();
