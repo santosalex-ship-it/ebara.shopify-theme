@@ -674,7 +674,7 @@
       {
         "type": "checkbox",
         "id": "enable_animation",
-        "label": "t:settings_schema.animation.settings.enable_animation",
+        "label": "Ativar animações",
         "default": true
       }
     ]
