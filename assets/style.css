@@ -3516,7 +3516,7 @@ body.hamburger-open main#MainContent {
 .institutional-sidebar {
     display: flex;
     flex-direction: column;
-    gap: 50px;
+    gap: 30px;
     padding: 35px 25px;
     background-color: #f8f8f8;
     -webkit-border-radius: 15px;
