@@ -17,7 +17,7 @@
           "type": "link_list",
           "settings": {
             "heading": "Ajuda e Suporte",
-            "menu": "footer",
+            "menu": "ajuda-e-suporte",
             "image_link": ""
           }
         },
