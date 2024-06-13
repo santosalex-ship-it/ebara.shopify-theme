@@ -2,11 +2,44 @@
   "sections": {
     "main-page": {
       "type": "main-page",
-      "settings": {}
+      "settings": {
+        "banner_image": "shopify:\/\/shop_images\/31343C.svg",
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#B3B3B3",
+        "text_color": "",
+        "background_color": "#B3B3B3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
     },
     "contact-form": {
       "type": "contact-form",
-      "settings": {}
+      "settings": {
+        "section_visibility": "always",
+        "heading": "CONTATO",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "Description here",
+        "content_alignment": "text-left",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
     }
   },
   "order": [
