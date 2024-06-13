@@ -424,6 +424,7 @@
         "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-1": {
           "type": "image-with-text",
           "settings": {
+            "image": "shopify:\/\/shop_images\/980x700.svg",
             "image_position": "left",
             "icon_text": "",
             "heading": "Image with text",
@@ -500,6 +501,7 @@
         "button_as_link": false,
         "button_size": "small",
         "button_alignment": "center",
+        "main_image": "shopify:\/\/shop_images\/700x700.svg",
         "text_alignment": "text-left",
         "color_scheme": "secondary",
         "enable_gradient": false,
