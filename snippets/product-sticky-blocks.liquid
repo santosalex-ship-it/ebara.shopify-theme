@@ -141,7 +141,10 @@
                 value="{{ current_variant.id }}"
                 disabled
               >
-                <input type="hidden" name="quantity" id="sticky_quantity" value="1">
+                {% assign quantitySelectors = section.blocks | where:'type','quantity_selector' %}
+                {% if quantitySelectors.size == 0 %}
+                <input type="hidden" name="quantity" value="1" data-quantity-input>
+              {% endif %}
               {%- liquid
                 assign gift_card_recipient_feature_active = false
                 if block.settings.show_recipient_form and product.gift_card?

@@ -26,11 +26,6 @@
     {% if section.settings.home_page_only == false or template.name == 'index' %}
       <div class="container">
         <div class="header-top-wrap">
-          <div class="announcement-bar-left">
-            {% if section.settings.social_icons %}
-                  {% render 'social-media-icons' icon-color:true %}
-                {% endif %}
-          </div>
           <div
             class="announcement-bar-wrapper"
             {% if section.blocks.size > 1 %}
@@ -197,7 +192,7 @@
     }
   {% endif %}
 
-}
+   
   #shopify-section-{{ section.id }} .announcement-bar-right .custom-select-content{
     {% unless section.settings.drawer_background ==  'rgba(0,0,0,0)' or section.settings.drawer_background == empty %}
       background: {{ section.settings.drawer_background }};
@@ -215,13 +210,6 @@
   {% else %}
     color:rgb(var(--announcementtextRight));
   {% endunless  %}
-  }
-  @media (min-width:992px) {
-    {% if section.settings.social_icons %}
-      #shopify-section-{{ section.id }} .header-top-wrap{
-        padding-right: var(--announce-social-width);
-      }
-    {% endif %}
   }
 </style>
 {% schema %}
@@ -302,24 +290,6 @@
       "id": "contact_text",
       "default": "Need help",
       "label": "t:sections.announcement_bar.settings.contact_info.contact_text.label"
-    },
-    {
-      "type": "header",
-      "content": "t:sections.announcement_bar.settings.desktop_layout.label"
-    },
-    {
-      "type": "header",
-      "content": "t:sections.announcement_bar.settings.social_media_icon.label"
-    },
-    {
-      "type": "checkbox",
-      "id": "social_icons",
-      "default": false,
-      "label": "t:sections.footer.settings.social_icons.label"
-    },
-    {
-      "type": "paragraph",
-      "content": "t:sections.footer.settings.social_media_paragraph.content"
     },
     {
       "type": "header",

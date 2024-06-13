@@ -1,11 +1,82 @@
 {
   "sections": {
+    "2c215e5a-3a7b-4065-8435-4a65dacebe5f": {
+      "type": "multiboxes",
+      "blocks": {
+        "template--21380666753303__2c215e5a-3a7b-4065-8435-4a65dacebe5f-text-with-image-1": {
+          "type": "text-with-image",
+          "settings": {
+            "heading": "",
+            "heading_size": "h6",
+            "seo_heading": "h2",
+            "heading_alignment": "text-center",
+            "column": 6,
+            "enabled_background": true,
+            "background_style": "solid",
+            "background_color": "#363f4b",
+            "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+            "background_color_overlay": "#b3b3b3",
+            "background_opacity": 0,
+            "categories_list_direction": "column",
+            "categories_list_alignment": "center",
+            "categories_list_text_alignment": "center",
+            "icon_text_1": "Add text here",
+            "icon_link_1": "",
+            "icon_text_2": "Add text here",
+            "icon_link_2": "",
+            "icon_text_3": "Add text here",
+            "icon_link_3": "",
+            "icon_text_4": "Add text here",
+            "icon_link_4": "",
+            "icon_text_5": "Add text here",
+            "icon_link_5": "",
+            "icon_text_6": "Add text here",
+            "icon_link_6": "",
+            "icon_text_7": "Add text here",
+            "icon_link_7": "",
+            "icon_text_8": "Add text here",
+            "icon_link_8": "",
+            "icon_text_9": "Add text here",
+            "icon_link_9": "",
+            "icon_text_10": "Add text here",
+            "icon_link_10": "",
+            "icon_text_11": "Add text here",
+            "icon_link_11": "",
+            "icon_text_12": "Add text here",
+            "icon_link_12": "",
+            "heading_color": "#2056ae",
+            "icon_background_color": "#ffffff",
+            "icon_background_hover": "#eeeeee",
+            "text_color": "#000000",
+            "text_hover_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "template--21380666753303__2c215e5a-3a7b-4065-8435-4a65dacebe5f-text-with-image-1"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_fullwidth": true,
+        "column_gap": 10,
+        "desktop_row_height": 420,
+        "mobile_row_height": 200,
+        "color_scheme": "secondary",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
     "slideshow_3PV3xy": {
       "type": "slideshow",
       "blocks": {
         "slide_MJDnCH": {
           "type": "slide",
           "settings": {
+            "image_desktop": "shopify:\/\/shop_images\/1920x550.svg",
+            "image_mobile": "shopify:\/\/shop_images\/575x450.svg",
             "heading": "Heading",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -13,11 +84,11 @@
             "description": "Use this text to share information about your brand with your customers.",
             "button_size": "large",
             "btn_text": "Button text",
-            "btn_link": "shopify://collections/all",
+            "btn_link": "shopify:\/\/collections\/all",
             "slide_as_link": false,
             "button_as_link": false,
             "btn_text2": "Button text",
-            "btn_link2": "shopify://collections/all",
+            "btn_link2": "shopify:\/\/collections\/all",
             "button_as_link2": false,
             "content_width": "large",
             "desktop_content_position": "d-center-left",
@@ -55,11 +126,11 @@
             "description": "Use this text to share information about your brand with your customers.",
             "button_size": "large",
             "btn_text": "Button text",
-            "btn_link": "shopify://collections/all",
+            "btn_link": "shopify:\/\/collections\/all",
             "slide_as_link": false,
             "button_as_link": false,
             "btn_text2": "Button text",
-            "btn_link2": "shopify://collections/all",
+            "btn_link2": "shopify:\/\/collections\/all",
             "button_as_link2": false,
             "content_width": "large",
             "desktop_content_position": "d-center-left",
@@ -88,7 +159,10 @@
           }
         }
       },
-      "block_order": ["slide_MJDnCH", "slide_Gb4T6U"],
+      "block_order": [
+        "slide_MJDnCH",
+        "slide_Gb4T6U"
+      ],
       "settings": {
         "section_visibility": "always",
         "auto_rotate": false,
@@ -247,236 +321,101 @@
         "bottom_space_mobile": 40
       }
     },
-    
-    "2c215e5a-3a7b-4065-8435-4a65dacebe5f": {
-      "type": "multiboxes",
+    "rich_text_36XqUY": {
+      "type": "rich-text",
       "blocks": {
-        "template--21380666753303__2c215e5a-3a7b-4065-8435-4a65dacebe5f-slideshow-1": {
-          "type": "slideshow",
+        "heading_j8xt7m": {
+          "type": "heading",
           "settings": {
-            "column": 3,
-            "auto_rotate": false,
-            "change_slides_speed": 5,
-            "slider_thumbnail": "only-arrow",
-            "heading1": "Heading",
-            "heading_size1": "h1",
-            "seo_heading1": "h2",
-            "description1": "Use this text to share information about your brand with your customers.",
-            "btn_text1": "Button text",
-            "btn_link1": "shopify://collections/all",
-            "slide_as_link1": false,
-            "button_as_link1": true,
-            "button_size1": "small",
-            "desktop_alignment1": "d-text-left",
-            "desktop_position1": "center-left",
-            "heading2": "",
-            "heading_size2": "h1",
-            "seo_heading2": "h2",
-            "description2": "",
-            "btn_text2": "",
-            "btn_link2": "",
-            "slide_as_link2": false,
-            "button_as_link2": true,
-            "button_size2": "small",
-            "desktop_alignment2": "d-text-left",
-            "desktop_position2": "center-left",
-            "heading3": "",
-            "heading_size3": "h1",
-            "seo_heading3": "h2",
-            "description3": "",
-            "btn_text3": "",
-            "btn_link3": "",
-            "slide_as_link3": false,
-            "button_as_link3": true,
-            "button_size3": "small",
-            "desktop_alignment3": "d-text-left",
-            "desktop_position3": "center-left",
-            "text_color": "#ffffff",
-            "text_highlight_color": "#ffffff",
-            "description_color": "#ffffff",
-            "btn_bg_color": "#ffffff",
-            "btn_shadow_color": "#000000",
-            "btn_text_color": "#ffffff",
-            "btn_border_color": "#ffffff",
-            "btn_hover_color": "#0b0e0d",
-            "btn_hover_text_color": "#ffffff",
-            "btn_hover_border_color": "#5c5b5b",
-            "overlay_color": "#000000",
-            "overlay_opacity": 45
+            "heading": "Rich text",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h1",
+            "seo_heading": "h2"
           }
         },
-        "template--21380666753303__2c215e5a-3a7b-4065-8435-4a65dacebe5f-media-grid-1": {
-          "type": "media-grid",
+        "text_J3EFij": {
+          "type": "text",
           "settings": {
-            "column": 3,
-            "enable_hover_content": false,
-            "heading1": "Add media heading",
-            "heading_size1": "h6",
-            "seo_heading1": "h3",
-            "description1": "",
-            "content_alignment1": "center",
-            "content_position1": "center",
-            "btn_text1": "Button label",
-            "btn_link1": "shopify://collections/all",
-            "button_as_link1": true,
-            "button_size1": "small",
-            "grid_as_link1": false,
-            "heading2": "Add media heading",
-            "heading_size2": "h6",
-            "seo_heading2": "h2",
-            "description2": "",
-            "content_alignment2": "center",
-            "content_position2": "center",
-            "btn_text2": "Button label",
-            "btn_link2": "shopify://collections/all",
-            "button_as_link2": true,
-            "button_size2": "small",
-            "grid_as_link2": false,
-            "heading3": "Add media heading",
-            "heading_size3": "h6",
-            "seo_heading3": "h2",
-            "description3": "",
-            "content_alignment3": "center",
-            "content_position3": "center",
-            "btn_text3": "Button label",
-            "btn_link3": "shopify://collections/all",
-            "button_as_link3": true,
-            "button_size3": "small",
-            "grid_as_link3": false,
-            "heading_color": "#ffffff",
-            "card_background": "",
-            "text_color": "#b3b3b3",
-            "text_highlight_color": "#000000",
-            "btn_bg_color": "#ffffff",
-            "btn_shadow_color": "#000000",
-            "btn_text_color": "#ffffff",
-            "btn_border_color": "#ffffff",
-            "btn_hover_color": "#0b0e0d",
-            "btn_hover_text_color": "#ffffff",
-            "btn_hover_border_color": "#5c5b5b",
-            "background_color_overlay": "#000000",
-            "background_opacity": 0.5
-          }
-        },
-        "template--21380666753303__2c215e5a-3a7b-4065-8435-4a65dacebe5f-text-with-image-1": {
-          "type": "text-with-image",
-          "settings": {
-            "heading": "",
-            "heading_size": "h6",
-            "seo_heading": "h2",
-            "heading_alignment": "text-center",
-            "column": 6,
-            "enabled_background": true,
-            "background_style": "solid",
-            "background_color": "#363f4b",
-            "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
-            "background_color_overlay": "#b3b3b3",
-            "background_opacity": 0,
-            "icon_text_1": "Add text here",
-            "icon_link_1": "",
-            "icon_text_2": "Add text here",
-            "icon_link_2": "",
-            "icon_text_3": "Add text here",
-            "icon_link_3": "",
-            "icon_text_4": "Add text here",
-            "icon_link_4": "",
-            "icon_text_5": "Add text here",
-            "icon_link_5": "",
-            "icon_text_6": "Add text here",
-            "icon_link_6": "",
-            "icon_text_7": "Add text here",
-            "icon_link_7": "",
-            "icon_text_8": "Add text here",
-            "icon_link_8": "",
-            "icon_text_9": "Add text here",
-            "icon_link_9": "",
-            "icon_text_10": "Add text here",
-            "icon_link_10": "",
-            "icon_text_11": "Add text here",
-            "icon_link_11": "",
-            "icon_text_12": "Add text here",
-            "icon_link_12": "",
-            "heading_color": "#2056AE",
-            "icon_background_color": "#ffffff",
-            "icon_background_hover": "#eeeeee",
-            "text_color": "#000000",
-            "text_hover_color": "#000000"
+            "text": "<p>Use this description about your brand with your customers.<\/p>"
           }
         }
       },
       "block_order": [
-        "template--21380666753303__2c215e5a-3a7b-4065-8435-4a65dacebe5f-text-with-image-1"
+        "heading_j8xt7m",
+        "text_J3EFij"
       ],
-      "settings": {
-        "section_visibility": "always",
-        "desktop_row_height": 420,
-        "mobile_row_height": 200,
-        "color_scheme": "secondary",
-        "enable_gradient": false,
-        "top_space_desktop": 0,
-        "bottom_space_desktop": 0,
-        "top_space_mobile": 0,
-        "bottom_space_mobile": 0
-      }
-    },
-    "c6b99ead-f1df-4deb-9aa2-e69c89214854": {
-      "type": "products-collage",
-      "settings": {
-        "section_visibility": "always",
-        "hide_mob_icons": false,
-        "product_list": [],
-        "heading": "Products collage",
-        "highlight_style": "underline",
-        "bg__color": "gradient",
-        "heading_size": "h3",
-        "seo_heading": "h2",
-        "heading_alignment": "text-center",
-        "description": "Add short description for this section",
-        "btn_text": "Button label",
-        "btn_link": "",
-        "button_as_link": false,
-        "button_size": "small",
-        "button_alignment": "center",
-        "text_alignment": "text-left",
-        "color_scheme": "secondary",
-        "enable_gradient": false,
-        "top_space_desktop": 50,
-        "bottom_space_desktop": 65,
-        "top_space_mobile": 40,
-        "bottom_space_mobile": 40
-      }
-    },
- 
-    "rich_text_qAfDtb": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_qfBknY": {
-          "type": "heading",
-          "settings": {
-            "heading": "Rich text heading",
-            "highlight_style": "underline",
-            "bg__color": "gradient",
-            "heading_size": "h2",
-            "seo_heading": "h2"
-          }
-        },
-        "text_Hz9LCV": {
-          "type": "text",
-          "settings": { "text": "<p>Use this description about your brand with your customers.</p>" }
-        }
-      },
-      "block_order": ["heading_qfBknY", "text_Hz9LCV"],
       "settings": {
         "section_visibility": "always",
         "content_width": "large",
         "content_alignment": "text-center",
         "content_postion": "center",
-        "color_scheme": "",
+        "color_scheme": "secondary",
         "enable_gradient": false,
-        "top_space_desktop": 40,
-        "bottom_space_desktop": 40,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
         "top_space_mobile": 10,
         "bottom_space_mobile": 10
+      }
+    },
+    "collection_tab_hHGdYw": {
+      "type": "collection-tab",
+      "blocks": {
+        "collection_9gcqew": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "",
+            "collection": ""
+          }
+        },
+        "collection_9N9Wex": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "",
+            "collection": ""
+          }
+        },
+        "collection_QEHkGQ": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "",
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_9gcqew",
+        "collection_9N9Wex",
+        "collection_QEHkGQ"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "collection_layout": "style2",
+        "heading": "Collection tab",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "collection_style": "carousel",
+        "products_to_show": 6,
+        "card_size": "small",
+        "grid_image_size": "auto",
+        "grid_image_fit": "cover",
+        "tab_alignment": "left",
+        "hide_tab_heading": false,
+        "slider_thumbnail": "only-arrow",
+        "bg__color": "solid",
+        "gradient_color": "linear-gradient(320deg, rgba(56, 78, 197, 1) 16%, rgba(203, 68, 194, 1) 52%, rgba(255, 201, 104, 1) 87%)",
+        "solid_color": "#1e2832",
+        "text_color": "#ffffff",
+        "hover_text_color": "#e5e5e5",
+        "color_scheme": "secondary",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
       }
     },
     "9725c55a-a2c7-48dd-85c9-8252e52890a2": {
@@ -485,6 +424,7 @@
         "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-1": {
           "type": "image-with-text",
           "settings": {
+            "image": "shopify:\/\/shop_images\/980x700.svg",
             "image_position": "left",
             "icon_text": "",
             "heading": "Image with text",
@@ -492,25 +432,25 @@
             "bg__color": "gradient",
             "heading_size": "h2",
             "seo_heading": "h2",
-            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
             "btn_text": "Button label",
-            "btn_link": "shopify://collections/all",
+            "btn_link": "shopify:\/\/collections\/all",
             "button_as_link": false,
             "button_size": "medium",
             "content_alignment": "center",
             "content_position": "center",
             "container_bg": "#f0f0f3",
-            "heading_color": "#2056AE",
+            "heading_color": "#2056ae",
             "text_color": "#0b0e0d",
             "highlight_color": "#000000",
             "card_border_color": "#000000",
-            "button_bg": "#2056AE",
+            "button_bg": "#2056ae",
             "btn_shadow_color": "#575757",
             "button_bg_hover": "#ffffff",
             "link_color": "#ffffff",
-            "link_color_hover": "#2056AE",
-            "border_color": "#2056AE",
-            "border_color_hover": "#2056AE"
+            "link_color_hover": "#2056ae",
+            "border_color": "#2056ae",
+            "border_color_hover": "#2056ae"
           }
         }
       },
@@ -541,73 +481,32 @@
         "bottom_space_mobile": 40
       }
     },
- 
-    "rich_text_36XqUY": {
-      "type": "rich-text",
-      "blocks": {
-        "heading_j8xt7m": {
-          "type": "heading",
-          "settings": {
-            "heading": "Rich text",
-            "highlight_style": "underline",
-            "bg__color": "gradient",
-            "heading_size": "h1",
-            "seo_heading": "h2"
-          }
-        },
-        "text_J3EFij": {
-          "type": "text",
-          "settings": { "text": "<p>Use this description about your brand with your customers.</p>" }
-        }
-      },
-      "block_order": ["heading_j8xt7m", "text_J3EFij"],
+    "c6b99ead-f1df-4deb-9aa2-e69c89214854": {
+      "type": "products-collage",
       "settings": {
         "section_visibility": "always",
-        "content_width": "large",
-        "content_alignment": "text-center",
-        "content_postion": "center",
-        "color_scheme": "secondary",
-        "enable_gradient": false,
-        "top_space_desktop": 10,
-        "bottom_space_desktop": 10,
-        "top_space_mobile": 10,
-        "bottom_space_mobile": 10
-      }
-    },
-    "collection_tab_hHGdYw": {
-      "type": "collection-tab",
-      "blocks": {
-        "collection_9gcqew": { "type": "collection", "settings": { "tab-heading": "", "collection": "" } },
-        "collection_9N9Wex": { "type": "collection", "settings": { "tab-heading": "", "collection": "" } },
-        "collection_QEHkGQ": { "type": "collection", "settings": { "tab-heading": "", "collection": "" } }
-      },
-      "block_order": ["collection_9gcqew", "collection_9N9Wex", "collection_QEHkGQ"],
-      "settings": {
-        "section_visibility": "always",
-        "collection_layout": "style2",
-        "heading": "Collection tab",
+        "hide_mob_icons": false,
+        "product_list": [
+
+        ],
+        "heading": "Products collage",
         "highlight_style": "underline",
-        "highlight_bg__color": "gradient",
-        "heading_size": "h2",
+        "bg__color": "gradient",
+        "heading_size": "h3",
         "seo_heading": "h2",
-        "heading_alignment": "text-left",
-        "collection_style": "carousel",
-        "products_to_show": 6,
-        "card_size": "small",
-        "grid_image_size": "auto",
-        "grid_image_fit": "cover",
-        "tab_alignment": "left",
-        "hide_tab_heading": false,
-        "slider_thumbnail": "only-arrow",
-        "bg__color": "solid",
-        "gradient_color": "linear-gradient(320deg, rgba(56, 78, 197, 1) 16%, rgba(203, 68, 194, 1) 52%, rgba(255, 201, 104, 1) 87%)",
-        "solid_color": "#1e2832",
-        "text_color": "#ffffff",
-        "hover_text_color": "#e5e5e5",
+        "heading_alignment": "text-center",
+        "description": "Add short description for this section",
+        "btn_text": "Button label",
+        "btn_link": "",
+        "button_as_link": false,
+        "button_size": "small",
+        "button_alignment": "center",
+        "main_image": "shopify:\/\/shop_images\/700x700.svg",
+        "text_alignment": "text-left",
         "color_scheme": "secondary",
         "enable_gradient": false,
         "top_space_desktop": 50,
-        "bottom_space_desktop": 50,
+        "bottom_space_desktop": 65,
         "top_space_mobile": 40,
         "bottom_space_mobile": 40
       }
@@ -671,7 +570,13 @@
           }
         }
       },
-      "block_order": ["quote_hABNPA", "quote_Gw8Rci", "quote_VTL6bB", "quote_fiV8L6", "quote_JX9MPX"],
+      "block_order": [
+        "quote_hABNPA",
+        "quote_Gw8Rci",
+        "quote_VTL6bB",
+        "quote_fiV8L6",
+        "quote_JX9MPX"
+      ],
       "settings": {
         "section_visibility": "always",
         "testimonial_style": "image-with-text-carousal",
@@ -696,6 +601,43 @@
         "bottom_space_desktop": 70,
         "top_space_mobile": 40,
         "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_qAfDtb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qfBknY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rich text heading",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_Hz9LCV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use this description about your brand with your customers.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qfBknY",
+        "text_Hz9LCV"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
       }
     }
   },

@@ -33,11 +33,13 @@
 }
 
 .countdown-timer-sale div {
-    padding: 10px 6px 6px;
-    display: inline-block;
-    min-width: 68px;
+    padding: 8px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 60px;
     background: var(--sale-bg-color);
-    margin: 0 3px;
+    margin: 0 2px;
     text-align: center;
     border-radius: 4px;
 }
@@ -46,85 +48,21 @@
     font-size: var(--smallText);
     color: var(--counter-button-text-color);
     line-height: 14px;
-    text-transform: uppercase;
 }
 
-/* .countdown-timer-sale div .separator {
+.countdown-timer-sale div .separator {
     margin-left: 5px;
-} */
+}
 
 .countdown-richtext {
-    font-size: var(--largeText);
-    margin-right: 10px;
+    font-size: var(--smallText);
+    margin-right: 5px;
     color: var(--sale-text-color);
 }
 
 .countdown-timer-sale div .count-number {
-    font-size: var(--largeText);
-    font-weight: 700;
-    display: block;
-}
-
-/* horizontal view product css start here */
-.product-grid-wrapper.view-horizontal .product-card-item {
-    height: auto !important;
-}
-.view-horizontal .product-card {
-    display: flex;
-    align-items: center;
-    height: auto!important;
-    padding: 30px 20px;
-    min-height: 200px;
-}
-
-.product-grid-wrapper.view-horizontal .product-border-enabled .product-img {
-    box-shadow: none;
-    border-radius: var(--productRadius);
-}
-
-.view-horizontal .product-card .product-card-img {
-    width: 40%;
-}
-
-.view-horizontal .product-card .product-card-detail {
-    width: 60%;
-    padding: 0 0 0 20px;
-}
-.view-horizontal .product-card .product-card-detail .product-quickview-button {
-    margin-top: 12px;
-}
-.product-grid-wrapper.view-horizontal .sale-badge-percentage .product-card-badges {
-    top: -20px;
-    left: auto;
-    right: 0;
-}
-.product-grid-wrapper.view-horizontal .product-border-enabled {
-    border: 2px solid rgb(var(--productBorder));
-    transition: .3s ease-in-out;
-}
-.product-grid-wrapper.view-horizontal .product-title {
-    font-weight: var(--headingFontWeight);
-    padding-bottom: 8px;
-}
-.product-grid-wrapper.view-horizontal .countdown-timer {
-    bottom: 5px;
-}
-.product-grid-wrapper.view-horizontal .countdown-timer>div {
-    margin-bottom: 5px;
-}
-
-@media (min-width:1025px) {
-    .product-grid-wrapper.view-horizontal .product-card.product-background-enabled:hover {
-    box-shadow: 0 0 30px rgba(0, 0, 0, .15);
-    transform: translateY(-5px);
-    border-color: rgb(var(--cardBackground));
-}
-.product-grid-wrapper.view-horizontal .product-card-img:hover {
-    box-shadow: none;
-}
-.product-grid-wrapper.view-horizontal .product-grid-box {
-    padding: 0 14px;
-}
+    font-size: var(--smallText);
+    font-weight: bold;
 }
 
 @media screen and (min-width:1281px) {
@@ -134,26 +72,6 @@
     .featured-collection-section .flickity-prev-next-button.next {
         right: -12px;
     }
-}
-
-@media (min-width:1441px) {
-.view-horizontal .product-card {
-    padding: 30px 40px;
-}
-}
-
-@media (max-width:1280px) {
-.product-grid-wrapper.view-horizontal .product-grid-box {
-    width: 33.333%;
-    flex: 0 0 33.333%;
-}
-}
-
-@media (max-width:991px) {
-.product-grid-wrapper.view-horizontal .product-grid-box {
-    width: 50%;
-    flex: 0 0 50%;
-}
 }
 
 @media screen and (max-width:767px) {
@@ -173,33 +91,5 @@
     }
     .featured-collection-section .flickity-prev-next-button.previous {
         left: 5px;
-    }
-    .product-grid-wrapper.view-horizontal .product-grid-box {
-        width: 100%;
-        flex: 0 0 100%;
-    }
-    .product-grid-wrapper.view-horizontal.enable-swipe {
-        grid-auto-flow: column;
-        grid-auto-columns: minmax(calc(95vw - 30px), 1fr);
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        display: grid;
-    }
-    .product-grid-wrapper.view-horizontal.enable-swipe .product-grid-box {
-        scroll-snap-align: center;
-        scroll-snap-stop: always;
-    }
-    .sale-badge-percentage .sale-percentage {
-        width: 45px;
-        height: 45px;
-        padding: 2px 4px;
-        font-size: 10px;
-    }
-    .sale-badge-percentage .sale-percentage .sale-percentage-off {
-        font-size: var(--text);
-    }
-    .view-horizontal .product-card {
-        padding: 15px;
-        min-height: 200px;
     }
 }

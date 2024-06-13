@@ -7,15 +7,6 @@
     header+.announcement-bar {
         z-index: 4;
     }
-    .announcement-bar-left {
-        display: none;
-    }
-    .announcement-bar-left .social-icons-link {
-        border: 0;
-    }
-    .announcement-bar-left .social-icons-list {
-        gap: 5px;
-    }
     
     .announcement-bar-message {
         color: var(--announcementText);
@@ -33,7 +24,7 @@
         justify-content: center;
         align-items: center;
         row-gap: 6px;
-        padding: 5px 4px;
+        padding: 8px 4px;
     }
     
     .announcement-btn {
@@ -259,12 +250,6 @@
     }
     
     @media screen and (min-width:992px) {
-        .announcement-bar-left {
-            display: block;
-        }
-        .announcement-bar-left .social-icons-list .social-icons-item {
-            color: var(--announcementText);
-        }
         .announcement-bar-right ul li a p {
             text-transform: uppercase;
             font-weight: var(--headingFontWeight);
@@ -299,7 +284,7 @@
         }
         .header-top-wrap {
             display: grid;
-            grid-template-columns: auto 1fr;
+            grid-template-columns: 1fr;
             align-items: center;
             justify-content: space-between;
         }
@@ -313,7 +298,7 @@
     
     @media screen and (min-width:1599px) {
         .header-top-wrap {
-            grid-template-columns: auto 1fr;
+            grid-template-columns: 1fr;
         }
         .left-right-content:before {
             width: 21%;
@@ -329,12 +314,6 @@
         }
         .announcement-bar-right .localization-form .shopify-localization-form+.shopify-localization-form {
             margin-left: 16px;
-        }
-    }
-
-    @media (max-width:1199px) {
-        .announcement-bar-wrapper {
-            max-width: 400px;   
         }
     }
     
