@@ -143,7 +143,8 @@ const handleBranchesStateSelector = () => {
 
   citySelectorElement.innerHTML = `<option selected value="">Cidade</option>`
   citySelectorElement.value = ""
-  cities.forEach(city => {
+  const filteredCities = new Set([...cities.sort()])
+  filteredCities.forEach(city => {
     citySelectorElement.innerHTML += `<option value="${city}">${city}</option>`
   });
 
