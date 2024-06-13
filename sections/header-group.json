@@ -1,93 +1,124 @@
 {
-    "name": "t:sections.header.name",
-    "type": "header",
-    "sections": {
-        "announcement": {
-            "type": "announcement-bar",
-            "blocks": {
-                "announcement_PazGUP": {
-                    "type": "announcement",
-                    "settings": {
-                        "announcement_text": "Announcement text",
-                        "enable": false,
-                        "toggle_button": "",
-                        "subheading": "",
-                        "heading": "",
-                        "content_description": "",
-                        "text_style": "text-center",
-                        "button_label": "",
-                        "button_link": "",
-                        "button_size": "large"
-                    }
-                }
-            },
-            "block_order": [
-                "announcement_PazGUP"
-            ],
-            "settings": {
-                "home_page_only": false,
-                "auto_rotate": false,
-                "change_slides_speed": 5,
-                "image_style": "adapt",
-                "show_contact_info": true,
-                "link_with_information_drawer": false,
-                "contact_text": "",
-                "enable_language_selector": false,
-                "enable_currency_selector": false,
-                "bg_style": "solid",
-                "background": "#e5e5e5",
-                "background_gradient": "linear-gradient(264deg, rgba(184, 53, 246, 1), rgba(130, 86, 255, 1) 100%)",
-                "fontcolor": "#000000",
-                "toggle_bg": "#ffffff",
-                "toggle_color": "#000000",
-                "link_color": "#000000",
-                "link_hover_color": "#a3a3a3",
-                "background_right": "rgba(0,0,0,0)",
-                "fontcolor2": "#000000",
-                "drawer_background": "",
-                "drawer_text_color": "",
-                "link_color2": "#ffffff",
-                "link_hover_color2": "#a3a3a3",
-                "color_scheme": "",
-                "enable_gradient": false
-            }
-        },
-        "header": {
-            "type": "header",
-            "settings": {
-                "header_style": "logo_with_search_bar",
-                "enable_sticky_header": true,
-                "transparent_header": false,
-                "header_shadow": false,
-                "sticky_header_type": "on_scroll",
-                "logo_width": 44,
-                "logo_alignment": "left",
-                "menu": "main-menu",
-                "category_heading": "Shop All Categories",
-                "category_menu": "",
-                "menu_type": "dropdown",
-                "menu_items_alignment": "left",
-                "menu_font": "heading",
-                "menu_font_bold": true,
-                "sub_menu_font": "body",
-                "menu_font_size": "regular",
-                "submenu_font_size": "regular",
-                "enable_account": true,
-                "enable_cart": true,
-                "cart_icon_options": "both",
-                "enable_cart_border": true,
-                "enable_cart_rounded": false,
-                "account_type": "dropdown",
-                "enable_search": true,
-                "enable_header_shape": false,
-                "select_shape": "shape1",
-                "svg_color": "",
-                "svg_stroke": ""
-            }
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_PazGUP": {
+          "type": "announcement",
+          "settings": {
+            "announcement_text": "Announcement text",
+            "enable": false,
+            "toggle_button": "",
+            "subheading": "",
+            "heading": "",
+            "content_description": "",
+            "text_style": "text-center",
+            "button_label": "",
+            "button_link": "",
+            "button_size": "large"
+          }
         }
+      },
+      "block_order": [
+        "announcement_PazGUP"
+      ],
+      "settings": {
+        "home_page_only": false,
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_style": "adapt",
+        "show_contact_info": true,
+        "link_with_information_drawer": false,
+        "contact_text": "",
+        "enable_language_selector": false,
+        "enable_currency_selector": false,
+        "bg_style": "solid",
+        "background": "#e5e5e5",
+        "background_gradient": "linear-gradient(264deg, rgba(184, 53, 246, 1), rgba(130, 86, 255, 1) 100%)",
+        "fontcolor": "#000000",
+        "toggle_bg": "#ffffff",
+        "toggle_color": "#000000",
+        "link_color": "#000000",
+        "link_hover_color": "#a3a3a3",
+        "background_right": "rgba(0,0,0,0)",
+        "fontcolor2": "#000000",
+        "drawer_background": "",
+        "drawer_text_color": "",
+        "link_color2": "#ffffff",
+        "link_hover_color2": "#a3a3a3",
+        "color_scheme": "",
+        "enable_gradient": false
+      }
     },
-    "order": [
-        "announcement",
-        "header"
-    ]
+    "header": {
+      "type": "header",
+      "settings": {
+        "header_style": "logo_with_search_bar",
+        "enable_sticky_header": true,
+        "transparent_header": false,
+        "header_shadow": false,
+        "sticky_header_type": "on_scroll",
+        "logo_alignment": "left",
+        "logo_width": 44,
+        "logo_center_text": "Title",
+        "logo_center_link": "\/",
+        "logo_center_width": 38,
+        "logo_right_text": "Title",
+        "logo_right_link": "\/",
+        "logo_right_width": 40,
+        "menu": "main-menu",
+        "category_heading": "Shop All Categories",
+        "category_menu": "",
+        "enable_icons_category_menu": false,
+        "menu_type": "dropdown",
+        "menu_items_alignment": "left",
+        "menu_font": "heading",
+        "menu_font_bold": true,
+        "sub_menu_font": "body",
+        "menu_font_size": "regular",
+        "submenu_font_size": "regular",
+        "header_partners_enable": false,
+        "header_partners_hastext": true,
+        "header_partners_text": "Parceiros",
+        "header_partners_link": "\/",
+        "header_partners_width": 30,
+        "enable_account": true,
+        "header_icon_account_hastext": true,
+        "header_icon_account_text": "",
+        "header_icon_account": "shopify:\/\/shop_images\/UserCircle.svg",
+        "header_icon_account_width": 30,
+        "enable_cart": true,
+        "header_icon_cart_hastext": true,
+        "header_icon_cart_text": "",
+        "header_icon_cart": "shopify:\/\/shop_images\/ShoppingCartSimple.svg",
+        "header_icon_cart_width": 30,
+        "cart_icon_options": "both",
+        "enable_cart_rounded": false,
+        "account_type": "dropdown",
+        "enable_search": true,
+        "search_border_enabled": true,
+        "search_size": "med",
+        "enable_store_details": false,
+        "store_detail": "",
+        "icon": "shipping",
+        "store_content": "",
+        "support_content_text": "#ffffff",
+        "support_content_bg": "#000000",
+        "store_details_text_color": "#000000",
+        "store_details_dropdown_bg": "#f2f2f2",
+        "store_details_link_color": "#6d85a8",
+        "store_details_border_color": "#eeeeee",
+        "enable_header_shape": false,
+        "select_shape": "shape1",
+        "svg_color": "",
+        "svg_stroke": ""
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "header"
+  ]
 }
