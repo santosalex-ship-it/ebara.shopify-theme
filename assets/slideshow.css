@@ -42,11 +42,9 @@
     left: 0;
     right: 0;
     bottom: 0;
+    border-radius: var(--imageRadius);
     overflow: hidden;
     background: rgb(var(--background));
-}
-.container .slideshow-media {
-    border-radius: var(--imageRadius);
 }
 
 .slideshow-media:after {

@@ -59,7 +59,7 @@ window.addEventListener("load", (event) => {
 
 function getATCelement(section = document) {
   let cartATCElement = section.querySelectorAll("[data-add-to-cart]");
-  let cartDrawer = document.querySelector("#ajax-cart-drawer[data-side-drawer]");
+  let cartDrawer = section.querySelector("#ajax-cart-drawer[data-side-drawer]");
   //let cartDrawerbackground = section.querySelector('.drawer_background');
   Array.from(cartATCElement).forEach(function (element) {
     initATC(element, cartDrawer);
@@ -761,36 +761,3 @@ if (window.location.pathname.indexOf("/cart") > -1) {
   })();
   document.addEventListener("shopify:section:load", shippingEstimates, false);
 }
-
-function stickyformqty() {
-
-  let quantityChange = document.querySelector("[data-quantity-input]");
-    if(quantityChange){
-    quantityChange.addEventListener("change", function() {
-      document.getElementById("sticky_quantity").value = this.value;
-    });
-    }
-  let quantityInc = document.querySelector("[data-qty-increment]");
-    if(quantityInc){
-   quantityInc.addEventListener("click", function (event) {
-        let quantityincval = document.querySelector("[data-quantity-input]");
-            quantityincval = parseInt(quantityincval.value);
-            quantityincval = quantityincval + 1;
-        document.getElementById("sticky_quantity").value = quantityincval ;
-       console.log(document.getElementById("sticky_quantity").value);
-      });
-    }
-    
-  let quantityDec = document.querySelector("[data-qty-decrement]");
-     if(quantityDec){
-   quantityDec.addEventListener("click", function (event) {
-        let quantitydecval = document.querySelector("[data-quantity-input]");
-            quantitydecval = parseInt(quantitydecval.value);
-            quantitydecval = quantitydecval - 1;
-     if(quantitydecval > 0){
-        document.getElementById("sticky_quantity").value = quantitydecval;
-     }
-     console.log(document.getElementById("sticky_quantity").value);
-  });
-     }
-  }

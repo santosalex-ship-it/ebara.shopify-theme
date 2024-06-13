@@ -8,9 +8,11 @@
           <span class="line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}">
         {%- endcapture -%}
         {%- capture highlightSuffix -%}
-        {% if section.settings.highlight_style != 'background' %}
-          {% render 'marker', marker: section.settings.highlight_style %}
-       {% endif %}
+        {% if section.settings.highlight_style == 'underline' %}
+          <svg width="187" height="10" viewBox="0 0 187 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="187" height="10" fill="#DDB3FF"/>
+          </svg>
+        {% endif %}
           </span>
         {%- endcapture -%}
         <{{ section.settings.seo_heading }} class="{{ section.settings.heading_size }}">
@@ -32,7 +34,7 @@
     </svg>
   {% endif %}
 
-    <div class="collection-carousel-wrapper {% if section.settings.enable_border %}border-enabled{% endif %} {% if section.blocks.size >5 and section.settings.carousel_type == 'carousel' %}slider-active {% endif %} pause-on-hover {{ section.settings.shape }} {% if section.settings.carousel_type == 'marquee'%}marquee-enable{% elsif section.settings.carousel_type == 'stacked' %}collection-stacked{% elsif section.settings.carousel_type == 'tiles' %}collection-stacked rounded-tiles{% else %}slider{% if section.settings.carousel_type == 'grid'%} grid{% endif %}{% endif %} {% if section.settings.shape == 'customshapes' %}shapes-enabled{% endif %}" 
+    <div class="collection-carousel-wrapper {% if section.blocks.size >5 and section.settings.carousel_type == 'carousel' %}slider-active {% endif %} pause-on-hover {{ section.settings.shape }} {% if section.settings.carousel_type == 'marquee'%}marquee-enable{% elsif section.settings.carousel_type == 'stacked' %}collection-stacked{% elsif section.settings.carousel_type == 'tiles' %}collection-stacked rounded-tiles{% else %}slider{% if section.settings.carousel_type == 'grid'%} grid{% endif %}{% endif %} {% if section.settings.shape == 'customshapes' %}shapes-enabled{% endif %}" 
      {% if section.blocks.size >5 and section.settings.carousel_type == 'carousel' %}   
        data-slideshow='
       {
@@ -130,7 +132,7 @@
               assign animationDelay = animationDelay | plus:100
               endif
             %}
-            <div class="collection-carousel-item{% if section.settings.carousel_type == 'carousel' or section.settings.carousel_type == 'marquee' %} hover-effect{% endif %}{% if section.settings.title_on_hover %} title-on-hover{% endif %}"  {{ block.shopify_attributes }} id="collection-carousel-item-{{ block.id }}"{% if section.settings.carousel_type == 'tiles' %} {% if settings.enable_animation %}data-aos="fade-up" data-aos-duration="{{ animationDelay }}" {%  endif%}{% endif %}>
+            <div class="collection-carousel-item {% if section.settings.carousel_type == 'carousel' or section.settings.carousel_type == 'marquee' %} hover-effect{% endif %} {% if section.settings.title_on_hover %}title-on-hover{% endif %}"  {{ block.shopify_attributes }} id="collection-carousel-item-{{ block.id }}"{% if section.settings.carousel_type == 'tiles' %} {% if settings.enable_animation %}data-aos="fade-up" data-aos-duration="{{ animationDelay }}" {%  endif%}{% endif %}>
               <a class="collection-carousel-image" aria-label="{%- if block.settings.collection_heading != blank -%}{{ block.settings.collection_heading -}}{%- elsif collection != blank -%}{{- collection.title | strip_html -}}{%- else -%}{{- 'sections.collection_carousel.collection' | t  -}}{%- endif %} "
                 {% if collection.url == blank %}role="link"aria-disabled="true"{% else %}href="{{ collection.url | default : '#' }}"{% endif %}{% if section.settings.carousel_type != 'tiles' %} {% if settings.enable_animation %}data-aos="fade-up" data-aos-duration="1000"{% endif %}{% endif %}>
                   {% comment %} <span class="background-shape shape-square">
@@ -341,31 +343,11 @@
       "options": [
         {
           "value": "underline",
-          "label": "t:global.highlight_style.options.underline.label"
-        },
-        {
-          "value": "shape_2",
-          "label": "t:global.highlight_style.options.shape_2.label"
-        },
-        {
-          "value": "shape_3",
-          "label": "t:global.highlight_style.options.shape_3.label"
-        },
-        {
-          "value": "shape_4",
-          "label": "t:global.highlight_style.options.shape_4.label"
-        },
-        {
-          "value": "shape_5",
-          "label": "t:global.highlight_style.options.shape_5.label"
-        },
-        {
-          "value": "shape_6",
-          "label": "t:global.highlight_style.options.shape_6.label"
+          "label": "t:sections.collection-carousel.settings.highlight_style.options.underline.label"
         },
         {
           "value": "background",
-          "label": "t:global.highlight_style.options.background.label"
+          "label": "t:sections.collection-carousel.settings.highlight_style.options.background.label"
         }
       ]
     },
@@ -473,12 +455,6 @@
     {
       "type":"header",
       "content":"t:global.general_labels.collection"
-    },
-    {
-      "type": "checkbox",
-      "id": "enable_border",
-      "label": "t:settings_schema.product_grid.settings.image_border",
-      "default": true
     },
     {
       "type": "select",

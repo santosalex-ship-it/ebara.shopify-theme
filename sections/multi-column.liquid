@@ -6,15 +6,25 @@
 %}
 
   <div class="scheme-{{ Colorscheme}} section-padding{% if section.settings.enable_gradient %} gradiant{% endif %}">
-    <div class="{% if section.settings.container_width == 'global_setting' %}{{ settings.layout_style }}{% else %}container-sm{% endif %}">
+    <div class="container-sm">
       {% if section.settings.heading != blank %}
         <div class="section-title {{ section.settings.heading_alignment }}">
           {%- capture highlightPrefix -%}
             <span class="line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}">
             {%- endcapture -%}
             {%- capture highlightSuffix -%}
-            {% if section.settings.highlight_style != 'background' %}
-              {% render 'marker', marker: section.settings.highlight_style %}
+            {% if section.settings.highlight_style == 'underline' %}
+              <svg
+                width="187"
+                height="10"
+                viewBox="0 0 187 10"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <rect
+                  width="187"
+                  height="10"
+                  fill="#DDB3FF" />
+              </svg>
             {% endif %}
             </span>
           {%- endcapture -%}
@@ -28,7 +38,7 @@
           {% if section.blocks.size > 0 %}
           {% for block in section.blocks %}
              {% assign aosDelay= forloop.index0 | times:100 %}
-            <div class="multi-column-item-main {% if desktopColumns == 2 %}col-md-6 col-lg-6{% elsif desktopColumns == 3 %}col-md-4 col-lg-4{% elsif desktopColumns == 4 %}col-md-3 col-lg-3{% endif %}{% if mobileColumns == '2'%} col-6{% else %} col-12{% endif %}" {% if settings.enable_animation %}data-aos="fade-up" data-aos-delay="{{ aosDelay }}"{% endif %}>
+            <div class="{% if desktopColumns == 2 %}col-md-6 col-lg-6{% elsif desktopColumns == 3 %}col-md-4 col-lg-4{% elsif desktopColumns == 4 %}col-md-3 col-lg-3{% endif %}{% if mobileColumns == '2'%} col-6{% else %} col-12{% endif %}" {% if settings.enable_animation %}data-aos="fade-up" data-aos-delay="{{ aosDelay }}"{% endif %}>
               <div
                 id="block-{{ block.id }}"
                 class="multi-column-item"
@@ -73,7 +83,6 @@
   #shopify-section-{{ section.id }}{
     --padding-top: {{ section.settings.top_space_desktop}}px;
     --padding-bottom: {{ section.settings.bottom_space_desktop}}px;
-    --column-count:{{ section.settings.column_count }};
   }
   {% for block in section.blocks %}
     #block-{{ block.id }}{
@@ -120,7 +129,6 @@
     #shopify-section-{{ section.id }}{
       --padding-top: {{ section.settings.top_space_mobile }}px !important;
       --padding-bottom: {{ section.settings.bottom_space_mobile }}px !important;
-      --column-count:{{ section.settings.column_count_mobile }};
     }
   }
   {% if section.settings.section_visibility == 'large' %}
@@ -173,22 +181,6 @@
         ]
       },
       {
-        "type": "select",
-        "id": "container_width",
-        "label": "t:sections.multicolumns.settings.container_width.label",
-        "default": "sm",
-        "options": [
-          {
-            "value": "global_setting",
-            "label": "t:sections.multicolumns.settings.container_width.options.global_setting.label"
-          },
-          {
-            "value": "sm",
-            "label": "t:sections.multicolumns.settings.container_width.options.sm.label"
-          }
-        ]
-      },
-      {
         "type": "inline_richtext",
         "id": "heading",
         "label": "t:global.heading.label",
@@ -204,26 +196,6 @@
         {
           "value": "underline",
           "label": "t:global.highlight_style.options.underline.label"
-        },
-        {
-          "value": "shape_2",
-          "label": "t:global.highlight_style.options.shape_2.label"
-        },
-        {
-          "value": "shape_3",
-          "label": "t:global.highlight_style.options.shape_3.label"
-        },
-        {
-          "value": "shape_4",
-          "label": "t:global.highlight_style.options.shape_4.label"
-        },
-        {
-          "value": "shape_5",
-          "label": "t:global.highlight_style.options.shape_5.label"
-        },
-        {
-          "value": "shape_6",
-          "label": "t:global.highlight_style.options.shape_6.label"
         },
         {
           "value": "background",
@@ -333,7 +305,7 @@
         "type": "range",
         "id": "column_count",
         "min": 2,
-        "max": 5,
+        "max": 4,
         "step": 1,
         "default": 4,
         "label": "t:sections.multicolumns.settings.column_count.label"

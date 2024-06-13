@@ -8,9 +8,11 @@
         <span class="line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.highlight_bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}">
       {%- endcapture -%}
       {%- capture highlightSuffix -%}
-      {% if section.settings.highlight_style != 'background' %}
-        {% render 'marker', marker: section.settings.highlight_style %}
-     {% endif %}
+      {% if section.settings.highlight_style == 'underline' %}
+          <svg width="187" height="10" viewBox="0 0 187 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="187" height="10" fill="#DDB3FF"/>
+          </svg>
+        {% endif %}
         </span>
       {%- endcapture -%}
 
@@ -44,7 +46,7 @@
           {% endunless %}
           {% capture content %}
             <div id="tabs-{{ block.id }}" class="tab-contents-item {% if forloop.first %}visible{% else %}hidden{% endif %}">
-              <div class="product-grid-wrapper {% if section.settings.collection_style == 'carousel' %} slider{% else %} stacked{% endif%}" {% if section.settings.collection_style == 'carousel' %} 
+                      <div class="product-grid-wrapper {% if section.settings.collection_style == 'carousel' %} slider{% else %} stacked{% endif%}" {% if section.settings.collection_style == 'carousel' %} 
                       data-slideshow='{
                       "cellAlign":"left",
                       "contain": true,

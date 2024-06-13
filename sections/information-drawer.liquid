@@ -112,7 +112,7 @@
 </style>
 {% schema %}
 {
-  "name": "t:sections.information_drawer.name",
+  "name": "Information drawer",
   "tag": "section",
   "class": "information-drawer-section",
   "settings": [
@@ -130,19 +130,19 @@
     {
       "type": "checkbox",
       "id": "show_icons",
-      "label": "t:sections.information_drawer.settings.show_icons.label",
+      "label": "Show icons",
       "default": true
     }
   ],
   "blocks": [
     {
       "type": "information",
-      "name": "t:sections.information_drawer.blocks.name",
+      "name": "Information",
       "settings": [
         {
           "type": "text",
           "id": "heading",
-          "label": "t:global.general_labels.heading",
+          "label": "Heading",
           "default": "Heading"
         },
         {
@@ -216,26 +216,26 @@
         {
           "type": "richtext",
           "id": "description",
-          "label": "t:global.general_labels.description",
+          "label": "Description",
           "default": "<p>Description here</p>"
         },
         {
           "type": "image_picker",
           "id": "image",
-          "label": "t:global.general_labels.image"
+          "label": "Image"
         },
         {
           "type": "select",
           "id": "image_position",
-          "label": "t:global.image_position.label",
+          "label": "Image position",
           "default": "bottom",
           "options": [
             {
-              "label": "t:global.image_position.options.top.label",
+              "label": "Top",
               "value": "top"
             },
             {
-              "label": "t:global.image_position.options.bottom.label",
+              "label": "Bottom",
               "value": "bottom"
             }
           ]
@@ -247,22 +247,22 @@
         {
           "type": "color",
           "id": "background_color",
-          "label": "t:global.general_labels.background"
+          "label": "Background"
         },
         {
           "type": "color",
           "id": "heading_color",
-          "label": "t:global.general_labels.heading"
+          "label": "Heading"
         },
         {
           "type": "color",
           "id": "text_color",
-          "label": "t:global.general_labels.text"
+          "label": "Text"
         },
         {
           "type": "color",
           "id": "border_color",
-          "label": "t:global.general_labels.border"
+          "label": "Border"
         }
       ]
     }

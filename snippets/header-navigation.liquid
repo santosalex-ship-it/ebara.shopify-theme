@@ -32,14 +32,10 @@
           </svg>
         </summary>
         <div class="header-categories-wrapper">
-          <ul class="categories-submenu iop">
-            
-
+          <ul class="categories-submenu">
             {% assign categorySubMenudata = '' %}
-            
             {% for link in section.settings.category_menu.links %}
               {% liquid
-                assign indexForIcon = forloop.index 
                 assign imageSrc = ''
                 if link.type == 'product_link'
                   assign imageSrc = link.object.featured_image
@@ -66,36 +62,14 @@
               >
              
                 <a href="{{link.url}}" class="categories-submenu-link" title="{{ link.title }}">
-                  {% if section.settings.enable_icons_category_menu %}
-                    {% for block in section.blocks %}
-                      {% case block.type %}
-                        {% when 'categories_icon' %}
-                          {% assign selected_icon_id = 'icon_' | append: indexForIcon %}
-                          {% assign icon_id = block.settings[selected_icon_id] %}
-
-                          {% assign selected_svg_id = 'svg_code_' | append: indexForIcon %}
-                          {% assign svg_id = block.settings[selected_svg_id] %}
-
-                          {% if svg_id != blank %}
-                            <span class="categories-submenu-icon">{{ svg_id }}</span>
-                          {% else %}
-                            {% if icon_id != 'none' %}
-                              <span class="categories-submenu-icon">{% render 'category-icons', icon: icon_id %}</span>
-                            {% endif %}
-                          {% endif %}
-                      {% endcase %}
-                    {% endfor %}
-                  {% else %}
-                    {% if imageSrc != '' %}
-                      {% comment %}theme-check-disable ImgWidthAndHeight{% endcomment %}
-                      <div class="categories-col-img">
-                        <img src="{{ imageSrc | image_url: width : 50 }}" alt="{{ link.title }}">
-                      </div>
-                      {% comment %}theme-check-enable ImgWidthAndHeight{% endcomment %}
-                    {% endif %}
+                  {% if imageSrc != '' %}
+                    {% comment %}theme-check-disable ImgWidthAndHeight{% endcomment %}
+                    <div class="categories-col-img">
+                      <img src="{{ imageSrc | image_url: width : 50 }}" alt="{{ link.title }}">
+                    </div>
+                    {% comment %}theme-check-enable ImgWidthAndHeight{% endcomment %}
                   {% endif %}
-                  
-                  <span class="categories-submenu-link-text">{{ link.title }}</span>
+                  <span>{{ link.title }}</span>
                   {% if link.links.size > 0 or categoryMegaMenuData != blank %}
                     <svg
                       width="5"
@@ -154,28 +128,6 @@
       </details>
     </details-disclosure>
   {% endif %}
-
-  {% capture quickMenuLables %} 
-    {% for block in section.blocks %}
-      {% case block.type %}
-        {% when 'menu_label' %}
-        {% if block.settings.link != blank and block.settings.title != blank  %}
-            <li class="nav-menu-item nav-quick-links-item">
-              <a class="nav-menu-link nav-quick-links-link" href="{{ block.settings.link }}">
-                <span class="nav-quick-links-icon">
-                  {% render 'icons', icon: block.settings.icon %}
-                </span>
-                <span class="nav-quick-links-text"> 
-                  {{ block.settings.title }}
-                </span>
-              </a>
-            </li>
-          {% endif %}
-        {% endcase %}
-      {% endfor %}
-{% endcapture %}
-
-  <div class="nav-menu-wrapper {% if quickMenuLables != blank %}quick-links-enable{% endif %}">
   {% if section.settings.menu != blank or badgesData != blank %}
     <ul class="nav-menu-list list-inline">
    
@@ -353,12 +305,4 @@
       %}
     </ul>
   {% endif %}
-
-
-  {% if quickMenuLables != blank and section.settings.header_style == "logo_with_search_bar" %}
-    <ul class="list-inline nav-quick-links-list">
-      {{ quickMenuLables }}
-    </ul>
-  {% endif %}
-</div>
 </div>

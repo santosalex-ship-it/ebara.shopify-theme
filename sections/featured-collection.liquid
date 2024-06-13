@@ -47,9 +47,11 @@
           <span class="line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.highlight_bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}">
              {%- endcapture -%}
       {%- capture highlightSuffix -%}
-      {% if section.settings.highlight_style != 'background' %}
-           {% render 'marker', marker: section.settings.highlight_style %}
-      {% endif %}
+      {% if section.settings.highlight_style == 'underline' %}
+             <svg width="187" height="10" viewBox="0 0 187 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="187" height="10" fill="#DDB3FF"/>
+             </svg>
+            {% endif %}
           </span>
           {%- endcapture -%}
       <div class="section-title" {% if settings.enable_animation %}data-aos="fade-up" data-aos-duration="1000"{% endif %}>
@@ -72,7 +74,7 @@
         {% liquid
         %}
         <div
-          class="product-grid-wrapper{% if section.settings.collection_style != 'carousel' %} stacked view-{{  section.settings.grid_style }}{%  if section.settings.swipe_on_mobile%} enable-swipe{% endif %}{% else %} slider{% endif %}"
+          class="product-grid-wrapper{% if section.settings.collection_style != 'carousel' %} stacked{% else %} slider{% endif %}"
           {% if section.settings.collection_style == 'carousel' %}
           data-slideshow='{
              "cellAlign":"left",
@@ -243,54 +245,32 @@
       "type": "select",
       "id": "collection_style",
       "default": "grid",
-      "label": "t:sections.featured-collection.settings.collection_style.label",
+      "label": "t:sections.collection-tab.settings.collection_style.label",
       "options": [
         {
           "value": "carousel",
-          "label": "t:sections.featured-collection.settings.collection_style.options.carousel.label"
+          "label": "t:sections.collection-tab.settings.collection_style.options.carousel.label"
         },
         {
           "value": "grid",
-          "label": "t:sections.featured-collection.settings.collection_style.options.grid.label"
+          "label": "t:sections.collection-tab.settings.collection_style.options.grid.label"
         }
       ]
-    },
-    {
-      "type":"select",
-      "id":"grid_style",
-      "label":"t:sections.featured-collection.settings.grid_style.label",
-      "default": "vertical",
-      "options":[
-        {
-          "value": "vertical",
-          "label": "t:sections.featured-collection.settings.grid_style.options.vertical.label"
-        },
-        {
-          "value": "horizontal",
-          "label": "t:sections.featured-collection.settings.grid_style.options.horizontal.label"
-        }
-      ]
-    },
-    {
-      "type":"checkbox",
-      "id":"swipe_on_mobile",
-      "label":"t:sections.featured-collection.settings.swipe_on_mobile.label",
-      "default":false
     },
     {
       "type": "range",
       "id": "products_to_show",
-      "min": 4,
+      "min": 5,
       "max": 25,
       "step": 1,
       "default": 5,
-      "label": "t:sections.featured-collection.settings.products_to_show.label"
+      "label": "t:sections.collection-tab.settings.products_to_show.label"
     },
     {
       "type": "select",
       "id": "card_size",
       "default": "small",
-      "label": "t:sections.featured-collection.settings.card_size.label",
+      "label": "t:sections.collection-tab.settings.card_size.label",
       "options": [
         {
           "value": "small",
@@ -333,16 +313,16 @@
     {
       "type": "select",
       "id": "grid_image_fit",
-      "label": "t:sections.featured-collection.settings.grid_image_fit.label",
+      "label": "t:sections.collection-tab.settings.grid_image_fit.label",
       "default": "cover",
       "options": [
         {
           "value": "cover",
-          "label": "t:sections.featured-collection.settings.grid_image_fit.options.cover.label"
+          "label": "t:sections.collection-tab.settings.grid_image_fit.options.cover.label"
         },
         {
           "value": "contain",
-          "label": "t:sections.featured-collection.settings.grid_image_fit.options.contain.label"
+          "label": "t:sections.collection-tab.settings.grid_image_fit.options.contain.label"
         }
       ]
     },
@@ -353,16 +333,16 @@
     {
       "type": "select",
       "id": "slider_thumbnail",
-      "label": "t:sections.featured-collection.settings.slider_thumbnail.label",
+      "label": "t:sections.collection-tab.settings.slider_thumbnail.label",
       "default": "only-arrow",
       "options": [
         {
           "value": "dots",
-          "label": "t:sections.featured-collection.settings.slider_thumbnail.options.dots.label"
+          "label": "t:sections.collection-tab.settings.slider_thumbnail.options.dots.label"
         },
         {
           "value": "only-arrow",
-          "label": "t:sections.featured-collection.settings.slider_thumbnail.options.arrow.label"
+          "label": "t:sections.collection-tab.settings.slider_thumbnail.options.arrow.label"
         }
       ]
     },
@@ -949,30 +929,9 @@
           "label": "t:global.highlight_style.options.underline.label"
         },
         {
-          "value": "shape_2",
-          "label": "t:global.highlight_style.options.shape_2.label"
-        },
-        {
-          "value": "shape_3",
-          "label": "t:global.highlight_style.options.shape_3.label"
-        },
-        {
-          "value": "shape_4",
-          "label": "t:global.highlight_style.options.shape_4.label"
-        },
-        {
-          "value": "shape_5",
-          "label": "t:global.highlight_style.options.shape_5.label"
-        },
-        {
-          "value": "shape_6",
-          "label": "t:global.highlight_style.options.shape_6.label"
-        },
-        {
           "value": "background",
           "label": "t:global.highlight_style.options.background.label"
         }
-        
       ]
     },
     {

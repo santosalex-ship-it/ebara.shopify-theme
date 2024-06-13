@@ -81,7 +81,7 @@
     assign aosAnimation =''
   endif
 %}
-<div class="product-card-item{% if settings.sale_label_with_percentage and settings.sale_label_type == 'percent-off' and cardProduct.compare_at_price_max %} sale-badge-percentage{% endif %}" data-product-grid {% if settings.quickview_onhover == true and settings.quickview_style == 'button' %}data-product-hover{% endif %} {{ aosAnimation }}>
+<div class="product-card-item" data-product-grid {% if settings.quickview_onhover == true and settings.quickview_style == 'button' %}data-product-hover{% endif %} {{ aosAnimation }}>
   <div
     class="product-card{% if settings.image_background == true and settings.grid_gap == true  %} product-gap-enabled{% endif %} {% if settings.image_background == true and settings.image_border == true  %}product-background-enabled product-border-enabled{% if settings.image_border_hover %} product-border-hover{% endif %}{% elsif settings.image_background == false and settings.image_border == true and settings.image_border_hover %} product-border-enabled product-border-hover{% elsif settings.image_background == true %}product-background-enabled{% endif %} {% if settings.quickview_onhover == true %}product-quickview-hover{% endif %}"
   >

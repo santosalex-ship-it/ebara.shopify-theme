@@ -19,23 +19,11 @@
 {% endif %}
 {% endif %}
 {% endif %}
-
-
-{% if settings.sale_label_with_percentage and settings.sale_label_type == 'percent-off' and cardProduct.compare_at_price_max %}  
-    {% if cardProduct.compare_at_price_max > cardProduct.price %} 
-   
-        <span class="product-badge sale-percentage">
-            {{ 'products.product.badges.sale' | t }}
-            <span class="sale-percentage-off">{{ cardProduct.compare_at_price_min | minus: cardProduct.price_min | times: 100 | divided_by: cardProduct.compare_at_price_min | append: '% ' -}}</span>
-        </span>
-    {% endif %}
-{% elsif settings.sale_label and cardProduct.compare_at_price_max %}
-    {% if cardProduct.compare_at_price_max > cardProduct.price %} 
-        <span class="product-badge sale">{{ 'products.product.badges.sale' | t }}</span>
-    {% endif %}
+{% if settings.sale_label and cardProduct.compare_at_price_max %}
+{% if cardProduct.compare_at_price_max > cardProduct.price %}
+<span class="product-badge sale">{{ 'products.product.badges.sale' | t }}</span>
 {% endif %}
-
-
+{% endif %}
 {% if settings.preorder_label %}
 {% if cardProduct.selected_or_first_available_variant.inventory_quantity <= 0
 and cardProduct.selected_or_first_available_variant.inventory_policy == 'continue'

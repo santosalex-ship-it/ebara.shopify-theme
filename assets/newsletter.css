@@ -22,11 +22,10 @@
     padding-bottom: 30px;
 }
 
-.newsletter .newsletter-box {
+.newsletter-box {
     border: 2px solid rgb(var(--inputBorder));
     border-radius: var(--inputRadius);
     color: rgb(var(--inputColor));
-    background: rgb(var(--inputBackground));
 }
 
 .newsletter-box input {

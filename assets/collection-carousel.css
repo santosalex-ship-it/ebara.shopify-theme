@@ -33,12 +33,6 @@
     overflow: hidden;
     transition: .3s ease;
 }
-.collection-carousel-wrapper.border-enabled .collection-carousel-image {
-    border: 1px solid rgb(var(--borderColor));
-}
-.collection-carousel-wrapper.border-enabled.shapes-enabled .collection-carousel-image {
-    border: 0;
-}
 
 .collection-carousel-image img {
     object-fit: var(--imageFit);
@@ -149,7 +143,6 @@
     background: var(--cardBackground);
     border-radius: 80px;
     overflow: hidden;
-    padding: 10px;
 }
 
 .collection-stacked .collection-carousel-item .collection-carousel-image {
@@ -342,7 +335,7 @@
         --inner-width: 180px;
     }
     .collection-carousel-item {
-        padding: 0 10px;
+        padding: 0 20px;
     }
     .collection-carousel-image {
         width: 180px;
@@ -398,10 +391,9 @@
         min-width: 100px;
         width: 100px;
         max-width: 100px;
-        height: auto;
     }
     .collection-carousel-wrapper.grid {
-        grid-template-columns: repeat(9, minmax(0, 1fr));
+        grid-template-columns: repeat(7, minmax(0, 1fr));
     }
 }
 
@@ -413,20 +405,21 @@
         width: 210px;
         height: 210px;
     }
-    /* .collection-stacked.rounded-tiles .collection-carousel-item .collection-carousel-image {
+    .collection-stacked.rounded-tiles .collection-carousel-item .collection-carousel-image {
         min-width: 120px;
         width: 120px;
+        /* height: 120px; */
         height: auto;
         max-width: 120px;
-    } */
+    }
     .collection-stacked.rounded-tiles.shapes-enabled .collection-carousel-item .collection-carousel-image {
         height: 120px;
     }
     .collection-carousel-wrapper.grid {
-        grid-template-columns: repeat(9, minmax(0, 1fr));
+        grid-template-columns: repeat(7, minmax(0, 1fr));
     }
     .collection-carousel-wrapper.grid .collection-carousel-item {
-        padding: 0 20px;
+        padding: 0 30px;
     }
 }
 

@@ -38,9 +38,11 @@
                       <span class="line-marker {% if block.settings.highlight_style == 'background' %}highlight-background {% if block.settings.highlight_bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}">
                          {%- endcapture -%}
                          {%- capture highlightSuffix -%}
-                         {% if block.settings.highlight_style != 'background' %}
-                          {% render 'marker', marker: block.settings.highlight_style %}
-                       {% endif %}
+                         {%- if block.settings.highlight_style == 'underline' -%}
+                         <svg width="187" height="10" viewBox="0 0 187 10" fill="none">
+                            <rect width="187" height="10" fill="currentColor"/>
+                         </svg>
+                        {%- endif -%}
                       </span>
                       {%- endcapture -%}
                       <{{ block.settings.seo_heading }} class="offer-banner-heading {{ block.settings.heading_size }}">
@@ -298,26 +300,6 @@
         {
           "value": "underline",
           "label": "t:global.highlight_style.options.underline.label"
-        },
-        {
-          "value": "shape_2",
-          "label": "t:global.highlight_style.options.shape_2.label"
-        },
-        {
-          "value": "shape_3",
-          "label": "t:global.highlight_style.options.shape_3.label"
-        },
-        {
-          "value": "shape_4",
-          "label": "t:global.highlight_style.options.shape_4.label"
-        },
-        {
-          "value": "shape_5",
-          "label": "t:global.highlight_style.options.shape_5.label"
-        },
-        {
-          "value": "shape_6",
-          "label": "t:global.highlight_style.options.shape_6.label"
         },
         {
           "value": "background",
