@@ -2367,6 +2367,10 @@ body.nav-open {
     flex: 1;
   }
 
+  .header-block-right .list-inline {
+    flex-wrap: nowrap;
+  }
+
   .customer-logo img {
     height: 24px !important;
   }
