@@ -3,9 +3,17 @@
     "main-collection": {
       "type": "main-collection",
       "blocks": {
-        "product-grid": { "type": "product-grid", "settings": { "columns_desktop": "4", "columns_mobile": "2" } }
+        "product-grid": {
+          "type": "product-grid",
+          "settings": {
+            "columns_desktop": "4",
+            "columns_mobile": "2"
+          }
+        }
       },
-      "block_order": ["product-grid"],
+      "block_order": [
+        "product-grid"
+      ],
       "settings": {
         "overlay_content_position": "text-center",
         "overlay_text": true,
@@ -13,7 +21,8 @@
         "tag": "h2",
         "show_description": true,
         "description_position": "below_products",
-        "collection_image": false,
+        "collection_image": true,
+        "banner_image": "shopify:\/\/shop_images\/31343C.svg",
         "banner_height_desktop": "200px",
         "banner_height_mobile": "200px",
         "products_per_page": 16,
@@ -36,37 +45,45 @@
       }
     },
     "rich_text_qAfDtx": {
-        "type": "rich-text",
-        "blocks": {
-          "heading_qfBknX": {
-            "type": "heading",
-            "settings": {
-              "heading": "Rich text heading",
-              "highlight_style": "underline",
-              "bg__color": "gradient",
-              "heading_size": "h2",
-              "seo_heading": "h2"
-            }
-          },
-          "text_Hz9LCM": {
-            "type": "text",
-            "settings": { "text": "<p>Use this description about your brand with your customers.</p>" }
+      "type": "rich-text",
+      "blocks": {
+        "heading_qfBknX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rich text heading",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2"
           }
         },
-        "block_order": ["heading_qfBknX", "text_Hz9LCM"],
-        "settings": {
-          "section_visibility": "always",
-          "content_width": "large",
-          "content_alignment": "text-center",
-          "content_postion": "center",
-          "color_scheme": "",
-          "enable_gradient": false,
-          "top_space_desktop": 40,
-          "bottom_space_desktop": 40,
-          "top_space_mobile": 10,
-          "bottom_space_mobile": 10
+        "text_Hz9LCM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use this description about your brand with your customers.<\/p>"
+          }
         }
+      },
+      "block_order": [
+        "heading_qfBknX",
+        "text_Hz9LCM"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
       }
+    }
   },
-  "order": ["main-collection", "rich_text_qAfDtx"]
+  "order": [
+    "main-collection",
+    "rich_text_qAfDtx"
+  ]
 }
