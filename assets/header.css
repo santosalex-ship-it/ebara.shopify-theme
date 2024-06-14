@@ -31,6 +31,7 @@ header+.announcement-bar {
   display: flex;
   gap: 40px;
   justify-content: flex-start;
+  align-items: center;
 }
 
 .header-block-center {
