@@ -90,6 +90,7 @@
   position: relative;
   z-index: 1;
   animation: c;
+  align-items: center;
 }
 
 .categories-list li {
