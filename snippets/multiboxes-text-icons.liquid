@@ -27,7 +27,7 @@
         </div>
       {% endif %}
       <ul class="categories-list categories-list-direction-{{ block.settings.categories_list_direction }} categories-list-alignment-{{ block.settings.categories_list_alignment }} categories-list-text-{{ block.settings.categories_list_text_alignment }}">
-        {% for i in (1..12) %}
+        {% for i in (1..15) %}
           {% liquid
             assign customimageCount = 'image_' | append: i
             assign custonImage = block.settings[customimageCount]
