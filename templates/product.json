@@ -94,7 +94,7 @@
         "custom_liquid_47RQHW": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<table>\n<tr>\n<td>Potência<\/td>\n<td>{{ product.metafields.custom.power }}<\/td>\n<\/tr>\n<tr>\n<td>Pressão máxima<\/td>\n<td>{{ product.metafields.custom. maximumPressure }}<\/td>\n<\/tr>\n<tr>\n<td>Voltagem<\/td>\n<td>{{ product.metafields.custom.voltage }}<\/td>\n<\/tr>\n<\/table>"
+            "custom_liquid": "<table>\n<tr>\n<td>Potência<\/td>\n<td>{{ product.metafields.custom.power }}<\/td>\n<\/tr>\n<tr>\n<td>Pressão máxima<\/td>\n<td>{{ product.metafields.custom.maximumPressure }}<\/td>\n<\/tr>\n<tr>\n<td>Voltagem<\/td>\n<td>{{ product.metafields.custom.voltage }}<\/td>\n<\/tr>\n<\/table>"
           }
         },
         "product_accordion_qmziw4": {
