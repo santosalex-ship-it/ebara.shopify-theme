@@ -150,6 +150,7 @@
     },
     "featured_collection_nxz6Tp": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "section_visibility": "always",
         "collection_grid": "frontpage",
