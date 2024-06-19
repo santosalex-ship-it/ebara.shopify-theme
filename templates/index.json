@@ -1,3 +1,12 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
 {
   "sections": {
     "2c215e5a-3a7b-4065-8435-4a65dacebe5f": {
@@ -44,6 +53,12 @@
             "icon_link_11": "",
             "icon_text_12": "Add text here",
             "icon_link_12": "",
+            "icon_text_13": "Add text here",
+            "icon_link_13": "",
+            "icon_text_14": "Add text here",
+            "icon_link_14": "",
+            "icon_text_15": "Add text here",
+            "icon_link_15": "",
             "heading_color": "#2056ae",
             "icon_background_color": "#ffffff",
             "icon_background_hover": "#eeeeee",
@@ -284,7 +299,7 @@
       "type": "featured-collection",
       "settings": {
         "section_visibility": "always",
-        "collection_grid": "",
+        "collection_grid": "frontpage",
         "collection_style": "carousel",
         "products_to_show": 15,
         "card_size": "small",
