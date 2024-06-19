@@ -1,3 +1,12 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
 {
   "name": "t:sections.header.name",
   "type": "header",
@@ -69,10 +78,10 @@
         "logo_right_link": "\/",
         "logo_right_width": 40,
         "menu": "main-menu",
-        "category_heading": "Shop All Categories",
-        "category_menu": "",
-        "enable_icons_category_menu": false,
-        "menu_type": "dropdown",
+        "category_heading": "Departamentos",
+        "category_menu": "main-menu",
+        "enable_icons_category_menu": true,
+        "menu_type": "mega_menu",
         "menu_items_alignment": "left",
         "menu_font": "heading",
         "menu_font_bold": true,
