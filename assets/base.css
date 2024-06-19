@@ -556,6 +556,10 @@ p {
     align-items: center;
 }
 
+.f-grow {
+    flex-grow: 1;
+}
+
 .error,
 .error * {
     color: rgb(var(--error));
