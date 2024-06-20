@@ -24,7 +24,7 @@
         "text_color": "",
         "background_color": "#b3b3b3",
         "background_opacity": 0.6,
-        "top_space_desktop": 70,
+        "top_space_desktop": 0,
         "bottom_space_desktop": 70,
         "top_space_mobile": 40,
         "bottom_space_mobile": 40
