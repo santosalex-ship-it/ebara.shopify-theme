@@ -22,7 +22,7 @@
             "column": 6,
             "enabled_background": true,
             "background_style": "solid",
-            "background_color": "#363f4b",
+            "background_color": "#e0e1e4",
             "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
             "background_color_overlay": "#b3b3b3",
             "background_opacity": 0,
