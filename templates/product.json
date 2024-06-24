@@ -133,12 +133,10 @@
         "full_width_content": false,
         "enable_sticky_product": true,
         "sticky_type": "stickyform",
-        "enable_bundle_products": false,
+        "enable_bundle_products": true,
         "bundle_heading": "Bundle products",
         "bundle_description": "",
-        "bundle_products": [
-
-        ],
+        "bundle_products": "{{ product.metafields[\"shopify--discovery--product_recommendation\"].complementary_products.value }}",
         "bundle_grid_image_size": "square",
         "color_scheme": "",
         "enable_gradient": false,
