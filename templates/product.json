@@ -130,7 +130,7 @@
         "product_accordion_qmziw4"
       ],
       "settings": {
-        "full_width_content": true,
+        "full_width_content": false,
         "enable_sticky_product": true,
         "sticky_type": "stickyform",
         "enable_bundle_products": false,
