@@ -132,7 +132,7 @@
       "settings": {
         "full_width_content": false,
         "enable_sticky_product": true,
-        "sticky_type": "onscroll",
+        "sticky_type": "stickyform",
         "enable_bundle_products": false,
         "bundle_heading": "Bundle products",
         "bundle_description": "",
