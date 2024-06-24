@@ -101,8 +101,8 @@
           "type": "product-accordion",
           "settings": {
             "svg_icon1": "",
-            "text1": "Teste",
-            "description1": "",
+            "text1": "Teste 1",
+            "description1": "conteudo teste",
             "svg_icon2": "",
             "text2": "Teste2",
             "description2": "",
