@@ -135,7 +135,7 @@
         "sticky_type": "stickyform",
         "enable_bundle_products": true,
         "bundle_heading": "Bundle products",
-        "bundle_description": "",
+        "bundle_description": "Você pode gostar também",
         "bundle_products": "{{ product.metafields[\"shopify--discovery--product_recommendation\"].complementary_products.value }}",
         "bundle_grid_image_size": "square",
         "color_scheme": "",
