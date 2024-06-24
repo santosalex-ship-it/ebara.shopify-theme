@@ -99,9 +99,10 @@
         },
         "product_accordion_qmziw4": {
           "type": "product-accordion",
+          "disabled": true,
           "settings": {
             "svg_icon1": "",
-            "text1": "Teste 1",
+            "text1": "Frete Gratuito",
             "description1": "conteudo teste",
             "svg_icon2": "",
             "text2": "Teste2",
