@@ -63,6 +63,46 @@
     },
     "header": {
       "type": "header",
+      "blocks": {
+        "categories_icon_iwbbNa": {
+          "type": "categories_icon",
+          "settings": {
+            "icon_1": "none",
+            "svg_code_1": "",
+            "icon_2": "none",
+            "svg_code_2": "",
+            "icon_3": "none",
+            "svg_code_3": "",
+            "icon_4": "none",
+            "svg_code_4": "",
+            "icon_5": "none",
+            "svg_code_5": "",
+            "icon_6": "none",
+            "svg_code_6": "",
+            "icon_7": "none",
+            "svg_code_7": "",
+            "icon_8": "none",
+            "svg_code_8": "",
+            "icon_9": "none",
+            "svg_code_9": "",
+            "icon_10": "none",
+            "svg_code_10": "",
+            "icon_11": "none",
+            "svg_code_11": "",
+            "icon_12": "none",
+            "svg_code_12": "",
+            "icon_13": "none",
+            "svg_code_13": "",
+            "icon_14": "none",
+            "svg_code_14": "",
+            "icon_15": "none",
+            "svg_code_15": ""
+          }
+        }
+      },
+      "block_order": [
+        "categories_icon_iwbbNa"
+      ],
       "settings": {
         "header_style": "logo_with_search_bar",
         "enable_sticky_header": true,
@@ -77,9 +117,9 @@
         "logo_right_text": "Title",
         "logo_right_link": "\/",
         "logo_right_width": 40,
-        "menu": "main-menu",
+        "menu": "menu-categorias-destaque",
         "category_heading": "Todos Departamentos",
-        "category_menu": "menu-categorias-destaque",
+        "category_menu": "main-menu",
         "enable_icons_category_menu": true,
         "menu_type": "mega_menu",
         "menu_items_alignment": "left",
