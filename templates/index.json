@@ -38,9 +38,10 @@
             "image_3": "shopify:\/\/shop_images\/SUBMERSAS.png",
             "icon_text_3": "Submersas",
             "icon_link_3": "",
+            "image_4": "shopify:\/\/shop_images\/Captura_de_Tela_2024-06-25_as_16.41.56.png",
             "icon_text_4": "Écaros Sistema Solar",
             "icon_link_4": "",
-            "icon_text_5": "Add text here",
+            "icon_text_5": "Peças",
             "icon_link_5": "",
             "icon_text_6": "Add text here",
             "icon_link_6": "",
@@ -187,7 +188,7 @@
         "change_slides_speed": 5,
         "slider_thumbnail": "only-arrow",
         "slider_transition": "slide",
-        "desktop_height": "adapt_image",
+        "desktop_height": "550px",
         "mobile_height": "450px"
       }
     },
