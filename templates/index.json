@@ -187,7 +187,7 @@
         "change_slides_speed": 5,
         "slider_thumbnail": "only-arrow",
         "slider_transition": "slide",
-        "desktop_height": "550px",
+        "desktop_height": "adapt_image",
         "mobile_height": "450px"
       }
     },

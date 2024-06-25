@@ -124,7 +124,7 @@
         "menu_type": "mega_menu",
         "menu_items_alignment": "left",
         "menu_font": "heading",
-        "menu_font_bold": true,
+        "menu_font_bold": false,
         "sub_menu_font": "body",
         "menu_font_size": "regular",
         "submenu_font_size": "regular",
