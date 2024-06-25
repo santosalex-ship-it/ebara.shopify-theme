@@ -86,9 +86,9 @@
         "1e2eab4b-e2e0-4867-9b0e-73dc4cd0fd2b": {
           "type": "complementary_products",
           "settings": {
-            "sticky_form": true,
+            "sticky_form": false,
             "heading": "Você pode gostar também",
-            "products_count": 8
+            "products_count": 5
           }
         },
         "custom_liquid_47RQHW": {
