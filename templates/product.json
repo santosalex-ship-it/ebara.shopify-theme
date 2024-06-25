@@ -86,7 +86,7 @@
         "1e2eab4b-e2e0-4867-9b0e-73dc4cd0fd2b": {
           "type": "complementary_products",
           "settings": {
-            "sticky_form": false,
+            "sticky_form": true,
             "heading": "Você pode gostar também",
             "products_count": 5
           }
