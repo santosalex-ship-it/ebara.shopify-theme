@@ -79,7 +79,7 @@
         "logo_right_width": 40,
         "menu": "main-menu",
         "category_heading": "Todos Departamentos",
-        "category_menu": "main-menu",
+        "category_menu": "menu-categorias-destaque",
         "enable_icons_category_menu": true,
         "menu_type": "mega_menu",
         "menu_items_alignment": "left",
