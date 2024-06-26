@@ -17,7 +17,7 @@
         "heading_size": "h1",
         "seo_heading": "h2",
         "heading_alignment": "text-center",
-        "page_content": true,
+        "page_content": false,
         "color_scheme": "",
         "enable_gradient": false,
         "banner_background_color": "#b3b3b3",
