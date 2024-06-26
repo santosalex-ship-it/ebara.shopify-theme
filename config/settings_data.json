@@ -47,6 +47,7 @@
     "button_radius_desktop": 5,
     "button_radius_mobile": 5,
     "image_border": true,
+    "product_second_image": false,
     "custom_colors_options": "Color",
     "googlemapapi": "AIzaSyANp3fHNIbXp385GCCo-xG-zd-ct3EXLDA",
     "Cart_type": "drawer",
