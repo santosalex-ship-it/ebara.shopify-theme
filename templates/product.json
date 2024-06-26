@@ -48,6 +48,13 @@
             "sticky_form": true
           }
         },
+        "text_9FNqCB": {
+          "type": "text",
+          "settings": {
+            "text": "teste somente",
+            "sticky_form": true
+          }
+        },
         "e04c9034-40f4-488a-9771-6b79d314c85b": {
           "type": "quantity_selector",
           "settings": {
@@ -124,13 +131,6 @@
             "svg_icon3": "",
             "text3": ""
           }
-        },
-        "text_9FNqCB": {
-          "type": "text",
-          "settings": {
-            "text": "teste somente",
-            "sticky_form": true
-          }
         }
       },
       "block_order": [
@@ -138,6 +138,7 @@
         "25ec0933-a7f7-4e2b-abcc-db44a4b06822",
         "2f963f12-3438-475f-bc2f-4f18ce082c6a",
         "7f9723ab-91be-4176-8dfd-073b7d3b08cd",
+        "text_9FNqCB",
         "e04c9034-40f4-488a-9771-6b79d314c85b",
         "cd105ae7-f62b-4c97-a912-cba83a6f524c",
         "96e9aa97-0de3-428d-a50b-3bcda9c980d1",
@@ -146,8 +147,7 @@
         "1e2eab4b-e2e0-4867-9b0e-73dc4cd0fd2b",
         "custom_liquid_47RQHW",
         "product_accordion_qmziw4",
-        "icon_with_text_JwmtWV",
-        "text_9FNqCB"
+        "icon_with_text_JwmtWV"
       ],
       "settings": {
         "full_width_content": false,
