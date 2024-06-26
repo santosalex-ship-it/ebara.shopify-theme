@@ -9,92 +9,6 @@
 */
 {
   "sections": {
-    "images_grid_agkBQm": {
-      "type": "images-grid",
-      "blocks": {
-        "image_zATxpg": {
-          "type": "image",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/ABASTECIMENTO_PUBLICO_DE_AGUA.png",
-            "heading": "teste",
-            "btn_text": "",
-            "btn_link": "",
-            "button_as_link": false,
-            "button_size": "large"
-          }
-        },
-        "image_HryYD9": {
-          "type": "image",
-          "settings": {
-            "heading": "",
-            "btn_text": "",
-            "btn_link": "",
-            "button_as_link": false,
-            "button_size": "large"
-          }
-        },
-        "image_yVN9jL": {
-          "type": "image",
-          "settings": {
-            "heading": "",
-            "btn_text": "",
-            "btn_link": "",
-            "button_as_link": false,
-            "button_size": "large"
-          }
-        },
-        "image_tQE4rG": {
-          "type": "image",
-          "settings": {
-            "heading": "",
-            "btn_text": "",
-            "btn_link": "",
-            "button_as_link": false,
-            "button_size": "large"
-          }
-        },
-        "image_g6VihR": {
-          "type": "image",
-          "settings": {
-            "heading": "",
-            "btn_text": "",
-            "btn_link": "",
-            "button_as_link": false,
-            "button_size": "large"
-          }
-        }
-      },
-      "block_order": [
-        "image_zATxpg",
-        "image_HryYD9",
-        "image_yVN9jL",
-        "image_tQE4rG",
-        "image_g6VihR"
-      ],
-      "settings": {
-        "section_visibility": "always",
-        "card_grid": false,
-        "card_inner_space": false,
-        "item_per_row": 5,
-        "card_style": "vertical",
-        "grid_image_size": "medium",
-        "content_position": "left",
-        "vertical_grid_image_size": "auto",
-        "heading": "Images grid",
-        "highlight_style": "underline",
-        "bg__color": "gradient",
-        "heading_size": "h3",
-        "seo_heading": "h2",
-        "heading_alignment": "text-left",
-        "card_bg": "",
-        "color_scheme": "",
-        "enable_gradient": false,
-        "top_space_desktop": 0,
-        "bottom_space_desktop": 60,
-        "top_space_mobile": 40,
-        "bottom_space_mobile": 40
-      }
-    },
     "2c215e5a-3a7b-4065-8435-4a65dacebe5f": {
       "type": "multiboxes",
       "blocks": {
@@ -164,11 +78,11 @@
         "section_visibility": "always",
         "enable_fullwidth": true,
         "column_gap": 10,
-        "desktop_row_height": 420,
+        "desktop_row_height": 460,
         "mobile_row_height": 200,
         "color_scheme": "secondary",
         "enable_gradient": false,
-        "top_space_desktop": 0,
+        "top_space_desktop": 5,
         "bottom_space_desktop": 0,
         "top_space_mobile": 0,
         "bottom_space_mobile": 0
@@ -747,7 +661,6 @@
     }
   },
   "order": [
-    "images_grid_agkBQm",
     "2c215e5a-3a7b-4065-8435-4a65dacebe5f",
     "slideshow_3PV3xy",
     "multi_column_riDmQ4",
