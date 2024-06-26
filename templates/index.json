@@ -9,6 +9,116 @@
 */
 {
   "sections": {
+    "collection_carousel_BLzrJr": {
+      "type": "collection-carousel",
+      "blocks": {
+        "collection_yk6NV8": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/Captura_de_Tela_2024-06-25_as_16.41.48.png",
+            "collection_heading": "monoestágio",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_MFBtJw": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_4YHQQy": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_jWqmqC": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_q8Vt9i": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_3RibNw": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_byfEnR": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_yk6NV8",
+        "collection_MFBtJw",
+        "collection_4YHQQy",
+        "collection_jWqmqC",
+        "collection_q8Vt9i",
+        "collection_3RibNw",
+        "collection_byfEnR"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "carousel_type": "carousel",
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 15,
+        "direction": "ltr",
+        "heading": "Aplicações",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h4",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "shape": "rounded",
+        "customshapes": "shape1",
+        "image_fit": "cover",
+        "image_style": "adapt",
+        "title_on_hover": false,
+        "product_count": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 20,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
     "2c215e5a-3a7b-4065-8435-4a65dacebe5f": {
       "type": "multiboxes",
       "blocks": {
@@ -74,6 +184,7 @@
       "block_order": [
         "template--21380666753303__2c215e5a-3a7b-4065-8435-4a65dacebe5f-text-with-image-1"
       ],
+      "disabled": true,
       "settings": {
         "section_visibility": "always",
         "enable_fullwidth": true,
@@ -661,6 +772,7 @@
     }
   },
   "order": [
+    "collection_carousel_BLzrJr",
     "2c215e5a-3a7b-4065-8435-4a65dacebe5f",
     "slideshow_3PV3xy",
     "multi_column_riDmQ4",
