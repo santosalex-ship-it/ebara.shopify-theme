@@ -17,10 +17,10 @@
         "announcement_PazGUP": {
           "type": "announcement",
           "settings": {
-            "announcement_text": "Announcement text",
+            "announcement_text": "🔥 25% OFF",
             "enable": true,
             "toggle_button": "saiba mais",
-            "subheading": "teste da comunicação",
+            "subheading": "🔥 25% OFF",
             "heading": "comunicação 1",
             "content_description": "<p>teste teste<\/p>",
             "text_style": "text-left",
