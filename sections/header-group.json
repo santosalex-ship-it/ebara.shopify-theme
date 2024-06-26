@@ -29,10 +29,26 @@
             "button_link": "shopify:\/\/products\/bomba-monoestagio-th-16-p-3-0-cv-orotor-159mm-monofasico-motor-thebe-ip23-127-220-254v",
             "button_size": "large"
           }
+        },
+        "announcement_iz48Vh": {
+          "type": "announcement",
+          "settings": {
+            "announcement_text": "Frete grátis acima de 299",
+            "enable": true,
+            "toggle_button": "Saiba Mais",
+            "subheading": "",
+            "heading": "",
+            "content_description": "",
+            "text_style": "text-center",
+            "button_label": "Saiba mais",
+            "button_link": "shopify:\/\/collections\/frontpage",
+            "button_size": "large"
+          }
         }
       },
       "block_order": [
-        "announcement_PazGUP"
+        "announcement_PazGUP",
+        "announcement_iz48Vh"
       ],
       "settings": {
         "home_page_only": false,
