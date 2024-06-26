@@ -29,7 +29,7 @@
             "collection": "",
             "collection_heading": "",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -39,7 +39,7 @@
             "collection": "",
             "collection_heading": "",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -49,7 +49,7 @@
             "collection": "",
             "collection_heading": "",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -59,7 +59,7 @@
             "collection": "",
             "collection_heading": "",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -69,11 +69,21 @@
             "collection": "",
             "collection_heading": "",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
         "collection_byfEnR": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_wNfnhn": {
           "type": "collection",
           "settings": {
             "collection": "",
@@ -91,7 +101,8 @@
         "collection_jWqmqC",
         "collection_q8Vt9i",
         "collection_3RibNw",
-        "collection_byfEnR"
+        "collection_byfEnR",
+        "collection_wNfnhn"
       ],
       "settings": {
         "section_visibility": "always",
