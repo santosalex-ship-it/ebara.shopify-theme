@@ -124,6 +124,13 @@
             "svg_icon3": "",
             "text3": ""
           }
+        },
+        "text_9FNqCB": {
+          "type": "text",
+          "settings": {
+            "text": "teste somente",
+            "sticky_form": true
+          }
         }
       },
       "block_order": [
@@ -139,7 +146,8 @@
         "1e2eab4b-e2e0-4867-9b0e-73dc4cd0fd2b",
         "custom_liquid_47RQHW",
         "product_accordion_qmziw4",
-        "icon_with_text_JwmtWV"
+        "icon_with_text_JwmtWV",
+        "text_9FNqCB"
       ],
       "settings": {
         "full_width_content": false,
