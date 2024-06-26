@@ -91,7 +91,7 @@
             "collection": "",
             "collection_heading": "",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         }
@@ -112,7 +112,7 @@
         "scrolling_speed": 15,
         "scrolling_speed_mobile": 15,
         "direction": "ltr",
-        "heading": "Aplicações",
+        "heading": "",
         "highlight_style": "underline",
         "bg__color": "gradient",
         "heading_size": "h4",
