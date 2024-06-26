@@ -12,6 +12,7 @@
     "main-page": {
       "type": "main-page",
       "settings": {
+        "banner_image": "shopify:\/\/shop_images\/TERMOS_DE_USO.png",
         "desktop_height": "300px",
         "mobile_height": "200px",
         "heading_size": "h1",
