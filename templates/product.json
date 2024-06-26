@@ -99,7 +99,6 @@
         },
         "product_accordion_qmziw4": {
           "type": "product-accordion",
-          "disabled": true,
           "settings": {
             "svg_icon1": "",
             "text1": "Frete Gratuito",
