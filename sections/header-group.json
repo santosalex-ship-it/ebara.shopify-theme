@@ -19,7 +19,7 @@
           "settings": {
             "announcement_text": "Announcement text",
             "enable": false,
-            "toggle_button": "",
+            "toggle_button": "saiba mais",
             "subheading": "",
             "heading": "",
             "content_description": "",
