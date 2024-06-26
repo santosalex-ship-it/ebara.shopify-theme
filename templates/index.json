@@ -518,6 +518,13 @@
             "collection": ""
           }
         },
+        "collection_PEJ4PW": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "Multiestágio",
+            "collection": "multiestagio"
+          }
+        },
         "collection_QEHkGQ": {
           "type": "collection",
           "settings": {
@@ -529,6 +536,7 @@
       "block_order": [
         "collection_9gcqew",
         "collection_9N9Wex",
+        "collection_PEJ4PW",
         "collection_QEHkGQ"
       ],
       "settings": {
