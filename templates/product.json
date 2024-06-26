@@ -105,14 +105,25 @@
             "text1": "Frete Gratuito",
             "description1": "conteudo teste",
             "svg_icon2": "",
-            "text2": "Teste2",
-            "description2": "",
+            "text2": "Teste 3",
+            "description2": "teste",
             "svg_icon3": "",
             "text3": "Teste 3",
             "description3": "",
             "svg_icon4": "",
             "text4": "",
             "description4": ""
+          }
+        },
+        "icon_with_text_JwmtWV": {
+          "type": "Icon-with-text",
+          "settings": {
+            "svg_icon1": "",
+            "text1": "",
+            "svg_icon2": "",
+            "text2": "",
+            "svg_icon3": "",
+            "text3": ""
           }
         }
       },
@@ -128,7 +139,8 @@
         "3a53301d-17f6-4335-90d8-d082efd67f89",
         "1e2eab4b-e2e0-4867-9b0e-73dc4cd0fd2b",
         "custom_liquid_47RQHW",
-        "product_accordion_qmziw4"
+        "product_accordion_qmziw4",
+        "icon_with_text_JwmtWV"
       ],
       "settings": {
         "full_width_content": false,
