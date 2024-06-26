@@ -27,6 +27,7 @@
           "type": "collection",
           "settings": {
             "collection": "",
+            "image": "shopify:\/\/shop_images\/ABASTECIMENTO_PUBLICO_DE_AGUA.png",
             "collection_heading": "",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -37,6 +38,7 @@
           "type": "collection",
           "settings": {
             "collection": "",
+            "image": "shopify:\/\/shop_images\/AGUA_COM_SOLIDOS_NAO_FIBROSOS.png",
             "collection_heading": "",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -122,7 +124,7 @@
         "image_style": "adapt",
         "title_on_hover": false,
         "product_count": true,
-        "color_scheme": "secondary",
+        "color_scheme": "primary",
         "enable_gradient": false,
         "top_space_desktop": 20,
         "bottom_space_desktop": 20,
