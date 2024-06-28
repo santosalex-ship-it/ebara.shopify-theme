@@ -648,7 +648,7 @@
   "shopify": {
     "checkout": {
       "payment_gateway": {
-        "cash_on_delivery_label": "Negociação"
+        "cash_on_delivery_label": "Promissória"
       }
     }
   }
