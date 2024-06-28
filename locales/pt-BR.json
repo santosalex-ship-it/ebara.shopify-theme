@@ -1,3 +1,12 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin language editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
 {
   "general": {
     "password_page": {
@@ -100,7 +109,8 @@
     "total_reviews": "total de avaliações",
     "star_reviews_info": "{{ rating_value }} fora de {{ rating_max }} estrelas",
     "collapsible_content_title": "Conteúdo recolhível",
-    "complementary_products": "Produtos complementares"
+    "complementary_products": "Produtos complementares",
+    "discription": ""
   },
   "blogs": {
     "article": {
@@ -120,7 +130,8 @@
       "share": "Compartilhe este artigo",
       "success": "Seu comentário foi postado com sucesso! ",
       "success_moderated": "Seu comentário foi postado com sucesso. ",
-      "notfound": "Nenhum artigo encontrado."
+      "notfound": "Nenhum artigo encontrado.",
+      "all_post": ""
     }
   },
   "onboarding": {
@@ -247,7 +258,9 @@
         "sale": "Oferta",
         "preorder": "Pedido antecipado",
         "soldout": "Vendido"
-      }
+      },
+      "add_to_bundle": "",
+      "remove_from_bundle": ""
     },
     "modal": {
       "label": "Galeria de mídia"
@@ -630,6 +643,13 @@
       "message_label": "Mensagem (opcional)",
       "message": "Mensagem",
       "max_characters": "{{ max_chars }} máximo de caracteres"
+    }
+  },
+  "shopify": {
+    "checkout": {
+      "payment_gateway": {
+        "cash_on_delivery_label": "Negociação"
+      }
     }
   }
 }
