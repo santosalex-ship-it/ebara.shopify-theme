@@ -98,12 +98,6 @@
             "products_count": 5
           }
         },
-        "custom_liquid_47RQHW": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "<table>\n<tr>\n<td>Potência<\/td>\n<td>{{ product.metafields.custom.power }}<\/td>\n<\/tr>\n<tr>\n<td>Pressão máxima<\/td>\n<td>{{ product.metafields.custom.maximumPressure }}<\/td>\n<\/tr>\n<tr>\n<td>Voltagem<\/td>\n<td>{{ product.metafields.custom.voltage }}<\/td>\n<\/tr>\n<\/table>"
-          }
-        },
         "product_accordion_qmziw4": {
           "type": "product-accordion",
           "settings": {
@@ -145,7 +139,6 @@
         "0711d9ad-c853-48d1-97fd-b2e8d089de71",
         "3a53301d-17f6-4335-90d8-d082efd67f89",
         "1e2eab4b-e2e0-4867-9b0e-73dc4cd0fd2b",
-        "custom_liquid_47RQHW",
         "product_accordion_qmziw4",
         "icon_with_text_JwmtWV"
       ],
