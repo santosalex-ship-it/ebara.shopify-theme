@@ -50,7 +50,7 @@
           "settings": {
             "collection": "",
             "image": "shopify:\/\/shop_images\/12.png",
-            "collection_heading": "AGRICULTURA\/ IRRIGAÇÃO",
+            "collection_heading": "AGRICULTURA \/ IRRIGAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -99,6 +99,72 @@
             "background_color": "#ffffff",
             "background_gradient": ""
           }
+        },
+        "collection_GK4J6P": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/22.png",
+            "collection_heading": "CONSTRUÇÃO CIVIL",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_FGBAcj": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/32.png",
+            "collection_heading": "DRENAGEM DE ÁGUAS SERVIDAS E PLUVIAIS",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_H4Wmn9": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/24.png",
+            "collection_heading": "ESGOTO",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_WLdkQk": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/28.png",
+            "collection_heading": "FERTIRRIGAÇÃO",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_GcRjC7": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/35.png",
+            "collection_heading": "ÉCAROS SISTEMA SOLAR",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_X6rF4D": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/29.png",
+            "collection_heading": "INDÚSTRIAS \/ PROCESSOS",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
         }
       },
       "block_order": [
@@ -109,7 +175,13 @@
         "collection_q8Vt9i",
         "collection_3RibNw",
         "collection_byfEnR",
-        "collection_wNfnhn"
+        "collection_wNfnhn",
+        "collection_GK4J6P",
+        "collection_FGBAcj",
+        "collection_H4Wmn9",
+        "collection_WLdkQk",
+        "collection_GcRjC7",
+        "collection_X6rF4D"
       ],
       "settings": {
         "section_visibility": "always",
