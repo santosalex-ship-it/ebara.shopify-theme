@@ -16,8 +16,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "image": "shopify:\/\/shop_images\/Captura_de_Tela_2024-06-25_as_16.41.48.png",
-            "collection_heading": "monoestágio",
+            "image": "shopify:\/\/shop_images\/Torneira.png",
+            "collection_heading": "ABASTECIMENTO DE ÁGUA",
             "text_color": "#000000",
             "background_color": "#004290",
             "background_gradient": ""
@@ -27,8 +27,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "image": "shopify:\/\/shop_images\/Torneira.png",
-            "collection_heading": "ABASTECIMENTO DE ÁGUA",
+            "image": "shopify:\/\/shop_images\/01.png",
+            "collection_heading": "ACOPLAMENTO EM MOTOR A COMBUSTÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -38,8 +38,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "image": "shopify:\/\/shop_images\/AGUA_COM_SOLIDOS_NAO_FIBROSOS.png",
-            "collection_heading": "ÁGUA COM SÓLIDOS NÃO FIBROSOS",
+            "image": "shopify:\/\/shop_images\/07.png",
+            "collection_heading": "ACOPLAMENTO ATRAVÉS DE CARDÃ",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -49,7 +49,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "collection_heading": "",
+            "image": "shopify:\/\/shop_images\/12.png",
+            "collection_heading": "AGRICULTURA\/ IRRIGAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
