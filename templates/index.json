@@ -16,8 +16,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "image": "shopify:\/\/shop_images\/Captura_de_Tela_2024-06-25_as_16.41.48.png",
-            "collection_heading": "monoestágio",
+            "image": "shopify:\/\/shop_images\/Torneira.png",
+            "collection_heading": "ABASTECIMENTO DE ÁGUA",
             "text_color": "#000000",
             "background_color": "#004290",
             "background_gradient": ""
@@ -27,8 +27,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "image": "shopify:\/\/shop_images\/Torneira.png",
-            "collection_heading": "ABASTECIMENTO DE ÁGUA",
+            "image": "shopify:\/\/shop_images\/01.png",
+            "collection_heading": "ACOPLAMENTO EM MOTOR A COMBUSTÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -38,8 +38,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "image": "shopify:\/\/shop_images\/AGUA_COM_SOLIDOS_NAO_FIBROSOS.png",
-            "collection_heading": "ÁGUA COM SÓLIDOS NÃO FIBROSOS",
+            "image": "shopify:\/\/shop_images\/07.png",
+            "collection_heading": "ACOPLAMENTO ATRAVÉS DE CARDÃ",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -49,7 +49,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "collection_heading": "",
+            "image": "shopify:\/\/shop_images\/12.png",
+            "collection_heading": "AGRICULTURA \/ IRRIGAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -59,7 +60,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "collection_heading": "",
+            "image": "shopify:\/\/shop_images\/13.png",
+            "collection_heading": "ÁGUA COM SÓLIDOS NÃO FIBROSOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -69,7 +71,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "collection_heading": "",
+            "image": "shopify:\/\/shop_images\/14.png",
+            "collection_heading": "AR CONDICIONADO",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -79,7 +82,8 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "collection_heading": "",
+            "image": "shopify:\/\/shop_images\/15.png",
+            "collection_heading": "CALDEIRAS",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -89,9 +93,76 @@
           "type": "collection",
           "settings": {
             "collection": "",
-            "collection_heading": "",
+            "image": "shopify:\/\/shop_images\/21.png",
+            "collection_heading": "CHORUME",
             "text_color": "#000000",
             "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_GK4J6P": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/22.png",
+            "collection_heading": "CONSTRUÇÃO CIVIL",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_FGBAcj": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/32.png",
+            "collection_heading": "DRENAGEM DE ÁGUAS SERVIDAS E PLUVIAIS",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_H4Wmn9": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/24.png",
+            "collection_heading": "ESGOTO",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_WLdkQk": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/28.png",
+            "collection_heading": "FERTIRRIGAÇÃO",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_GcRjC7": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/35.png",
+            "collection_heading": "ÉCAROS SISTEMA SOLAR",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_X6rF4D": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/29.png",
+            "collection_heading": "INDÚSTRIAS \/ PROCESSOS",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
             "background_gradient": ""
           }
         }
@@ -104,14 +175,20 @@
         "collection_q8Vt9i",
         "collection_3RibNw",
         "collection_byfEnR",
-        "collection_wNfnhn"
+        "collection_wNfnhn",
+        "collection_GK4J6P",
+        "collection_FGBAcj",
+        "collection_H4Wmn9",
+        "collection_WLdkQk",
+        "collection_GcRjC7",
+        "collection_X6rF4D"
       ],
       "settings": {
         "section_visibility": "always",
-        "carousel_type": "carousel",
+        "carousel_type": "marquee",
         "scrolling_speed": 15,
         "scrolling_speed_mobile": 15,
-        "direction": "ltr",
+        "direction": "rtl",
         "heading": "",
         "highlight_style": "underline",
         "bg__color": "gradient",
@@ -126,8 +203,8 @@
         "product_count": true,
         "color_scheme": "primary",
         "enable_gradient": false,
-        "top_space_desktop": 20,
-        "bottom_space_desktop": 20,
+        "top_space_desktop": 15,
+        "bottom_space_desktop": 15,
         "top_space_mobile": 40,
         "bottom_space_mobile": 40
       }
