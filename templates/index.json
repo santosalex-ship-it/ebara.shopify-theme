@@ -195,7 +195,7 @@
         "heading_size": "h4",
         "seo_heading": "h2",
         "heading_alignment": "text-center",
-        "shape": "rounded",
+        "shape": "customshapes",
         "customshapes": "shape1",
         "image_fit": "cover",
         "image_style": "adapt",
@@ -203,8 +203,8 @@
         "product_count": true,
         "color_scheme": "primary",
         "enable_gradient": false,
-        "top_space_desktop": 20,
-        "bottom_space_desktop": 20,
+        "top_space_desktop": 15,
+        "bottom_space_desktop": 15,
         "top_space_mobile": 40,
         "bottom_space_mobile": 40
       }
