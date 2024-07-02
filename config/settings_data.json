@@ -57,6 +57,7 @@
     "popular_btn_link": "",
     "institutional-first-side-menu": "institutional-sidebar-menu-1",
     "institutional-second-side-menu": "institutional-menu-lateral-2",
+    "show_pages": true,
     "enable_dl_mode_toggle": true,
     "mode_color": "#ffffff",
     "mode_border": "#ffffff",
