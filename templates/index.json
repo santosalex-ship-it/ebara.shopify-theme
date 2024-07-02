@@ -351,7 +351,7 @@
       ],
       "settings": {
         "section_visibility": "always",
-        "auto_rotate": false,
+        "auto_rotate": true,
         "change_slides_speed": 3,
         "slider_thumbnail": "only-arrow",
         "slider_transition": "slide",
