@@ -1,28 +1,33 @@
 <a
   href="{{ routes.root_url }}"
   class="logo h6 customer-logo"
-  aria-label="{{ shop.name }}">
+  aria-label="{{ shop.name }}"
+>
   {% if section.settings.logo != blank %}
     {%- assign logo_alt = section.settings.logo.alt | default: shop.name | escape -%}
     {%- assign logo_height = section.settings.logo_width -%}
-    <img
-      src="{{ section.settings.logo | image_url: width: 200 }}"
-      alt="{{ logo_alt }}"
-      class="header__heading-logo no-fit"
-      srcset="
-        {{ section.settings.logo | image_url: width: 50 }} 50w,
-        {{ section.settings.logo | image_url: width: 100 }} 100w,
-        {{ section.settings.logo | image_url: width: 150 }} 150w,
-        {{ section.settings.logo | image_url: width: 200 }} 200w,
-        {{ section.settings.logo | image_url: width: 250 }} 250w
-      "
-      style="height: {{ logo_height }}px; width: auto;">
+
+    <picture>
+      <source media="(max-width: 768px)" srcSet="{{ section.settings.logo_mobile | image_url: width: 200 }}">
+
+      <img
+        className="header__heading-logo no-fit"
+        src="{{ section.settings.logo | image_url: width: 250 }}"
+        alt="{{ logo_alt }}"
+        width="inherit"
+        height="inherit"
+        style="height: {{ logo_height }}px; width: auto;"
+      >
+    </picture>
   {% else %}
     <img
       src="/cdn/shop/files/logo-ebara.svg"
       alt="{{ section.settings.logo_right_text }}"
-      class="header__heading-logo-right no-fit"
+      class="header__heading-logo no-fit"
       srcset="/cdn/shop/files/logo-ebara.svg"
-      style="height: {{ logo_right_height }}px; width: auto;">
+      style="height: {{ logo_right_height }}px; width: auto;"
+      width="inherit"
+      height="inherit"
+    >
   {% endif %}
 </a>
