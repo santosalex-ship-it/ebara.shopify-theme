@@ -148,7 +148,7 @@
         "header_partners_enable": true,
         "header_partners_hastext": true,
         "header_partners_text": "PARCEIROS",
-        "header_partners_link": "\/",
+        "header_partners_link": "shopify:\/\/pages\/parceiros",
         "header_partners": "shopify:\/\/shop_images\/MapPin_192344c7-4250-47c3-b3a2-be5481888a90.svg",
         "header_partners_width": 36,
         "enable_account": true,
