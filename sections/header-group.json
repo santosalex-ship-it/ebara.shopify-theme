@@ -115,10 +115,46 @@
             "icon_15": "none",
             "svg_code_15": ""
           }
+        },
+        "menu_icon_UydPdx": {
+          "type": "menu_icon",
+          "settings": {
+            "icon_1": "none",
+            "svg_code_1": "<svg width=\"12\" height=\"12\" viewbox=\"0 0 12 12\" fill=\"none\">\n                        <circle cx=\"6\" cy=\"6\" r=\"6\" fill=\"currentColor\"><\/circle>\n                        <path class=\"vertical\" d=\"M5 3H7V9H5V3Z\" fill=\"currentColor\"><\/path>\n                        <path d=\"M3 7L3 5L9 5L9 7L3 7Z\" fill=\"currentColor\"><\/path>\n                      <\/svg>",
+            "icon_2": "none",
+            "svg_code_2": "",
+            "icon_3": "none",
+            "svg_code_3": "",
+            "icon_4": "none",
+            "svg_code_4": "",
+            "icon_5": "none",
+            "svg_code_5": "",
+            "icon_6": "none",
+            "svg_code_6": "",
+            "icon_7": "none",
+            "svg_code_7": "",
+            "icon_8": "none",
+            "svg_code_8": "",
+            "icon_9": "none",
+            "svg_code_9": "",
+            "icon_10": "none",
+            "svg_code_10": "",
+            "icon_11": "none",
+            "svg_code_11": "",
+            "icon_12": "none",
+            "svg_code_12": "",
+            "icon_13": "none",
+            "svg_code_13": "",
+            "icon_14": "none",
+            "svg_code_14": "",
+            "icon_15": "none",
+            "svg_code_15": ""
+          }
         }
       },
       "block_order": [
-        "categories_icon_pNcf9Q"
+        "categories_icon_pNcf9Q",
+        "menu_icon_UydPdx"
       ],
       "settings": {
         "header_style": "logo_with_search_bar",
@@ -138,6 +174,7 @@
         "category_heading": "Todos Departamentos",
         "category_menu": "main-menu",
         "enable_icons_category_menu": true,
+        "enable_icons_menu": true,
         "menu_type": "mega_menu",
         "menu_items_alignment": "left",
         "menu_font": "heading",
