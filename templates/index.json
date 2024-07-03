@@ -107,7 +107,7 @@
             "image": "shopify:\/\/shop_images\/22.png",
             "collection_heading": "CONSTRUÇÃO CIVIL",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -118,7 +118,7 @@
             "image": "shopify:\/\/shop_images\/32.png",
             "collection_heading": "DRENAGEM DE ÁGUAS SERVIDAS E PLUVIAIS",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -129,7 +129,7 @@
             "image": "shopify:\/\/shop_images\/24.png",
             "collection_heading": "ESGOTO",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -140,7 +140,7 @@
             "image": "shopify:\/\/shop_images\/28.png",
             "collection_heading": "FERTIRRIGAÇÃO",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -151,7 +151,7 @@
             "image": "shopify:\/\/shop_images\/35.png",
             "collection_heading": "ÉCAROS SISTEMA SOLAR",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -162,7 +162,7 @@
             "image": "shopify:\/\/shop_images\/29.png",
             "collection_heading": "INDÚSTRIAS \/ PROCESSOS",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         }
@@ -183,6 +183,9 @@
         "collection_GcRjC7",
         "collection_X6rF4D"
       ],
+      "custom_css": [
+
+      ],
       "settings": {
         "section_visibility": "always",
         "carousel_type": "marquee",
@@ -193,7 +196,7 @@
         "highlight_style": "underline",
         "bg__color": "gradient",
         "heading_size": "h4",
-        "seo_heading": "h2",
+        "seo_heading": "h4",
         "heading_alignment": "text-center",
         "shape": "rounded",
         "customshapes": "shape1",
@@ -203,10 +206,10 @@
         "product_count": true,
         "color_scheme": "primary",
         "enable_gradient": false,
-        "top_space_desktop": 15,
-        "bottom_space_desktop": 15,
-        "top_space_mobile": 40,
-        "bottom_space_mobile": 40
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 5
       }
     },
     "2c215e5a-3a7b-4065-8435-4a65dacebe5f": {
@@ -406,19 +409,19 @@
             "overlay_opacity": 0,
             "text_color": "#000000",
             "description_color": "#000000",
-            "btn_bg_color": "#0B0E0D",
+            "btn_bg_color": "#0b0e0d",
             "btn_shadow_color": "#ececec",
             "btn_text_color": "#ffffff",
-            "btn_border_color": "#5C5B5B",
-            "btn_hover_color": "#0B0E0D",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
             "btn_hover_text_color": "#ffffff",
-            "btn_hover_border_color": "#5C5B5B",
-            "m_text_color": "#B3B3B3",
-            "m_description_color": "#B3B3B3",
-            "m_btn_bg_color": "#0B0E0D",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
             "m_btn_shadow_color": "#000000",
             "m_btn_text_color": "#ffffff",
-            "m_btn_border_color": "#B3B3B3"
+            "m_btn_border_color": "#b3b3b3"
           }
         },
         "slide_MeBKiR": {
@@ -449,19 +452,19 @@
             "overlay_opacity": 0,
             "text_color": "#000000",
             "description_color": "#000000",
-            "btn_bg_color": "#0B0E0D",
+            "btn_bg_color": "#0b0e0d",
             "btn_shadow_color": "#ececec",
             "btn_text_color": "#ffffff",
-            "btn_border_color": "#5C5B5B",
-            "btn_hover_color": "#0B0E0D",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
             "btn_hover_text_color": "#ffffff",
-            "btn_hover_border_color": "#5C5B5B",
-            "m_text_color": "#B3B3B3",
-            "m_description_color": "#B3B3B3",
-            "m_btn_bg_color": "#0B0E0D",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
             "m_btn_shadow_color": "#000000",
             "m_btn_text_color": "#ffffff",
-            "m_btn_border_color": "#B3B3B3"
+            "m_btn_border_color": "#b3b3b3"
           }
         },
         "slide_CAQnan": {
@@ -492,19 +495,19 @@
             "overlay_opacity": 0,
             "text_color": "#000000",
             "description_color": "#000000",
-            "btn_bg_color": "#0B0E0D",
+            "btn_bg_color": "#0b0e0d",
             "btn_shadow_color": "#ececec",
             "btn_text_color": "#ffffff",
-            "btn_border_color": "#5C5B5B",
-            "btn_hover_color": "#0B0E0D",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
             "btn_hover_text_color": "#ffffff",
-            "btn_hover_border_color": "#5C5B5B",
-            "m_text_color": "#B3B3B3",
-            "m_description_color": "#B3B3B3",
-            "m_btn_bg_color": "#0B0E0D",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
             "m_btn_shadow_color": "#000000",
             "m_btn_text_color": "#ffffff",
-            "m_btn_border_color": "#B3B3B3"
+            "m_btn_border_color": "#b3b3b3"
           }
         }
       },
