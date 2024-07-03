@@ -442,6 +442,13 @@
       "info": "To show icons on category menus, you have to add block \"Categories icon\"."
     },
     {
+      "type": "checkbox",
+      "id": "enable_icons_menu",
+      "default": false,
+      "label": "Enable icons for menu",
+      "info": "To show icons on menus, you have to add block \"Menus icon\"."
+    },
+    {
       "type": "select",
       "id": "menu_type",
       "default": "dropdown",
@@ -1329,6 +1336,1708 @@
     {
       "type": "categories_icon",
       "name": "t:sections.header.blocks.categories_icon.name",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_1.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_1",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_1",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_2.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_2",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_2",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_3.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_3",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_3",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_4.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_4",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_4",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_5.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_5",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_5",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_6.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_6",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_6",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_7.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_7",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_7",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_8.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_8",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_8",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_9.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_9",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_9",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_10.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_10",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_10",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_11.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_11",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_11",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_12.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_12",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_12",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_13.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_13",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_13",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_14.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_14",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_14",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.header.blocks.categories_icon.settings.header_15.label"
+        },
+        {
+          "type": "select",
+          "id": "icon_15",
+          "label": "t:sections.header.blocks.categories_icon.settings.icon.label",
+          "default": "none",
+          "options": [
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.none.label",
+              "value": "none"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.accessories.label",
+              "value": "accessories"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.camera.label",
+              "value": "camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.cap.label",
+              "value": "cap"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.dress.label",
+              "value": "dress"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.food-packet.label",
+              "value": "food-packet"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.crockery.label",
+              "value": "crockery"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.gaming.label",
+              "value": "gaming"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.headphone.label",
+              "value": "headphone"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.home-appliances.label",
+              "value": "home-appliances"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.hot-food.label",
+              "value": "hot-food"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.laptop.label",
+              "value": "laptop"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mic.label",
+              "value": "mic"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.mobile.label",
+              "value": "mobile"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.ruler.label",
+              "value": "ruler"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.shoes.label",
+              "value": "shoes"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.spy-camera.label",
+              "value": "spy-camera"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tab.label",
+              "value": "tab"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.thunder.label",
+              "value": "thunder"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.trouser.label",
+              "value": "trouser"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.t-shirt.label",
+              "value": "t-shirt"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.tv.label",
+              "value": "tv"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.vegan.label",
+              "value": "vegan"
+            },
+            {
+              "label": "t:sections.header.blocks.categories_icon.settings.icon.options.watch.label",
+              "value": "watch"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "svg_code_15",
+          "label": "t:sections.header.blocks.categories_icon.settings.svg_code.label"
+        }
+      ]
+    },
+    {
+      "type": "menu_icon",
+      "name": "Ícones do menu",
       "limit": 1,
       "settings": [
         {

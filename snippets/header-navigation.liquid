@@ -15,7 +15,9 @@
             <path d="M0 10H18V12H0V10Z" fill="currentColor" />
           </svg>
           <span>
-            {% if section.settings.menu_font_bold == true %}<strong>{% endif %}{{ section.settings.category_heading }}{% if section.settings.menu_font_bold == true %}</strong>{% endif %}
+            {% if section.settings.menu_font_bold == true %}<strong>{% endif -%}
+            {{- section.settings.category_heading -}}
+            {%- if section.settings.menu_font_bold == true %}</strong>{% endif %}
           </span>
           <svg
             class="angle-down"
@@ -60,7 +62,6 @@
                 class="categories-submenu-item{% if link.links.size > 0 or categoryMegaMenuData != blank %} sub-category-menu{% endif %}"
                 data-index="{{forloop.index}}"
               >
-             
                 <a href="{{link.url}}" class="categories-submenu-link" title="{{ link.title }}">
                   {% if imageSrc != '' %}
                     {% comment %}theme-check-disable ImgWidthAndHeight{% endcomment %}
@@ -97,16 +98,21 @@
                         <ul class="categories-inner-submenu-items">
                           {% for childLink in link.links %}
                             <li>
-                            
-                              <a href="{{ childLink.url }}" class="categories-inner-submenu-heading" title="{{ childLink.title }}">
+                              <a
+                                href="{{ childLink.url }}"
+                                class="categories-inner-submenu-heading"
+                                title="{{ childLink.title }}"
+                              >
                                 {{- childLink.title -}}
                               </a>
                               {% if childLink.links.size > 0 %}
                                 <ul>
                                   {% for grandChildLink in childLink.links %}
                                     <li class="categories-inner-submenu-item">
-                                       {% comment %} {% render 'header-icon-star' %} {% endcomment %}
-                                      <a href="{{ grandChildLink.url }}" title="{{ grandChildLink.title }}">{{ grandChildLink.title }}</a>
+                                      {% comment %} {% render 'header-icon-star' %} {% endcomment %}
+                                      <a href="{{ grandChildLink.url }}" title="{{ grandChildLink.title }}">
+                                        {{- grandChildLink.title -}}
+                                      </a>
                                     </li>
                                   {% endfor %}
                                 </ul>
@@ -130,9 +136,9 @@
   {% endif %}
   {% if section.settings.menu != blank or badgesData != blank %}
     <ul class="nav-menu-list list-inline">
-   
       {%- for link in section.settings.menu.links -%}
         {%- liquid
+          assign indexForIcon = forloop.index
           assign megaMenuBlocks = section.blocks | where: 'type', 'mega_menu'
           assign megaMenuStatus = false
           assign megaMenuData = ''
@@ -154,36 +160,35 @@
           {% endif %}
         >
           {% if link.links.size > 0 or megaMenuData != blank %}
-          <details class="custom-details-disclosure">
-            <summary class="nav-menu-link">
-              <a href="{{ link.url }}" title="{{ link.title }}">
-                {% if section.settings.menu_font_bold == true %}
-                <strong>
-                {% endif %}
+            <details class="custom-details-disclosure">
+              <summary class="nav-menu-link">
+                <a href="{{ link.url }}" title="{{ link.title }}">
+                  {% if section.settings.menu_font_bold == true %}
+                    <strong>
+                  {% endif %}
                   {{ link.title }}
                   {% if section.settings.menu_font_bold == true %}
-                </strong>
-              {% endif %}
-              </a>
-              {% if link.links.size > 0 or megaMenuData != blank %}
-                <svg
-                  width="8"
-                  height="8"
-                  viewBox="0 0 8 8"
-                  fill="none"
-                >
-                  <path d="M0 3H8V5H0V3Z" fill="currentColor" />
-                  <path d="M5 8.74279e-08L5 8H3L3 0L5 8.74279e-08Z" fill="currentColor" />
-                </svg>
-              {% endif %}
-            </summary>
+                    </strong>
+                  {% endif %}
+                </a>
+                {% if link.links.size > 0 or megaMenuData != blank %}
+                  <svg
+                    width="8"
+                    height="8"
+                    viewBox="0 0 8 8"
+                    fill="none"
+                  >
+                    <path d="M0 3H8V5H0V3Z" fill="currentColor" />
+                    <path d="M5 8.74279e-08L5 8H3L3 0L5 8.74279e-08Z" fill="currentColor" />
+                  </svg>
+                {% endif %}
+              </summary>
               {% if section.settings.menu_type == 'mega_menu' or megaMenuData != blank %}
                 <div class="nav-submenu nav-megamenu-container {{ section.settings.sub_menu_font}}-font {{ section.settings.submenu_font_size}}-font">
                   <div class="container">
                     <ul class="nav-megamenu-columns">
                       {% for childlink in link.links %}
                         <li>
-                       
                           <a
                             href="{{ childlink.url }}"
                             title="{{- childlink.title }}"
@@ -196,7 +201,7 @@
                             <ul role="menu">
                               {% for grandchild in childlink.links %}
                                 <li class="" role="none">
-                                 {% comment %} {% render 'header-icon-star' %} {% endcomment %}
+                                  {% comment %} {% render 'header-icon-star' %} {% endcomment %}
                                   <a
                                     href="{{ grandchild.url }}"
                                     title="{{ grandchild.title }}"
@@ -220,12 +225,11 @@
                 </div>
               {% else %}
                 <ul class="nav-submenu {{ section.settings.sub_menu_font}}-font {{ section.settings.submenu_font_size}}-font">
-                   
                   {% for childlink in link.links %}
                     <li>
                       <details class="nav-submenu-item{% if childlink.links.size > 0 %} has-children{% if section.settings.menu_type == 'dropdown' %} horizontal sub-menu-custom-details-disclosure{% endif %}{% endif %}">
                         <summary class="nav-submenu-link">
-                        {% comment %} {% render 'header-icon-star' %} {% endcomment %}
+                          {% comment %} {% render 'header-icon-star' %} {% endcomment %}
                           <a class="nav-submenu-link-inner" href="{{ childlink.url }}" title="{{ childlink.title }}">
                             {{- childlink.title }}
                           </a>
@@ -251,7 +255,7 @@
                           <ul class="nav-submenu inner {{ section.settings.submenu_font_size}}-font">
                             {% for grandchild in childlink.links %}
                               <li class="nav-submenu-item">
-                               {% comment %} {% render 'header-icon-star' %} {% endcomment %}
+                                {% comment %} {% render 'header-icon-star' %} {% endcomment %}
                                 <a
                                   class="nav-submenu-link"
                                   href="{{ grandchild.url }}"
@@ -265,38 +269,58 @@
                         {% endif %}
                       </details>
                     </li>
-               
-                   
                   {% endfor %}
                   {% if megaMenuData != blank %}
                     {{ megaMenuData }}
                   {% endif %}
                 </ul>
               {% endif %}
-          </details>
-        {% else %} 
-          <div class="custom-details-disclosure">
-            
-            <a href="{{ link.url }}" class="nav-menu-link" title="{{ link.title }}">
-                {% if section.settings.menu_font_bold == true %}
-                <strong>
+            </details>
+          {% else %}
+            <div class="custom-details-disclosure">
+              <a href="{{ link.url }}" class="nav-menu-link" title="{{ link.title }}">
+                {% if section.settings.enable_icons_menu %}
+                  {% for block in section.blocks %}
+                    {% case block.type %}
+                      {% when 'menu_icon' %}
+                        {% assign selected_icon_id = 'icon_' | append: indexForIcon %}
+                        {% assign icon_id = block.settings[selected_icon_id] %}
+
+                        {% assign selected_svg_id = 'svg_code_' | append: indexForIcon %}
+                        {% assign svg_id = block.settings[selected_svg_id] %}
+
+                        {% if svg_id != blank %}
+                          <span class="categories-menu-icon">{{ svg_id }}</span>
+                        {% else %}
+                          {% if icon_id != 'none' %}
+                            <span class="categories-menu-icon">
+                              {%- render 'category-icons', icon: icon_id -%}
+                            </span>
+                          {% endif %}
+                        {% endif %}
+                    {% endcase %}
+                  {% endfor %}
                 {% endif %}
-                  {{ link.title }}
-                  {% if section.settings.menu_font_bold == true %}
-                </strong>
-              {% endif %}
-            </a>
-          </div>
-        {% endif %}
+
+                {% if section.settings.menu_font_bold == true %}
+                  <strong>
+                {% endif %}
+                {{ link.title }}
+                {% if section.settings.menu_font_bold == true %}
+                  </strong>
+                {% endif %}
+              </a>
+            </div>
+          {% endif %}
         </li>
         {% comment %}
            <style>
              .custom-details-disclosure.open .nav-submenu li:nth-child({{forloop.index}}) {
                 transition-delay: {{ styleDelay }}s;
             }
-           </style>  
+           </style>
           {% assign styleDelay = styleDelay | plus:0.1 %}
-      {% endcomment %}
+        {% endcomment %}
       {% endfor %}
       {% liquid
         if badgesData != blank
