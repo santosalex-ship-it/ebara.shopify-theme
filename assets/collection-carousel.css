@@ -319,13 +319,19 @@
   }
 
   .collection-carousel-item {
-    padding: 0 20px;
-    width: calc(var(--inner-width) + 40px);
+    padding: 0 10px;
+    width: calc(var(--inner-width) + 80px);
     flex: 0 0 var(--inner-width);
+    align-items: center;
   }
 
   .collection-carousel-section .shapes-enabled .collection-carousel-title {
     font-size: var(--largeText);
+  }
+
+  .collection-carousel-title {
+    display: block;
+    min-width: calc(var(--inner-width) + 40px);
   }
 }
 
