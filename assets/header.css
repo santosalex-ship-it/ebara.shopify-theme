@@ -985,6 +985,17 @@ body.search-drawer-open:after {
   display: block;
 }
 
+.categories-menu-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.categories-menu-icon svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .inner-child,
 .inner-child ul ul {
   padding-left: 20px;
