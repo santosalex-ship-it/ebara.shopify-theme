@@ -602,7 +602,8 @@ p {
 .container-sm,
 .container-xs,
 .container-md,
-.shopify-policy__container {
+.shopify-policy__container,
+.shopify-block.shopify-app-block.sc-app-block .table-container {
     width: 100%;
     padding-right: 15px;
     padding-left: 15px;
@@ -1122,7 +1123,8 @@ html.js .js-hidden {
     .container-sm,
     .container-xs,
     .container-md,
-    .shopify-policy__container {
+    .shopify-policy__container,
+    .shopify-block.shopify-app-block.sc-app-block .table-container {
         padding-right: 20px;
         padding-left: 20px;
     }
@@ -1131,7 +1133,8 @@ html.js .js-hidden {
     .container-sm,
     .container-xs,
     .container-md,
-    .shopify-policy__container {
+    .shopify-policy__container,
+    .shopify-block.shopify-app-block.sc-app-block .table-container {
         max-width: 94%;
     }
 }
@@ -1414,7 +1417,8 @@ html.js .js-hidden {
 @media (min-width: 1441px) {
 
     .container,
-    .shopify-policy__container {
+    .shopify-policy__container,
+    .shopify-block.shopify-app-block.sc-app-block .table-container {
         max-width: 1680px;
     }
 
@@ -1436,7 +1440,9 @@ html.js .js-hidden {
 }
 
 @media (min-width: 1700px) {
-    .container {
+
+    .container,
+    .shopify-block.shopify-app-block.sc-app-block .table-container {
         max-width: 1830px;
     }
 }
