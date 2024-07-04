@@ -175,7 +175,7 @@
             "show_group_names": true,
             "maximum_rows": 10,
             "maximum_visible_products": 3,
-            "app_block_margin": 0,
+            "app_block_margin": 30,
             "app_block_max_width": "custom",
             "app_block_custom_max_width": 1200,
             "show_product_image": true,
