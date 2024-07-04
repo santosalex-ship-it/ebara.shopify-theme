@@ -120,7 +120,7 @@
           "type": "menu_icon",
           "settings": {
             "icon_1": "none",
-            "svg_code_1": "<svg width=\"12\" height=\"12\" viewbox=\"0 0 12 12\" fill=\"none\">\n                        <circle cx=\"6\" cy=\"6\" r=\"6\" fill=\"currentColor\"><\/circle>\n                        <path class=\"vertical\" d=\"M5 3H7V9H5V3Z\" fill=\"currentColor\"><\/path>\n                        <path d=\"M3 7L3 5L9 5L9 7L3 7Z\" fill=\"currentColor\"><\/path>\n                      <\/svg>",
+            "svg_code_1": "<svg width=\"12\" height=\"12\" viewbox=\"0 0 12 12\" fill=\"none\">\n                        <circle cx=\"6\" cy=\"6\" r=\"6\" fill=\"red\"><\/circle>\n                        <path class=\"vertical\" d=\"M5 3H7V9H5V3Z\" fill=\"red\"><\/path>\n                        <path d=\"M3 7L3 5L9 5L9 7L3 7Z\" fill=\"red\"><\/path>\n                      <\/svg>",
             "icon_2": "none",
             "svg_code_2": "",
             "icon_3": "none",
