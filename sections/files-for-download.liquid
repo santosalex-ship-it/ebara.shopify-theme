@@ -1,0 +1,55 @@
+{% liquid
+  assign manual = product.metafields.files.manual
+  assign measurements_and_dimensions = product.metafields.files.measurementsAndDimensions
+  assign parts_relation = product.metafields.files.partsRelation
+  assign curves = product.metafields.files.curves
+%}
+
+{% if manual or measurements_and_dimensions or parts_relation or curves %}
+  <style>
+    .files-for-download-selector {
+      padding: 10px 15px;
+      background-color: transparent;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-top: 15px;
+      color: #000;
+      position: relative;
+    }
+  </style>
+
+  <div class="container" style="margin-top: 1rem;margin-bottom: 1rem">
+    <p>ARQUIVOS PARA DOWNLOAD:</p>
+    <select
+      class="files-for-download-selector"
+      onchange="if (this.value !== 'Selecione') window.open(this.value, '_blank');"
+    >
+      <option>Selecione</option>
+      {% if manual %}
+        <option value="{{ manual | file_url }}">Manual</option>
+      {% endif %}
+      {% if measurements_and_dimensions %}
+        <option value="{{ measurements_and_dimensions | file_url }}">Medidas e Dimensões</option>
+      {% endif %}
+      {% if parts_relation %}
+        <option value="{{ parts_relation | file_url }}">Relação de Peças</option>
+      {% endif %}
+      {% if curves %}
+        <option value="{{ curves | file_url }}">Curvas</option>
+      {% endif %}
+    </select>
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Arquivos para dowload",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "class": "files-for-download-section",
+  "settings": [],
+  "presets": [{ "name": "Arquivos para download" }]
+}
+{% endschema %}
