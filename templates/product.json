@@ -159,6 +159,28 @@
         "bottom_space_mobile": 40
       }
     },
+    "1720189852d66800ef": {
+      "type": "apps",
+      "blocks": {
+        "spec_compare_specification_table_eMeRd6": {
+          "type": "shopify:\/\/apps\/spec-compare\/blocks\/specification-table\/a9d09772-f36d-4539-a4c4-7bd785bc12c0",
+          "settings": {
+            "product": "{{product}}",
+            "show_group_names": true,
+            "maximum_rows": 10,
+            "app_block_margin": 0,
+            "app_block_max_width": "full_width",
+            "app_block_custom_max_width": 800,
+            "append_parent_target_selector": ""
+          }
+        }
+      },
+      "block_order": [
+        "spec_compare_specification_table_eMeRd6"
+      ],
+      "settings": {
+      }
+    },
     "172011354173fafae3": {
       "type": "apps",
       "blocks": {
@@ -262,37 +284,15 @@
       "type": "apps",
       "settings": {
       }
-    },
-    "1720189852d66800ef": {
-      "type": "apps",
-      "blocks": {
-        "spec_compare_specification_table_eMeRd6": {
-          "type": "shopify:\/\/apps\/spec-compare\/blocks\/specification-table\/a9d09772-f36d-4539-a4c4-7bd785bc12c0",
-          "settings": {
-            "product": "{{product}}",
-            "show_group_names": true,
-            "maximum_rows": 10,
-            "app_block_margin": 0,
-            "app_block_max_width": "full_width",
-            "app_block_custom_max_width": 800,
-            "append_parent_target_selector": ""
-          }
-        }
-      },
-      "block_order": [
-        "spec_compare_specification_table_eMeRd6"
-      ],
-      "settings": {
-      }
     }
   },
   "order": [
     "breadcrumb",
     "main",
+    "1720189852d66800ef",
     "172011354173fafae3",
     "featured_collection_nxz6Tp",
     "related-products",
-    "1720189671de50116e",
-    "1720189852d66800ef"
+    "1720189671de50116e"
   ]
 }
