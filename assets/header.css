@@ -1347,7 +1347,7 @@ body.search-drawer-open:after {
   padding-left: 0;
 }
 
-@media (max-width: 1440px) {
+@media (min-width: 1440px) {
   .header-categories svg.bars-icon {
     margin-right: 9px;
   }
