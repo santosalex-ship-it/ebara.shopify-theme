@@ -997,6 +997,16 @@ body.search-drawer-open:after {
   display: block;
 }
 
+@media (min-width: 1440px) {
+  .categories-menu {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
 .categories-menu-icon {
   width: 40px;
   height: 40px;
@@ -1325,14 +1335,16 @@ body.search-drawer-open:after {
   position: relative;
 }
 
+@media (min-width: 1440px) {
+  .secondary-header .header-categories .header-categories-inner {
+    padding-right: 15px;
+  }
+}
+
 .secondary-header .header-categories .categories-menu {
   padding-top: 0;
   padding-bottom: 0;
   padding-left: 0;
-}
-
-.secondary-header .header-categories .header-categories-inner {
-  padding-right: 15px;
 }
 
 .header-categories svg.bars-icon {
@@ -1471,7 +1483,12 @@ body.search-drawer-open:after {
 .header-categories .header-categories-inner {
   border-right: 1px solid var(--categoriesBorder);
   padding-right: 10px;
-  margin-right: 30px;
+}
+
+@media (min-width: 1440px) {
+  .header-categories .header-categories-inner {
+    margin-right: 30px;
+  }
 }
 
 .header-top-wrap .localization-form .custom-select-button {
@@ -1530,7 +1547,13 @@ body.search-drawer-open:after {
 }
 
 .header-categories {
-  min-width: 250px;
+  min-width: 170px;
+}
+
+@media (min-width: 1440px) {
+  .header-categories {
+    min-width: 250px;
+  }
 }
 
 .mobileMenu {
