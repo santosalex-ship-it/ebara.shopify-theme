@@ -15,6 +15,7 @@
         alt="{{ section.settings.logo_right_text }}"
         width="inherit"
         height="inherit"
+        style="object-fit: contain;"
       >
     </picture>
   {% else %}
@@ -23,7 +24,7 @@
       alt="{{ section.settings.logo_right_text }}"
       class="header__heading-logo-right no-fit"
       srcset="/cdn/shop/files/logo-thebe.svg"
-      style="height: {{ logo_right_height }}px; width: auto;"
+      style="height: {{ logo_right_height }}px; width: auto;object-fit: contain;"
       width="inherit"
       height="inherit"
     >

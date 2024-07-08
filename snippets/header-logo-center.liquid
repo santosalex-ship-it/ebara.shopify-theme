@@ -15,6 +15,7 @@
         alt="{{ section.settings.logo_center_text }}"
         width="inherit"
         height="inherit"
+        style="object-fit: contain;"
       >
     </picture>
   {% else %}
@@ -23,7 +24,7 @@
       alt="{{ section.settings.logo_right_text }}"
       class="header__heading-logo-center no-fit"
       srcset="/cdn/shop/files/logo-antenna-shop.svg"
-      style="height: {{ logo_center_height }}px; width: auto;"
+      style="height: {{ logo_center_height }}px; width: auto;object-fit: contain;"
       height="inherit"
       width="inherit"
     >
