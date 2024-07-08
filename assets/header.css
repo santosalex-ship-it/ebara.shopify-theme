@@ -1330,12 +1330,6 @@ body.search-drawer-open:after {
   position: relative;
 }
 
-@media (min-width: 1440px) {
-  .secondary-header .header-categories .header-categories-inner {
-    padding-right: 15px;
-  }
-}
-
 .secondary-header .header-categories .categories-menu {
   padding-top: 0;
   padding-bottom: 0;
