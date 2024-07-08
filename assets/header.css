@@ -452,9 +452,11 @@ header .custom-select-button {
   width: calc(100% - 250px);
 }
 
-.secondary-header .nav-menu-list .nav-menu-item:first-child .nav-menu-link {
-  padding-left: 0;
-  margin-left: 0;
+@media (min-width: 1440px) {
+  .secondary-header .nav-menu-list .nav-menu-item:first-child .nav-menu-link {
+    padding-left: 0;
+    margin-left: 0;
+  }
 }
 
 /* transparent header css start */
