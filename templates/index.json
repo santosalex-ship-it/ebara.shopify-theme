@@ -401,6 +401,50 @@
             "background_color": "#ffffff",
             "background_gradient": ""
           }
+        },
+        "collection_MYNMtC": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/27.png",
+            "collection_heading": "LIMPEZAS DE CAIXAS DÁGUA",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_TfN3dC": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/26.png",
+            "collection_heading": "NEBULIZAÇÃO DE AVIÁRIOS \/ ESTUFAS",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_MGUHpt": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/20.png",
+            "collection_heading": "POÇOS SEMIARTESIANOS E ARTESIANOS",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
+        },
+        "collection_wjc7C4": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "image": "shopify:\/\/shop_images\/19.png",
+            "collection_heading": "POÇOS DE PONTEIRA \/ REDES DE BAIXA PRESSÃO",
+            "text_color": "#000000",
+            "background_color": "#FFFFFF",
+            "background_gradient": ""
+          }
         }
       },
       "block_order": [
@@ -417,7 +461,11 @@
         "collection_H4Wmn9",
         "collection_WLdkQk",
         "collection_GcRjC7",
-        "collection_X6rF4D"
+        "collection_X6rF4D",
+        "collection_MYNMtC",
+        "collection_TfN3dC",
+        "collection_MGUHpt",
+        "collection_wjc7C4"
       ],
       "custom_css": [
 
