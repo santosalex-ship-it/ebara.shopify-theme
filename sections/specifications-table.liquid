@@ -1,0 +1,91 @@
+<div class="container" style="margin-top: 1rem;margin-bottom: 1rem">
+  <table cellspacing="0" class="group Especificacoes">
+    <tbody>
+      {% if product.metafields.custom.power %}
+        <tr class="even">
+          <th class="name-field Potencia">Potência</th>
+          <td class="value-field Potencia">{{ product.metafields.custom.power }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.voltage %}
+        <tr class="even">
+          <th class="name-field Voltagem">Voltagem</th>
+          <td class="value-field Voltagem">{{ product.metafields.custom.voltage }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.protectionDegree %}
+        <tr class="even">
+          <th class="name-field Grau-de-protecao">Grau de proteção</th>
+          <td class="value-field Grau-de-protecao">{{ product.metafields.custom.protectionDegree }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.maximumFlow %}
+        <tr class="even">
+          <th class="name-field Vazao-Maxima">Vazão Máxima</th>
+          <td class="value-field Vazao-Maxima">{{ product.metafields.custom.maximumFlow }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.maximumPressure %}
+        <tr class="even">
+          <th class="name-field Pressao-Maxima">Pressão Máxima</th>
+          <td class="value-field Pressao-Maxima">{{ product.metafields.custom.maximumPressure }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.rotorMaterial %}
+        <tr class="even">
+          <th class="name-field Material-do-rotor">Material do rotor</th>
+          <td class="value-field Material-do-rotor">{{ product.metafields.custom.rotorMaterial }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.mechanicalSealMaterial %}
+        <tr class="even">
+          <th class="name-field Material-selo-mecanico">Material selo mecânico</th>
+          <td class="value-field Material-selo-mecanico">{{ product.metafields.custom.mechanicalSealMaterial }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.rotor %}
+        <tr class="even">
+          <th class="name-field Rotor">Rotor</th>
+          <td class="value-field Rotor">{{ product.metafields.custom.rotor }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.environment %}
+        <tr class="even">
+          <th class="name-field Ambiente">Ambiente</th>
+          <td class="value-field Ambiente">{{ product.metafields.custom.environment }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.motorSupplier %}
+        <tr class="even">
+          <th class="name-field Fornecedor-Motor">Fornecedor Motor</th>
+          <td class="value-field Fornecedor-Motor">{{ product.metafields.custom.motorSupplier }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.pumpModel %}
+        <tr class="even">
+          <th class="name-field Modelo-Bombas">Modelo de bombas</th>
+          <td class="value-field Modelo-Bombas">{{ product.metafields.custom.pumpModel }}</td>
+        </tr>
+      {% endif %}
+      {% if product.metafields.custom.phaseNumber %}
+        <tr class="even">
+          <th class="name-field Numero-de-Fase">Número de Fase</th>
+          <td class="value-field Numero-de-Fase">{{ product.metafields.custom.phaseNumber }}</td>
+        </tr>
+      {% endif %}
+    </tbody>
+  </table>
+</div>
+
+{% schema %}
+{
+  "name": "Tabela de Especificações",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "class": "specifications-table",
+  "settings": [],
+  "presets": [{ "name": "Tabela de Especificações" }]
+}
+{% endschema %}
