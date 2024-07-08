@@ -1549,7 +1549,7 @@ body.search-drawer-open:after {
 }
 
 .header-categories {
-  min-width: 170px;
+  min-width: 130px;
 }
 
 @media (min-width: 1440px) {
