@@ -164,6 +164,11 @@
       "settings": {
       }
     },
+    "specifications_table_MMAz49": {
+      "type": "specifications-table",
+      "settings": {
+      }
+    },
     "172011354173fafae3": {
       "type": "apps",
       "blocks": {
@@ -273,6 +278,7 @@
     "breadcrumb",
     "main",
     "files_for_download_8gDJzJ",
+    "specifications_table_MMAz49",
     "172011354173fafae3",
     "featured_collection_nxz6Tp",
     "related-products",
