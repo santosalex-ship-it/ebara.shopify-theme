@@ -92,6 +92,7 @@
               <ul class="list-unstyled">
                 {%- for link in section.settings.menu.links -%}
                   {%- liquid
+                    assign indexForIcon = forloop.index
                     assign megaMenuBlocks = section.blocks | where: 'type', 'mega_menu'
                     assign megaMenuStatus = false
                     assign megaMenuData = ''
@@ -108,6 +109,29 @@
                   <li class="nav-item">
                     <div class="nav-item-header {{ section.settings.menu_font_size}}-font">
                       <a href="{{ link.url }}" title="{{- link.title }}" tabindex="-1">
+                        {% if section.settings.enable_icons_menu %}
+                          {% for block in section.blocks %}
+                            {% case block.type %}
+                              {% when 'menu_icon' %}
+                                {% assign selected_icon_id = 'icon_' | append: indexForIcon %}
+                                {% assign icon_id = block.settings[selected_icon_id] %}
+
+                                {% assign selected_svg_id = 'svg_code_' | append: indexForIcon %}
+                                {% assign svg_id = block.settings[selected_svg_id] %}
+
+                                {% if svg_id != blank %}
+                                  <span class="categories-menu-icon">{{ svg_id }}</span>
+                                {% else %}
+                                  {% if icon_id != 'none' %}
+                                    <span class="categories-menu-icon">
+                                      {%- render 'category-icons', icon: icon_id -%}
+                                    </span>
+                                  {% endif %}
+                                {% endif %}
+                            {% endcase %}
+                          {% endfor %}
+                        {% endif %}
+
                         {{- link.title -}}
                       </a>
                       {% assign index = forloop.index %}
