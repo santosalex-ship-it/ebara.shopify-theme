@@ -288,6 +288,12 @@ header .customer-account-popup {
   font-size: var(--smallText);
 }
 
+@media (max-width: 1440px) {
+  .header-icon-wrapper span {
+    display: none;
+  }
+}
+
 .header-icons-account,
 .header-icons-partners {
   color: rgb(var(--linkColor));
