@@ -145,7 +145,7 @@ header+.announcement-bar {
   gap: 5px;
 }
 
-@media (max-width: 1440) {
+@media (max-width: 1440px) {
   .nav-menu-link {
     flex-direction: column;
   }
