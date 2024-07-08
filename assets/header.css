@@ -1347,8 +1347,10 @@ body.search-drawer-open:after {
   padding-left: 0;
 }
 
-.header-categories svg.bars-icon {
-  margin-right: 9px;
+@media (max-width: 1440px) {
+  .header-categories svg.bars-icon {
+    margin-right: 9px;
+  }
 }
 
 .header-categories summary .angle-down {
