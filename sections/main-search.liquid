@@ -117,7 +117,6 @@
                 autocomplete="off"
                 data-search-input
               >
-              <button type="reset" class="search__button search-clear" data-search-reset>{{"general.search.clear" | t }}</button>
             </form>
           </div>
           {% if search.performed %}
@@ -204,15 +203,15 @@
                               <span class="item-title">{{ item.object_type | capitalize }}</span>
                             </div>
                           {% elsif item.object_type == 'article' %}
-                          {%- liquid 
-                            if item.object_type.image != blank
-                           assign postImageRatio = 1 | divided_by: item.object_type.image.aspect_ratio | times: 100 | append: '%'
-                            else
-                           assign postImageRatio = 100 | append: '%'
-                          endif 
-                             assign placeholder_image_index = forloop.index0 | modulo: 3 | plus: 1 
-                             assign placeholder_image = 'blog-apparel-' | append: placeholder_image_index 
-                          %}
+                            {%- liquid
+                              if item.object_type.image != blank
+                                assign postImageRatio = 1 | divided_by: item.object_type.image.aspect_ratio | times: 100 | append: '%'
+                              else
+                                assign postImageRatio = 100 | append: '%'
+                              endif
+                              assign placeholder_image_index = forloop.index0 | modulo: 3 | plus: 1
+                              assign placeholder_image = 'blog-apparel-' | append: placeholder_image_index
+                            %}
                             {% render 'post-grid',
                               article: item,
                               placeholder_image: placeholder_image,
@@ -246,9 +245,11 @@
                       </span>
                       <div class="empty-card-content">
                         <h2 class="empty-card-heading">
-                          {{'templates.search.no_results_simple' | t }} “{{- search.terms -}}”.
+                          {{ 'templates.search.no_results_simple' | t }} “
+                          {{- search.terms -}}
+                          ”.
                         </h2>
-                        <p class="empty-card-desc">{{"templates.search.no_results_sub" | t }}</p>
+                        <p class="empty-card-desc">{{ 'templates.search.no_results_sub' | t }}</p>
                       </div>
                     </div>
                   {% endif %}

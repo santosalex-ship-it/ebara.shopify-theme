@@ -1,6 +1,6 @@
 .collection-carousel-section {
   overflow: hidden;
-  --inner-width: 80px;
+  --inner-width: 120px;
   z-index: 2;
   position: relative;
 }
@@ -344,7 +344,7 @@
 
 @media screen and (min-width:1025px) {
   .collection-carousel-section {
-    --inner-width: 80px;
+    --inner-width: 120px;
   }
 
   .collection-carousel-item {
@@ -425,7 +425,7 @@
 
 @media screen and (min-width:1441px) {
   .collection-carousel-section {
-    --inner-width: 80px;
+    --inner-width: 120px;
   }
 
   .collection-carousel-image {

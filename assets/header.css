@@ -954,9 +954,15 @@ body.search-drawer-open:after {
 
 .inner-side .tabcontent ul .nav-item a {
   display: flex;
+  align-items: center;
+  gap: 10px;
   width: 100%;
   color: rgb(var(--textColor));
   padding: 12px 15px;
+}
+
+.inner-side .tabcontent ul .nav-item a svg {
+  width: 100% !important;
 }
 
 .nav-item-header.active-bg {
@@ -1542,7 +1548,7 @@ body.search-drawer-open:after {
 
 @media (min-width: 1440px) {
   .header-categories {
-    min-width: 220px;
+    min-width: 175px;
   }
 }
 
