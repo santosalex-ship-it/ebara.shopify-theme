@@ -1343,11 +1343,16 @@ body.search-drawer-open:after {
 }
 
 .header-categories summary .angle-down {
-  /* margin-left: 20px; */
   position: absolute;
   right: 0;
   top: 50%;
   transform: translateY(-50%);
+}
+
+@media (min-width: 1440px) {
+  .header-categories summary .angle-down {
+    right: -5px;
+  }
 }
 
 .header-categories-wrapper {
@@ -1476,12 +1481,6 @@ body.search-drawer-open:after {
   padding-right: 10px;
 }
 
-@media (min-width: 1440px) {
-  .header-categories .header-categories-inner {
-    margin-right: 30px;
-  }
-}
-
 .header-top-wrap .localization-form .custom-select-button {
   padding: 7px 4px;
 }
@@ -1543,7 +1542,7 @@ body.search-drawer-open:after {
 
 @media (min-width: 1440px) {
   .header-categories {
-    min-width: 250px;
+    min-width: 220px;
   }
 }
 
