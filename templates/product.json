@@ -159,6 +159,11 @@
         "bottom_space_mobile": 40
       }
     },
+    "files_for_download_8gDJzJ": {
+      "type": "files-for-download",
+      "settings": {
+      }
+    },
     "172011354173fafae3": {
       "type": "apps",
       "blocks": {
@@ -267,6 +272,7 @@
   "order": [
     "breadcrumb",
     "main",
+    "files_for_download_8gDJzJ",
     "172011354173fafae3",
     "featured_collection_nxz6Tp",
     "related-products",
