@@ -997,7 +997,7 @@ body.search-drawer-open:after {
   display: block;
 }
 
-@media (min-width: 1440px) {
+@media (max-width: 1440px) {
   .categories-menu {
     display: flex;
     align-items: center;
