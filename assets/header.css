@@ -2321,7 +2321,7 @@ body.nav-open {
 
 @media screen and (max-width: 1599px) {
   .nav-menu-link {
-    padding: 12px 6px;
+    padding: 12px 8px;
   }
 }
 
