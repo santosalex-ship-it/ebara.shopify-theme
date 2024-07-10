@@ -137,7 +137,6 @@ header+.announcement-bar {
 .nav-menu-link {
   display: flex;
   padding: 15px 15px;
-  margin: 0 10px;
   font-size: 14px;
   color: var(--headerColor);
   font-family: var(--menuFontFamily);
@@ -145,9 +144,17 @@ header+.announcement-bar {
   gap: 5px;
 }
 
+@media (min-width: 1024px) {
+  .nav-menu-link {
+    max-width: 161px;
+    text-align: center;
+  }
+}
+
 @media (max-width: 1440px) {
   .nav-menu-link {
     flex-direction: column;
+    max-width: 110px;
   }
 }
 
