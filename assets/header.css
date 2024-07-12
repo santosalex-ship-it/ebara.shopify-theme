@@ -174,7 +174,7 @@ header+.announcement-bar {
   }
 }
 
-@media (max-width: 2000px) {
+@media (max-width: 2600px) {
   .nav-menu-link {
     flex-direction: column;
     max-width: 130px;
@@ -588,8 +588,9 @@ body.search-drawer-open:after {
 
 .nav-menu-title {
   display: flex;
-  align-items: flex-start;
+  align-items: flex-end;
   flex-grow: 1;
+  line-height: 1;
 }
 
 .custom-details-disclosure {
@@ -1040,7 +1041,7 @@ body.search-drawer-open:after {
   display: block;
 }
 
-@media (max-width: 2000px) {
+@media (max-width: 2600px) {
   .categories-menu {
     display: flex;
     align-items: center;
