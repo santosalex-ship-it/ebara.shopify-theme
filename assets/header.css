@@ -145,7 +145,7 @@ header+.announcement-bar {
   color: var(--headerColor);
   font-family: var(--menuFontFamily);
   align-items: center;
-  gap: 5px;
+  gap: 2px;
 }
 
 @media (min-width: 1024px) {
@@ -1388,10 +1388,12 @@ body.search-drawer-open:after {
 @media (min-width: 1440px) {
   .header-categories svg.bars-icon {
     margin-right: 9px;
+    height: 40px;
   }
 }
 
 .header-categories summary .angle-down {
+  display: none;
   position: absolute;
   right: 0;
   top: 50%;
