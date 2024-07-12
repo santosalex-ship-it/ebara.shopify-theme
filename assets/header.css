@@ -2169,7 +2169,7 @@ body.nav-open {
   .hamburger-promo-bades-item {
     padding: 20px 50px;
     display: flex;
-    gap: 10px;
+    gap: 11px;
   }
 
   .hamburger-promo-bades-item .header-custom-link svg {
