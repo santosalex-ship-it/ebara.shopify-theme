@@ -182,7 +182,7 @@
         "enable_icons_category_menu": true,
         "enable_icons_menu": true,
         "menu_type": "mega_menu",
-        "menu_items_alignment": "left",
+        "menu_items_alignment": "space-between",
         "menu_font": "heading",
         "menu_font_bold": false,
         "sub_menu_font": "body",
