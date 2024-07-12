@@ -34,16 +34,12 @@ header+.announcement-bar {
   align-items: center;
 }
 
-.header-logos-wrapper {
-  display: flex;
-  flex-grow: 1;
-  justify-content: space-evenly;
-}
-
-.header-block-center {
-  display: flex;
-  justify-content: center;
-  max-width: 200px;
+@media (max-width: 768px) {
+  .header-logos-wrapper {
+    display: flex;
+    flex-grow: 1;
+    justify-content: space-evenly;
+  }
 }
 
 .sticky.sticky-header-hidden {

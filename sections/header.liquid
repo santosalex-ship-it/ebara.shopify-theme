@@ -165,7 +165,6 @@
             render 'hamburger-menu', section: section
           endif
 
-          echo '<div class="header-logos-wrapper">'
           echo '<div class="header-block-left">'
 
           if section.settings.logo_alignment == 'left'
@@ -193,8 +192,6 @@
 
           echo '<div class="header-logo-right-mobile" style="display:none">'
           render 'header-logo-right', section: section
-          echo '</div>'
-
           echo '</div>'
 
           echo '<div class="header-block-right">'
