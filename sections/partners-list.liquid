@@ -4,28 +4,25 @@
     <div style="flex-grow: 1">
       {% unless shop.metaobjects.parceiros.values == empty %}
         <div class="partners-list-header">
-          <h2 class="partners-title">
-            ENCONTRE UM PARCEIRO
-          </h2>
+          <h2 class="partners-title">ENCONTRE UM PARCEIRO</h2>
 
-          <label for="partners-state-selector">
-            Localize um parceiro mais próximo
-          </label>
+          <label for="partners-state-selector"> Localize um parceiro mais próximo </label>
 
           <div class="partners-list-header-selectors">
             <select
               id="partners-list-state-selector"
               class="partners-list-state-selector"
-              onchange="handlePartnersStateSelector()">
+              onchange="handlePartnersStateSelector()"
+            >
               <option selected value="">Estado</option>
-              {% assign listed_states = "" | split: "," %}
+              {% assign listed_states = '' | split: ',' %}
 
               {% for parceiro in shop.metaobjects.parceiros.values %}
                 {% if listed_states contains parceiro.estado %}
                   {%- continue -%}
                 {% else %}
                   <option value="{{ parceiro.estado }}">{{ parceiro.estado }}</option>
-                  {% assign listed_states = listed_states | append: parceiro.estado | append: "," %}
+                  {% assign listed_states = listed_states | append: parceiro.estado | append: ',' %}
                 {% endif %}
               {% endfor %}
             </select>
@@ -34,7 +31,8 @@
               disabled
               id="partners-list-city-selector"
               class="partners-list-city-selector"
-              onchange="handlePartnersCitySelector()">
+              onchange="handlePartnersCitySelector()"
+            >
               <option selected value="">Cidade</option>
             </select>
           </div>
@@ -47,6 +45,7 @@
         <ul class="list-unstyled partners-list">
           {% paginate shop.metaobjects.parceiros.values by 150 %}
             {% assign partners = shop.metaobjects.parceiros.values %}
+            <div class="partners-total">TOTAL:&nbsp<span class="total-value"></span>&nbspPARCEIROS</div>
             {% for parceiro in partners %}
               <li
                 class="unstyled-link partners-list-item"
@@ -54,21 +53,22 @@
                 data-city="{{ parceiro.cidade }}"
                 data-longitude="{{ parceiro.longitude }}"
                 data-latitude="{{ parceiro.latitude }}"
-                data-image="{{ parceiro.imagem }}">
+                data-image="{{ parceiro.imagem }}"
+              >
                 <div class="partners-list-left">
                   {% render 'icon-pin' %}
                   <h3>{{ parceiro.nome }}</h3>
                 </div>
 
                 <div class="image-wrapper" style="display: none;">
-                  {% render 'lazy-image'
-                    , image: parceiro.imagem %}
+                  {% render 'lazy-image', image: parceiro.imagem %}
                 </div>
 
                 <div class="partners-list-center">
                   <p class="address">
                     {% for enderecoLine in parceiro.endereco.value %}
-                      {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
+                      {{ enderecoLine -}}
+                      {%- unless forloop.last %}<br>{% endunless %}
                     {% endfor %}
                   </p>
 
@@ -85,7 +85,10 @@
                 </div>
 
                 <div class="partners-list-right">
-                  <button class="show-on-map-button {% unless parceiro.longitude != blank and parceiro.latitude != blank %}invisible{% endunless %}" onclick="showOnMap({{ parceiro.latitude }}, {{ parceiro.longitude }})">
+                  <button
+                    class="show-on-map-button {% unless parceiro.longitude != blank and parceiro.latitude != blank %}invisible{% endunless %}"
+                    onclick="showOnMap({{ parceiro.latitude }}, {{ parceiro.longitude }})"
+                  >
                     Ver no mapa
                   </button>
                 </div>
@@ -100,22 +103,23 @@
 <script
   type="text/javascript"
   src="{{ 'partners-list.js' | asset_url }}"
-  defer="defer"></script>
+  defer="defer"
+></script>
 {% schema %}
-  {
-    "name": "Lista de Parceiros",
-    "tag": "section",
-    "disabled_on": {
-      "groups": ["header", "footer"]
-    },
-    "class": "partners-list-section",
-    "settings": [
-      {
-        "type": "text",
-        "id": "title",
-        "label": "t:global.general_labels.title"
-      }
-    ],
-    "presets": []
-  }
+{
+  "name": "Lista de Parceiros",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "class": "partners-list-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "t:global.general_labels.title"
+    }
+  ],
+  "presets": []
+}
 {% endschema %}

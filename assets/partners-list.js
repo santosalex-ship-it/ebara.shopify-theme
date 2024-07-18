@@ -98,6 +98,9 @@ const updateMapMarkers = () => {
     markers[i].setMap(null);
   }
 
+  const totalElement = document.querySelector('.partners-total .total-value');
+  totalElement.innerHTML = partnersListItems.length
+
   partnersListItems.forEach((branchListItem, i) => {
     const lat = parseFloat(branchListItem.getAttribute('data-latitude'));
     const lng = parseFloat(branchListItem.getAttribute('data-longitude'));
@@ -129,6 +132,9 @@ const initMap = async () => {
   });
 
   const partnersListItems = document.querySelectorAll('.partners-list li');
+
+  const totalElement = document.querySelector('.partners-total .total-value');
+  totalElement.innerHTML = partnersListItems.length
 
   partnersListItems.forEach(branchListItem => {
     const lat = parseFloat(branchListItem.getAttribute('data-latitude'));

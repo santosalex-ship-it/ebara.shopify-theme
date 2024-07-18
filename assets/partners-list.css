@@ -160,6 +160,13 @@
   pointer-events: none;
 }
 
+.partners-total {
+  display: flex;
+  justify-content: flex-end;
+  margin: 1rem 0;
+  color: #003f8f;
+}
+
 @media (min-width: 900px) {
   .partners-list-header-selectors {
     flex-direction: row;
