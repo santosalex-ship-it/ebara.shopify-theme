@@ -321,7 +321,7 @@
 
   .collection-carousel-item {
     padding: 0 10px;
-    width: calc(var(--inner-width) + 30px);
+    width: calc(var(--inner-width) + 40px);
     flex: 0 0 var(--inner-width);
     align-items: center;
   }
