@@ -2423,6 +2423,7 @@ body.nav-open {
 @media screen and (max-width: 1024px) {
   .primary-header-blocks {
     display: flex !important;
+    justify-content: space-between;
   }
 
   .header-nav-blocks {
@@ -2555,6 +2556,7 @@ body.nav-open {
 
   .primary-header-blocks .header-search {
     display: none !important;
+
   }
 
   .inner-side .tabcontent ul .nav-item a,

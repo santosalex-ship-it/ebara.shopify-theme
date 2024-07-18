@@ -1,6 +1,6 @@
 .collection-carousel-section {
   overflow: hidden;
-  --inner-width: 120px;
+  --inner-width: 140px;
   z-index: 2;
   position: relative;
 }
@@ -18,8 +18,8 @@
   display: flex;
   flex-direction: column;
   padding: 0 10px;
-  width: calc(var(--inner-width) + 20px);
-  flex: 0 0 calc(var(--inner-width) + 20px);
+  width: calc(var(--inner-width) + 10px);
+  flex: 0 0 calc(var(--inner-width) + 10px);
   align-items: center;
 }
 
@@ -76,8 +76,8 @@
   color: rgb(var(--background));
   border-radius: 100%;
   font-size: 10px;
-  min-width: 20px;
-  min-height: 20px;
+  min-width: 10px;
+  min-height: 10px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -320,8 +320,8 @@
   }
 
   .collection-carousel-item {
-    padding: 0 20px;
-    width: calc(var(--inner-width) + 80px);
+    padding: 0 10px;
+    width: calc(var(--inner-width) + 30px);
     flex: 0 0 var(--inner-width);
     align-items: center;
   }
@@ -345,11 +345,11 @@
 
 @media screen and (min-width:1025px) {
   .collection-carousel-section {
-    --inner-width: 120px;
+    --inner-width: 140px;
   }
 
   .collection-carousel-item {
-    padding: 0 20px;
+    padding: 0 10px;
   }
 
   .collection-carousel-image {
@@ -426,7 +426,7 @@
 
 @media screen and (min-width:1441px) {
   .collection-carousel-section {
-    --inner-width: 120px;
+    --inner-width: 140px;
   }
 
   .collection-carousel-image {
