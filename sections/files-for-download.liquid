@@ -22,7 +22,7 @@
     <p>ARQUIVOS PARA DOWNLOAD:</p>
     <select
       class="files-for-download-selector"
-      onchange="if (this.value !== 'Selecione') window.open(this.value, '_blank');"
+      onchange="handleChange(this)"
     >
       <option>Selecione</option>
       {% if manual %}
@@ -39,6 +39,18 @@
       {% endif %}
     </select>
   </div>
+  <script>
+    function handleChange(select) {
+      if (select.value !== 'Selecione') {
+        var newWindow = window.open(select.value, '_blank');
+        if (newWindow) {
+          newWindow.focus();
+        } else {
+          window.location.href = select.value;
+        }
+      }
+    }
+  </script>
 {% endif %}
 
 {% schema %}

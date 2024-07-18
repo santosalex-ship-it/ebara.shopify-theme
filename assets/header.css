@@ -2697,6 +2697,7 @@ body.nav-open {
 
   .customer-logo img {
     height: 34px !important;
+    width: auto;
   }
 }
 
