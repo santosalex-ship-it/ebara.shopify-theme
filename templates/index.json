@@ -878,7 +878,7 @@
       ],
       "settings": {
         "section_visibility": "always",
-        "collection_layout": "style2",
+        "collection_layout": "style1",
         "heading": "RECOMENDADOS",
         "highlight_style": "underline",
         "highlight_bg__color": "gradient",
