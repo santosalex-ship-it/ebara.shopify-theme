@@ -409,7 +409,7 @@
             "image": "shopify:\/\/shop_images\/27.png",
             "collection_heading": "LIMPEZAS DE CAIXAS DÁGUA",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -420,7 +420,7 @@
             "image": "shopify:\/\/shop_images\/26.png",
             "collection_heading": "NEBULIZAÇÃO DE AVIÁRIOS \/ ESTUFAS",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -431,7 +431,7 @@
             "image": "shopify:\/\/shop_images\/20.png",
             "collection_heading": "POÇOS SEMIARTESIANOS E ARTESIANOS",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -442,7 +442,7 @@
             "image": "shopify:\/\/shop_images\/19.png",
             "collection_heading": "POÇOS DE PONTEIRA \/ REDES DE BAIXA PRESSÃO",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -453,7 +453,7 @@
             "image": "shopify:\/\/shop_images\/18.png",
             "collection_heading": "RESIDENCIAL",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -464,7 +464,7 @@
             "image": "shopify:\/\/shop_images\/17.png",
             "collection_heading": "COMBATE A INCÊNDIO",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -475,7 +475,7 @@
             "image": "shopify:\/\/shop_images\/16.png",
             "collection_heading": "SANEAMENTO",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -486,7 +486,7 @@
             "image": "shopify:\/\/shop_images\/25.png",
             "collection_heading": "SISTEMAS DE LAVAGEM",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -497,7 +497,7 @@
             "image": "shopify:\/\/shop_images\/06.png",
             "collection_heading": "SISTEMA DE PRESSURIZAÇÃO",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         },
@@ -508,7 +508,7 @@
             "image": "shopify:\/\/shop_images\/30.png",
             "collection_heading": "SISTEMAS DE REFRIGERAÇÃO",
             "text_color": "#000000",
-            "background_color": "#FFFFFF",
+            "background_color": "#ffffff",
             "background_gradient": ""
           }
         }
@@ -656,7 +656,7 @@
           "settings": {
             "icon_list": "shipping",
             "icon": "",
-            "image_size": "medium",
+            "image_size": "small",
             "heading": "Add heading",
             "heading_size": "h6",
             "seo_heading": "h6",
@@ -740,13 +740,13 @@
         "heading_alignment": "text-center",
         "column_count": 4,
         "column_count_mobile": "2",
-        "show_border": true,
-        "column_background": true,
+        "show_border": false,
+        "column_background": false,
         "enable_card_shadow": true,
         "content_alignment": "text-center",
-        "icon_position": "left",
+        "icon_position": "top",
         "icon_size": "large",
-        "icon_background": true,
+        "icon_background": false,
         "color_scheme": "",
         "enable_gradient": false,
         "top_space_desktop": 10,
