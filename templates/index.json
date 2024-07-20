@@ -841,48 +841,48 @@
     "collection_tab_hHGdYw": {
       "type": "collection-tab",
       "blocks": {
-        "collection_9gcqew": {
-          "type": "collection",
-          "settings": {
-            "tab-heading": "SOLAR",
-            "collection": "ecaros-sistema-solar"
-          }
-        },
         "collection_9N9Wex": {
           "type": "collection",
           "settings": {
-            "tab-heading": "",
-            "collection": ""
+            "tab-heading": "PEÇAS",
+            "collection": "pecas"
+          }
+        },
+        "collection_9gcqew": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "SISTEMA SOLAR",
+            "collection": "ecaros-sistema-solar"
           }
         },
         "collection_PEJ4PW": {
           "type": "collection",
           "settings": {
-            "tab-heading": "Multiestágio",
-            "collection": "multiestagio"
+            "tab-heading": "PRESSURIZAÇÃO",
+            "collection": "sistema-de-pressurizacao"
           }
         },
         "collection_QEHkGQ": {
           "type": "collection",
           "settings": {
-            "tab-heading": "",
-            "collection": ""
+            "tab-heading": "INCÊNDIO",
+            "collection": "incendio-1"
           }
         }
       },
       "block_order": [
-        "collection_9gcqew",
         "collection_9N9Wex",
+        "collection_9gcqew",
         "collection_PEJ4PW",
         "collection_QEHkGQ"
       ],
       "settings": {
         "section_visibility": "always",
         "collection_layout": "style2",
-        "heading": "PARA VOCÊ!",
+        "heading": "RECOMENDADOS",
         "highlight_style": "underline",
         "highlight_bg__color": "gradient",
-        "heading_size": "h2",
+        "heading_size": "h4",
         "seo_heading": "h2",
         "heading_alignment": "text-left",
         "collection_style": "carousel",
@@ -894,7 +894,7 @@
         "hide_tab_heading": false,
         "slider_thumbnail": "only-arrow",
         "bg__color": "gradient",
-        "gradient_color": "linear-gradient(44deg, rgba(56, 78, 197, 1) 16%, rgba(14, 14, 14, 1) 46%, rgba(6, 51, 241, 1) 72%, rgba(1, 1, 13, 1) 90%)",
+        "gradient_color": "linear-gradient(44deg, rgba(56, 78, 197, 1) 16%, rgba(14, 14, 14, 1) 41%, rgba(6, 51, 241, 1) 64%, rgba(228, 42, 42, 1) 85%)",
         "solid_color": "#004290",
         "text_color": "#ffffff",
         "hover_text_color": "#e5e5e5",
