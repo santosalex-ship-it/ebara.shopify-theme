@@ -745,7 +745,7 @@
         "column_count": 4,
         "column_count_mobile": "2",
         "show_border": false,
-        "column_background": false,
+        "column_background": true,
         "enable_card_shadow": true,
         "content_alignment": "text-center",
         "icon_position": "top",
