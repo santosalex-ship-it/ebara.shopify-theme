@@ -658,15 +658,15 @@
             "icon": "",
             "image": "shopify:\/\/shop_images\/fabrica_2.png",
             "image_size": "large",
-            "heading": "LOJA OFICIAL DA FÁBRICA",
+            "heading": "LOJA DA FÁBRICA",
             "heading_size": "h6",
             "seo_heading": "h6",
-            "description": "SELLERS PARCEIROS",
+            "description": "MARKETPLACE COM SELLERS PARCEIROS",
             "column_border_color": "#d4d4d4",
             "column_shadow": "#d4d4d4",
             "column_background_color": "#ffffff",
             "icon_background_color": "#d4d4d4",
-            "text_color": "#000000",
+            "text_color": "#004290",
             "custom_icon_color": "#000000"
           }
         },
