@@ -656,7 +656,8 @@
           "settings": {
             "icon_list": "shipping",
             "icon": "",
-            "image_size": "small",
+            "image": "shopify:\/\/shop_images\/fabrica_2.png",
+            "image_size": "large",
             "heading": "Add heading",
             "heading_size": "h6",
             "seo_heading": "h6",
