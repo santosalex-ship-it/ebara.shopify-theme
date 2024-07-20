@@ -844,8 +844,8 @@
         "collection_9gcqew": {
           "type": "collection",
           "settings": {
-            "tab-heading": "Monoestágio",
-            "collection": "monoestagio"
+            "tab-heading": "SOLAR",
+            "collection": "ecaros-sistema-solar"
           }
         },
         "collection_9N9Wex": {
@@ -879,7 +879,7 @@
       "settings": {
         "section_visibility": "always",
         "collection_layout": "style2",
-        "heading": "Collection tab",
+        "heading": "PARA VOCÊ!",
         "highlight_style": "underline",
         "highlight_bg__color": "gradient",
         "heading_size": "h2",
@@ -893,17 +893,17 @@
         "tab_alignment": "left",
         "hide_tab_heading": false,
         "slider_thumbnail": "only-arrow",
-        "bg__color": "solid",
-        "gradient_color": "linear-gradient(320deg, rgba(56, 78, 197, 1) 16%, rgba(203, 68, 194, 1) 52%, rgba(255, 201, 104, 1) 87%)",
+        "bg__color": "gradient",
+        "gradient_color": "linear-gradient(44deg, rgba(56, 78, 197, 1) 16%, rgba(14, 14, 14, 1) 46%, rgba(6, 51, 241, 1) 72%, rgba(1, 1, 13, 1) 90%)",
         "solid_color": "#004290",
         "text_color": "#ffffff",
         "hover_text_color": "#e5e5e5",
         "color_scheme": "secondary",
-        "enable_gradient": false,
-        "top_space_desktop": 50,
-        "bottom_space_desktop": 50,
-        "top_space_mobile": 40,
-        "bottom_space_mobile": 40
+        "enable_gradient": true,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
       }
     },
     "9725c55a-a2c7-48dd-85c9-8252e52890a2": {
