@@ -882,7 +882,7 @@
         "heading": "RECOMENDADOS",
         "highlight_style": "underline",
         "highlight_bg__color": "gradient",
-        "heading_size": "h4",
+        "heading_size": "h3",
         "seo_heading": "h2",
         "heading_alignment": "text-left",
         "collection_style": "carousel",
