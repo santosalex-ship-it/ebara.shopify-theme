@@ -785,7 +785,7 @@
         "btn_text": "VEJA MAIS",
         "btn_link": "",
         "button_as_link": false,
-        "button_size": "medium",
+        "button_size": "small",
         "button_position": "center",
         "text__color": "",
         "counter_text__color": "",
