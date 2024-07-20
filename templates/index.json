@@ -666,7 +666,7 @@
             "column_shadow": "#d4d4d4",
             "column_background_color": "#ffffff",
             "icon_background_color": "#d4d4d4",
-            "text_color": "#004290",
+            "text_color": "#000000",
             "custom_icon_color": "#000000"
           }
         },
