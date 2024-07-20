@@ -878,7 +878,7 @@
       ],
       "settings": {
         "section_visibility": "always",
-        "collection_layout": "style1",
+        "collection_layout": "style2",
         "heading": "RECOMENDADOS",
         "highlight_style": "underline",
         "highlight_bg__color": "gradient",
@@ -895,7 +895,7 @@
         "slider_thumbnail": "only-arrow",
         "bg__color": "gradient",
         "gradient_color": "linear-gradient(44deg, rgba(56, 78, 197, 1) 16%, rgba(14, 14, 14, 1) 41%, rgba(6, 51, 241, 1) 64%, rgba(228, 42, 42, 1) 85%)",
-        "solid_color": "#004290",
+        "solid_color": "#0a5dbf",
         "text_color": "#ffffff",
         "hover_text_color": "#e5e5e5",
         "color_scheme": "secondary",
