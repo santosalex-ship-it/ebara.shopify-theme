@@ -654,14 +654,14 @@
         "icon_with_text_9bYGei": {
           "type": "icon-with-text",
           "settings": {
-            "icon_list": "shipping",
+            "icon_list": "user",
             "icon": "",
             "image": "shopify:\/\/shop_images\/fabrica_2.png",
             "image_size": "large",
-            "heading": "Add heading",
+            "heading": "LOJA OFICIAL DA FÁBRICA",
             "heading_size": "h6",
             "seo_heading": "h6",
-            "description": "Add short description for this block",
+            "description": "SELLERS PARCEIROS",
             "column_border_color": "#d4d4d4",
             "column_shadow": "#d4d4d4",
             "column_background_color": "#ffffff",
@@ -673,7 +673,7 @@
         "icon_with_text_i7JnPh": {
           "type": "icon-with-text",
           "settings": {
-            "icon_list": "shipping",
+            "icon_list": "eye",
             "icon": "",
             "image_size": "medium",
             "heading": "Add heading",
