@@ -975,7 +975,12 @@
         "section_visibility": "always",
         "hide_mob_icons": false,
         "product_list": [
-
+          "bomba-incendio-thi-13-1-0-cv-trifasico-220-380v-ip21-o1x91",
+          "bomba-incendio-thi-13-2-0-cv-trifasico-220-380v-ip21-o1x111",
+          "bomba-incendio-thsi-18-3-0-cv-orotor-128mm-trifasico-motor-weg-ip55-220-380-440v",
+          "bomba-incendio-thsi-18-3-0-cv-trifasico-220-380-440v-ip55-o1x128",
+          "bomba-incendio-thsi-18-5-0-cv-monofasico-220-440v-ip55-o1x147",
+          "bomba-incendio-thsi-18-5-0-cv-trifasico-220-380-440v-ip55-o1x147"
         ],
         "heading": "Products collage",
         "highlight_style": "underline",
