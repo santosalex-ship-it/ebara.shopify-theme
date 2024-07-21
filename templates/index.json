@@ -993,10 +993,10 @@
         "text_alignment": "text-left",
         "color_scheme": "secondary",
         "enable_gradient": false,
-        "top_space_desktop": 50,
-        "bottom_space_desktop": 65,
-        "top_space_mobile": 40,
-        "bottom_space_mobile": 40
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
       }
     },
     "testimonials_HRzV94": {
@@ -1097,17 +1097,17 @@
         "heading_qfBknY": {
           "type": "heading",
           "settings": {
-            "heading": "Rich text heading",
+            "heading": "EBARA BOMBAS AMERICA DO SUL LTDA",
             "highlight_style": "underline",
             "bg__color": "gradient",
-            "heading_size": "h2",
-            "seo_heading": "h2"
+            "heading_size": "h3",
+            "seo_heading": "h3"
           }
         },
         "text_Hz9LCV": {
           "type": "text",
           "settings": {
-            "text": "<p>Use this description about your brand with your customers.<\/p>"
+            "text": "<p>Ocupando posição de destaque no mercado nacional, as bombas e motores EBARA, são reconhecidos como produtos da mais alta qualidade e confiabilidade. A EBARA BOMBAS AMÉRICA DO SUL LTDA (EBAS) está sempre em busca de inovações que possam garantir a eficiência dos seus produtos focando em soluções sustentáveis, com o objetivo de obter o meio ambiente sadio, auxiliando nossos parceiros e clientes na melhor solução da aplicação de bombas centrífugas, para a movimentação de líquidos. A EBARA otimiza a atuação no mercado Sul Americano com a integração completa do portfólio, com os produtos da marca THEBE, já consolidada no território brasileiro, que continuará a fortalecer a marca de produtos globais EBARA. Os equipamentos dividem-se em conjuntos motobombas auto sustentáveis através de energia solar, com a linha Écaros, sistemas de pressurização utilizando controladores fluxostato, pressostato e inversor de frequência, motobombas vibratórias, submersíveis, periféricas, circuladoras, bomba para piscina, autoaspirantes, autoescorvantes, injetoras, motobombas monoestágio com rotor fechado, com rotor semiaberto, normalizadas, motobombas multiestágios, bomba booster, multiestágio vertical in-line, tratorizadas e motobombas acopladas a motor estacionário à combustão (gasolina ou diesel). Atuamos em todas as aplicações que necessitem da movimentação de líquidos através de bomba centrífuga, como o mercado de Construção Civil, Industrial, Agricultura, Saneamento, Distribuição de água, Tratamentos de Fluidos, Óleo e Gás, Mineração, Ar Condicionado, Combate a Incêndio, Siderurgia, Geração de Vapor, entre outros.<\/p><p>FIQUE POR DENTRO DAS <strong>NOVIDADES E OFERTAS <\/strong>EXCLUSIVAS<\/p>"
           }
         }
       },
@@ -1122,8 +1122,8 @@
         "content_postion": "center",
         "color_scheme": "",
         "enable_gradient": false,
-        "top_space_desktop": 40,
-        "bottom_space_desktop": 40,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
         "top_space_mobile": 10,
         "bottom_space_mobile": 10
       }
