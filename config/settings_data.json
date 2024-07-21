@@ -280,6 +280,12 @@
         "disabled": false,
         "settings": {
         }
+      },
+      "2952994247085788293": {
+        "type": "shopify:\/\/apps\/wapp-whatsapp-chat-button\/blocks\/app-embed\/f2297e5d-8d56-4ee7-9533-ce58e113872f",
+        "disabled": false,
+        "settings": {
+        }
       }
     },
     "color_schemes": {
