@@ -25,12 +25,12 @@
       "type": "cart",
       "settings": {
         "shipping_rates_calculator": true,
-        "color_scheme": "",
+        "color_scheme": "secondary",
         "enable_gradient": false,
-        "top_space_desktop": 70,
-        "bottom_space_desktop": 70,
-        "top_space_mobile": 40,
-        "bottom_space_mobile": 40
+        "top_space_desktop": 15,
+        "bottom_space_desktop": 15,
+        "top_space_mobile": 15,
+        "bottom_space_mobile": 15
       }
     }
   },
