@@ -13,7 +13,7 @@
       "type": "breadcrumb",
       "settings": {
         "section_visibility": "always",
-        "color_scheme": "",
+        "color_scheme": "secondary",
         "enable_gradient": false,
         "top_space_desktop": 20,
         "bottom_space_desktop": 20,
