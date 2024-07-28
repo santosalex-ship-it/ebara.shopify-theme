@@ -25,7 +25,7 @@
       "type": "cart",
       "settings": {
         "shipping_rates_calculator": true,
-        "color_scheme": "secondary",
+        "color_scheme": "primary",
         "enable_gradient": false,
         "top_space_desktop": 15,
         "bottom_space_desktop": 15,
