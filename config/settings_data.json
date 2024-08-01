@@ -308,6 +308,12 @@
           "utm_term": true,
           "ref": true
         }
+      },
+      "6096544053266484610": {
+        "type": "shopify:\/\/apps\/comparexpert\/blocks\/app-embed\/c855b225-94ed-4209-962c-0fcdc53b09bf",
+        "disabled": false,
+        "settings": {
+        }
       }
     },
     "color_schemes": {
