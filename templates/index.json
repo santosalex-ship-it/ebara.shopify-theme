@@ -372,7 +372,7 @@
         "collection_WLdkQk": {
           "type": "collection",
           "settings": {
-            "collection": "",
+            "collection": "fertirrigacao",
             "image": "shopify:\/\/shop_images\/28.png",
             "collection_heading": "FERTIRRIGAÇÃO",
             "text_color": "#000000",
@@ -383,7 +383,7 @@
         "collection_GcRjC7": {
           "type": "collection",
           "settings": {
-            "collection": "",
+            "collection": "ecaros-sistema-solar-1",
             "image": "shopify:\/\/shop_images\/35.png",
             "collection_heading": "ÉCAROS SISTEMA SOLAR",
             "text_color": "#000000",
