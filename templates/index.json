@@ -251,7 +251,7 @@
         "collection_yk6NV8": {
           "type": "collection",
           "settings": {
-            "collection": "",
+            "collection": "abastecimento-publico-de-agua",
             "image": "shopify:\/\/shop_images\/Torneira.png",
             "collection_heading": "ABASTECIMENTO DE ÁGUA",
             "text_color": "#000000",
@@ -262,7 +262,7 @@
         "collection_MFBtJw": {
           "type": "collection",
           "settings": {
-            "collection": "",
+            "collection": "acoplamento-em-motor-a-combustao",
             "image": "shopify:\/\/shop_images\/01.png",
             "collection_heading": "ACOPLAMENTO EM MOTOR A COMBUSTÃO",
             "text_color": "#000000",
