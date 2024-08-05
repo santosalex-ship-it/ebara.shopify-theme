@@ -449,7 +449,7 @@
         "collection_4xyVnU": {
           "type": "collection",
           "settings": {
-            "collection": "",
+            "collection": "residencial",
             "image": "shopify:\/\/shop_images\/18.png",
             "collection_heading": "RESIDENCIAL",
             "text_color": "#000000",
