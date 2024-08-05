@@ -328,7 +328,7 @@
         "collection_wNfnhn": {
           "type": "collection",
           "settings": {
-            "collection": "",
+            "collection": "chorume",
             "image": "shopify:\/\/shop_images\/21.png",
             "collection_heading": "CHORUME",
             "text_color": "#000000",
