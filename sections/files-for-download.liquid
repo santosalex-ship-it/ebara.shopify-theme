@@ -3,9 +3,11 @@
   assign measurements_and_dimensions = product.metafields.files.measurementsAndDimensions
   assign parts_relation = product.metafields.files.partsRelation
   assign curves = product.metafields.files.curves
+
+  assign curves_2 = product.metafields.custom.curvas2
 %}
 
-{% if manual or measurements_and_dimensions or parts_relation or curves %}
+{% if manual or measurements_and_dimensions or parts_relation or curves or curves_2 %}
   <style>
     .files-for-download-selector {
       padding: 10px 15px;
@@ -36,6 +38,9 @@
       {% endif %}
       {% if curves %}
         <option value="{{ curves | file_url }}">Curvas</option>
+      {% endif %}
+      {% if curves_2 %}
+        <option value="{{ curves_2 }}">Curvas 2</option>
       {% endif %}
     </select>
   </div>

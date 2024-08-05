@@ -47,22 +47,6 @@
     </li>
   {% endif %}
 
-  {% if section.settings.enable_search %}
-    <li class="header-icons{% if section.settings.header_style == 'logo_with_search_bar' and section.settings.enable_search %} d-block d-lg-none{% endif %} header-icons-search">
-      <a
-        class="header-icons-link search"
-        href="{{ routes.search_url }}"
-        aria-label="search"
-        data-search-open
-      >
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-          <rect width="22" height="22" fill="transparent"/>
-          <path d="M20.7097 19.3324L17.7419 16.3739L17.8817 16.191C19.172 14.5234 19.8495 12.5331 19.8495 10.4352C19.8495 5.22808 15.6237 1 10.4301 1C5.23656 1 1 5.22808 1 10.4352C1 15.6423 5.22581 19.8704 10.4301 19.8704C12.5269 19.8704 14.5054 19.1926 16.172 17.9123L16.3548 17.7725L16.4194 17.837L19.3118 20.731C19.6882 21.1076 20.3441 21.1076 20.7097 20.731C20.8925 20.5481 21 20.3007 21 20.0317C21 19.7628 20.8925 19.5261 20.7097 19.3324ZM10.4194 17.9016C6.30108 17.9016 2.95699 14.5557 2.95699 10.4352C2.95699 6.31469 6.31183 2.9688 10.4301 2.9688C14.5484 2.9688 17.8925 6.31469 17.8925 10.4352C17.8925 14.5557 14.5484 17.9016 10.4301 17.9016H10.4194Z" fill="currentColor"/>
-        </svg>
-      </a>
-    </li>
-  {% endif %}
-
   {% comment %} {% if section.settings.enable_account and shop.customer_accounts_enabled %} {% endcomment %}
 
   {% if section.settings.enable_account %}
