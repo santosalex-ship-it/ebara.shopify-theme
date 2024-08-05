@@ -317,7 +317,7 @@
         "collection_byfEnR": {
           "type": "collection",
           "settings": {
-            "collection": "",
+            "collection": "caldeiras",
             "image": "shopify:\/\/shop_images\/15.png",
             "collection_heading": "CALDEIRAS",
             "text_color": "#000000",
