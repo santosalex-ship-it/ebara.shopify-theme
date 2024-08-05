@@ -150,7 +150,7 @@ header+.announcement-bar {
   gap: 2px;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 991px) {
   .nav-menu-link {
     max-width: 161px;
     text-align: center;
@@ -1617,6 +1617,10 @@ body.search-drawer-open:after {
   position: relative;
 }
 
+.nav-item-header svg .fil0 {
+  fill: none !important;
+}
+
 body.nav-open .mobileMenu.active+#mobileMenu {
   transform: translate(0);
   pointer-events: all;
@@ -1803,7 +1807,7 @@ body.nav-open {
   }
 }
 
-@media (min-width: 1025px) {
+@media (min-width: 992px) {
 
   .nav-menu-link:hover,
   .nav-menu-link:hover>a,
@@ -2420,7 +2424,19 @@ body.nav-open {
   }
 }
 
-@media screen and (max-width: 1024px) {
+@media screen and (min-width: 992px) {
+  .header-icons-list .header-icons-search {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .header-icons-list .header-icons-search {
+    display: block !important;
+  }
+}
+
+@media screen and (max-width: 991px) {
   .primary-header-blocks {
     display: flex !important;
     justify-content: space-between;
@@ -2541,6 +2557,10 @@ body.nav-open {
 
   .header-icons-list .header-icons-search svg path {
     fill: #000 !important;
+  }
+
+  .header-icons-list .header-icons-search.desktop {
+    display: none !important;
   }
 
   .header-icon-wrapper span {
