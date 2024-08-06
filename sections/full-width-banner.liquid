@@ -1,0 +1,52 @@
+{{ 'full-width-banner.css' | asset_url | stylesheet_tag }}
+
+{% liquid
+  if section.settings.mobile_image
+    assign main_image_src = section.settings.mobile_image
+  else
+    assign main_image_src = section.settings.desktop_image
+  endif
+%}
+
+<div class="full-width-banner-wrapper">
+  <picture>
+    {% if section.settings.desktop_image %}
+      <source
+        srcset="{{ section.settings.desktop_image | image_url: width: '1920' }}"
+        media="(min-width: 769px)"
+      >
+    {% endif %}
+
+    <img
+      class="full-width-banner-image"
+      src="{{  main_image_src | image_url: width: '769' }}"
+      loading="lazy"
+      width="100%"
+      height="auto"
+    >
+  </picture>
+</div>
+
+{% schema %}
+{
+  "name": "Banner largura total",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "class": "full-width-banner-section",
+  "settings": [
+    {
+      "id": "mobile_image",
+      "type": "image_picker",
+      "label": "Imagem Mobile"
+    },
+    {
+      "id": "desktop_image",
+      "type": "image_picker",
+      "label": "Imagem Desktop"
+    }
+  ],
+  "presets": [{ "name": "Banner largura total" }]
+}
+{% endschema %}
