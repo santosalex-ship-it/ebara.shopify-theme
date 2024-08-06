@@ -1,5 +1,5 @@
-<div class="scheme-{{section.settings.color_scheme}} {% if section.settings.enable_gradient %} gradiant{% endif %} section-padding">
-  {% if section.settings.banner_image != blank or page.title %}
+{% if section.settings.banner_image != blank %}
+  <div class="scheme-{{section.settings.color_scheme}} {% if section.settings.enable_gradient %} gradiant{% endif %} section-padding">
     <div class="page-banner overlay-text {% if section.settings.banner_image != blank %}banner-height{% endif %}">
       {% if section.settings.banner_image != blank %}
         <div class="page-banner-image">
@@ -19,28 +19,28 @@
         </div>
       </div>
     </div>
-  {% endif %}
-  {% if page.content != blank and section.settings.page_content %}
-    <div class="page-banner-content-box">
-      <div class="{{ settings.layout_style }}">
-        <div class="page-banner-content">
-          <div class="page-description rte rict-text-editor-content page-content-item">
-            {{
-              page.content
-              | replace: '<p></p>', '<br/>'
-              | replace: '<h1></h1>', '<br/>'
-              | replace: '<h2></h2>', '<br/>'
-              | replace: '<h3></h3>', '<br/>'
-              | replace: '<h4></h4>', '<br/>'
-              | replace: '<h5></h5>', '<br/>'
-              | replace: '<h6></h6>', '<br/>'
-            }}
+    {% if page.content != blank and section.settings.page_content %}
+      <div class="page-banner-content-box">
+        <div class="{{ settings.layout_style }}">
+          <div class="page-banner-content">
+            <div class="page-description rte rict-text-editor-content page-content-item">
+              {{
+                page.content
+                | replace: '<p></p>', '<br/>'
+                | replace: '<h1></h1>', '<br/>'
+                | replace: '<h2></h2>', '<br/>'
+                | replace: '<h3></h3>', '<br/>'
+                | replace: '<h4></h4>', '<br/>'
+                | replace: '<h5></h5>', '<br/>'
+                | replace: '<h6></h6>', '<br/>'
+              }}
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  {% endif %}
-</div>
+    {% endif %}
+  </div>
+{% endif %}
 
 <style>
   #shopify-section-{{ section.id }}{
