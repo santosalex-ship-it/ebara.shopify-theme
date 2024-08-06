@@ -12,7 +12,6 @@
     "main-page": {
       "type": "main-page",
       "settings": {
-        "banner_image": "shopify:\/\/shop_images\/TERMOS_DE_USO.png",
         "desktop_height": "550px",
         "mobile_height": "350px",
         "heading_size": "h1",
@@ -31,6 +30,13 @@
         "bottom_space_mobile": 40
       }
     },
+    "full_width_banner_hzx4DK": {
+      "type": "full-width-banner",
+      "settings": {
+        "mobile_image": "shopify:\/\/shop_images\/TERMOS_DE_USO.png",
+        "desktop_image": "shopify:\/\/shop_images\/TERMOS_DE_USO.png"
+      }
+    },
     "institutional": {
       "type": "institutional",
       "settings": {
@@ -40,6 +46,7 @@
   },
   "order": [
     "main-page",
+    "full_width_banner_hzx4DK",
     "institutional"
   ]
 }
