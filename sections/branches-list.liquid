@@ -8,28 +8,25 @@
     <div>
       {% unless shop.metaobjects.filiais.values == empty %}
         <div class="branches-list-header">
-          <h2 class="branches-title">
-            CONHEÇA NOSSAS FÁBRICAS E FILIAIS
-          </h2>
+          <h2 class="branches-title">CONHEÇA NOSSAS FÁBRICAS E FILIAIS</h2>
 
-          <label for="branches-state-selector">
-            Localize a filial mais próxima de você!
-          </label>
+          <label for="branches-state-selector"> Localize a filial mais próxima de você! </label>
 
           <div class="branches-list-header-selectors">
             <select
               id="branches-list-state-selector"
               class="branches-list-state-selector"
-              onchange="handleBranchesStateSelector()">
+              onchange="handleBranchesStateSelector()"
+            >
               <option selected value="">Estado</option>
-              {% assign listed_states = "" | split: "," %}
+              {% assign listed_states = '' | split: ',' %}
 
               {% for filial in shop.metaobjects.filiais.values %}
                 {% if listed_states contains filial.estado %}
                   {%- continue -%}
                 {% else %}
                   <option value="{{ filial.estado }}">{{ filial.estado }}</option>
-                  {% assign listed_states = listed_states | append: filial.estado | append: "," %}
+                  {% assign listed_states = listed_states | append: filial.estado | append: ',' %}
                 {% endif %}
               {% endfor %}
             </select>
@@ -38,7 +35,8 @@
               disabled
               id="branches-list-city-selector"
               class="branches-list-city-selector"
-              onchange="handleBranchesCitySelector()">
+              onchange="handleBranchesCitySelector()"
+            >
               <option selected value="">Cidade</option>
             </select>
           </div>
@@ -73,21 +71,22 @@
                 data-city="{{ filial.cidade }}"
                 data-longitude="{{ filial.longitude }}"
                 data-latitude="{{ filial.latitude }}"
-                data-image="{{ filial.imagem }}">
+                data-image="{{ filial.imagem }}"
+              >
                 <div class="branches-list-left">
                   {% render 'icon-pin' %}
                   <h3>{{ filial.nome }}</h3>
                 </div>
 
                 <div class="image-wrapper" style="display: none;">
-                  {% render 'lazy-image'
-                    , image: filial.imagem %}
+                  {% render 'lazy-image', image: filial.imagem %}
                 </div>
 
                 <div class="branches-list-center">
                   <p class="address">
                     {% for enderecoLine in filial.endereco.value %}
-                      {{ enderecoLine }}{% unless forloop.last %}<br/>{% endunless %}
+                      {{ enderecoLine -}}
+                      {%- unless forloop.last %}<br>{% endunless %}
                     {% endfor %}
                   </p>
 
@@ -104,7 +103,10 @@
                 </div>
 
                 <div class="branches-list-right">
-                  <button class="show-on-map-button {% unless filial.longitude != blank and filial.latitude != blank %}invisible{% endunless %}" onclick="showOnMap({{ filial.latitude }}, {{ filial.longitude }})">
+                  <button
+                    class="show-on-map-button {% unless filial.longitude != blank and filial.latitude != blank %}invisible{% endunless %}"
+                    onclick="showOnMap({{ filial.latitude }}, {{ filial.longitude }})"
+                  >
                     Ver no mapa
                   </button>
                 </div>
@@ -116,19 +118,33 @@
     </div>
   </div>
 </div>
+
+<style>
+  #shopify-section-{{ section.id }}{
+    --padding-top: 70px;
+    --padding-bottom: 70px;
+  }
+  @media only screen and (max-width:767px) {
+    #shopify-section-{{ section.id }}{
+      --padding-top: 40px !important;
+      --padding-bottom: 40px !important;
+    }
+  }
+</style>
 <script
   type="text/javascript"
   src="{{ 'branches-list.js' | asset_url }}"
-  defer="defer"></script>
+  defer="defer"
+></script>
 {% schema %}
-  {
-    "name": "Lista de Filiais",
-    "tag": "section",
-    "disabled_on": {
-      "groups": ["header", "footer"]
-    },
-    "class": "branches-list-section",
-    "settings": [],
-    "presets": []
-  }
+{
+  "name": "Lista de Filiais",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "class": "branches-list-section",
+  "settings": [],
+  "presets": []
+}
 {% endschema %}

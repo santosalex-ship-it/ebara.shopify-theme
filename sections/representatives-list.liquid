@@ -7,14 +7,13 @@
     <div>
       {% unless shop.metaobjects.representantes.values == empty %}
         <div class="representative-header">
-          <label for="representatives-state-selector">
-            Selecione abaixo o estado mais próximo de você.
-          </label>
+          <label for="representatives-state-selector"> Selecione abaixo o estado mais próximo de você. </label>
 
           <select
             id="representatives-state-selector"
             class="representatives-state-selector"
-            onchange="handleRepresentativesStateSelector()">
+            onchange="handleRepresentativesStateSelector()"
+          >
             <option selected value="">Estado</option>
             <option value="ACRE">ACRE</option>
             <option value="ALAGOAS">ALAGOAS</option>
@@ -49,11 +48,14 @@
           {% paginate shop.metaobjects.representantes.values by 150 %}
             {% assign representatives = shop.metaobjects.representantes.values %}
             {% for representative in representatives %}
-              <li class="unstyled-link representatives-list-item" data-state="{{ representative.estado.value |  join: ','  }}">
+              <li
+                class="unstyled-link representatives-list-item"
+                data-state="{{ representative.estado.value |  join: ','  }}"
+              >
                 <div class="representatives-list-item-data">
                   <h3>{{ representative.nome }}</h3>
 
-                  {% if representative.atuacao != null and representative.atuacao != "" %}
+                  {% if representative.atuacao != null and representative.atuacao != '' %}
                     <div class="representatives-list-item-info">
                       <div>
                         {% render 'icon-bag' %}
@@ -62,7 +64,7 @@
                     </div>
                   {% endif %}
 
-                  {% if representative.endereco != null and representative.endereco != "" %}
+                  {% if representative.endereco != null and representative.endereco != '' %}
                     <div class="representatives-list-item-info">
                       <div>
                         {% render 'icon-pin' %}
@@ -71,7 +73,10 @@
                     </div>
                   {% endif %}
                 </div>
-                {% if representative.email != null and representative.email != "" or representative.telefone.value != empty %}
+                {% if representative.email != null
+                  and representative.email != ''
+                  or representative.telefone.value != empty
+                %}
                   <div class="representatives-list-item-contact">
                     <h6>Contatos</h6>
 
@@ -94,7 +99,7 @@
                       </div>
                     {% endunless %}
 
-                    {% if representative.email != null and representative.email != "" %}
+                    {% if representative.email != null and representative.email != '' %}
                       <div class="representatives-list-item-info">
                         <div>
                           {% render 'icon-email' %}
@@ -115,19 +120,34 @@
     </div>
   </div>
 </div>
+
+<style>
+  #shopify-section-{{ section.id }}{
+    --padding-top: 70px;
+    --padding-bottom: 70px;
+  }
+  @media only screen and (max-width:767px) {
+    #shopify-section-{{ section.id }}{
+      --padding-top: 40px !important;
+      --padding-bottom: 40px !important;
+    }
+  }
+</style>
+
 <script
   type="text/javascript"
   src="{{ 'representatives-list.js' | asset_url }}"
-  defer="defer"></script>
+  defer="defer"
+></script>
 {% schema %}
-  {
-    "name": "Lista de Representantes",
-    "tag": "section",
-    "disabled_on": {
-      "groups": ["header", "footer"]
-    },
-    "class": "representatives-list-section",
-    "settings": [],
-    "presets": []
-  }
+{
+  "name": "Lista de Representantes",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "class": "representatives-list-section",
+  "settings": [],
+  "presets": []
+}
 {% endschema %}
