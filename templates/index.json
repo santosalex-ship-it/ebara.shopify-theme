@@ -559,7 +559,7 @@
         "image_fit": "cover",
         "image_style": "adapt",
         "title_on_hover": false,
-        "product_count": true,
+        "product_count": false,
         "color_scheme": "primary",
         "enable_gradient": false,
         "top_space_desktop": 5,
