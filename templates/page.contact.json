@@ -1,9 +1,18 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
 {
   "sections": {
     "main-page": {
       "type": "main-page",
       "settings": {
-        "banner_image": "shopify:\/\/shop_images\/31343C.svg",
+        "banner_image": "shopify:\/\/shop_images\/CONTATO.png",
         "desktop_height": "300px",
         "mobile_height": "200px",
         "heading_size": "h1",
@@ -12,9 +21,9 @@
         "page_content": true,
         "color_scheme": "",
         "enable_gradient": false,
-        "banner_background_color": "#B3B3B3",
+        "banner_background_color": "#b3b3b3",
         "text_color": "",
-        "background_color": "#B3B3B3",
+        "background_color": "#b3b3b3",
         "background_opacity": 0.6,
         "top_space_desktop": 0,
         "bottom_space_desktop": 0,
