@@ -12,7 +12,8 @@
     "main-page": {
       "type": "main-page",
       "settings": {
-        "desktop_height": "550px",
+        "banner_image": "shopify:\/\/shop_images\/Frete.png",
+        "desktop_height": "300px",
         "mobile_height": "200px",
         "heading_size": "h1",
         "seo_heading": "h2",
