@@ -381,7 +381,7 @@
       "new_subtotal": "Novo subtotal",
       "note": "Encomende instruções especiais",
       "note_heading": "Adicione uma nota de pedido",
-      "checkout": "Confira",
+      "checkout": "FINALIZAR COMPRA",
       "view_cart": "Ver carrinho",
       "items": {
         "one": "{{ count }} item",
