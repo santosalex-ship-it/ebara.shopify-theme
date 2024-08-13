@@ -42,7 +42,7 @@
       assign menuStatus = true
       assign menuCount = menuCount | plus: 1
     endif
-    assign mainMenuStatus = false
+    assign mainMenuStatus = true
     if section.settings.menu != blank or badgesData != blank
       assign mainMenuStatus = true
     endif
@@ -51,12 +51,9 @@
     <div class="inner-side-outer">
       {% if menuCount > 1 %}
         <ul class="list-unstyled mobile-tabs-wrapper">
-          {% if mainMenuStatus %}
-            <li class="menu-tab active" data-tab="side-menu-wrapper">Menu</li>
-          {% endif %}
           {% if section.settings.category_heading != blank and section.settings.category_menu != blank %}
             <li
-              class="menu-tab{% if mainMenuStatus == false %} active{% endif %}"
+              class="menu-tab active"
               data-tab="mobile-category-menu-bar"
             >
               {{ section.settings.category_heading }}
@@ -87,7 +84,7 @@
 
       <div class="inner-side">
         {% if mainMenuStatus %}
-          <div class="side-menu-wrapper tabcontent active">
+          <div class="side-menu-wrapper tabcontent hidden">
             {% if section.settings.menu != blank %}
               <ul class="list-unstyled">
                 {%- for link in section.settings.menu.links -%}
@@ -222,7 +219,7 @@
           </div>
         {% endif %}
         {% if section.settings.category_heading != blank and section.settings.category_menu != blank %}
-          <div class="mobile-category-menu-bar tabcontent{% if section.settings.menu != blank %} hidden{% else %} active{% endif %}">
+          <div class="mobile-category-menu-bar tabcontent active">
             <ul class="list-unstyled">
               {%- for link in section.settings.category_menu.links -%}
                 {% liquid
