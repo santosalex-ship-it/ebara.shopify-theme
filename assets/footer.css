@@ -79,6 +79,22 @@
     }
 }
 
+.footer-warning-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.footer-warning-text p {
+    color: #77746f;
+    font-size: 12px;
+    font-weight: 300;
+    font-family: inherit;
+    line-height: 16px;
+    text-align: justify;
+    display: block;
+}
+
 .footer-middle,
 .footer-middle-bottom {
     display: flex;
@@ -92,6 +108,18 @@
     justify-content: space-between;
     padding-top: 0;
     margin: 0 0;
+}
+
+.footer-payment-flags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+.footer-payment-flags h6 {
+    white-space: nowrap;
 }
 
 .footer-block {
