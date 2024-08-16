@@ -15,15 +15,18 @@
               onchange="handlePartnersStateSelector()"
             >
               <option selected value="">Estado</option>
-              {% assign listed_states = '' | split: ',' %}
+              {% assign listed_states = '' %}
 
               {% for parceiro in shop.metaobjects.parceiros.values %}
                 {% if listed_states contains parceiro.estado %}
                   {%- continue -%}
                 {% else %}
-                  <option value="{{ parceiro.estado }}">{{ parceiro.estado }}</option>
                   {% assign listed_states = listed_states | append: parceiro.estado | append: ',' %}
                 {% endif %}
+              {% endfor %}
+              {% assign sorted_states = listed_states | split: ',' | sort %}
+              {% for state in sorted_states %}
+                <option value="{{ state }}">{{ state }}</option>
               {% endfor %}
             </select>
 
