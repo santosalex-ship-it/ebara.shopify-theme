@@ -1,11 +1,24 @@
 {% liquid
-  assign manual = product.metafields.custom.manual
-  assign measurements_and_dimensions = product.metafields.custom.measurementsAndDimensions
-  assign parts_relation = product.metafields.custom.partsRelation
-  assign curves = product.metafields.custom.curves
+  assign manual = product.metafields.custom.url_manual
+  assign measurements_and_dimensions = product.metafields.custom.url_medidas_e_dimens_es
+  assign parts_relation = product.metafields.custom.url_relacao_de_pecas
+  assign curves = product.metafields.custom.curvas2
+
+  assign manual_file = product.metafields.files.manual
+  assign measurements_and_dimensions_file = product.metafields.files.measurementsAndDimensions
+  assign parts_relation_file = product.metafields.files.partsRelation
+  assign curves_file = product.metafields.files.curves
 %}
 
-{% if manual or measurements_and_dimensions or parts_relation or curves %}
+{% if manual
+  or measurements_and_dimensions
+  or parts_relation
+  or curves
+  or manual_file
+  or measurements_and_dimensions_file
+  or parts_relation_file
+  or curves_file
+%}
   <style>
     .files-for-download-selector {
       padding: 10px 15px;
@@ -36,6 +49,18 @@
       {% endif %}
       {% if curves %}
         <option value="{{ curves | file_url }}">Curvas</option>
+      {% endif %}
+      {% if manual_file %}
+        <option value="{{ manual_file | file_url }}">Manual</option>
+      {% endif %}
+      {% if measurements_and_dimensions_file %}
+        <option value="{{ measurements_and_dimensions_file | file_url }}">Medidas e Dimensões</option>
+      {% endif %}
+      {% if parts_relation_file %}
+        <option value="{{ parts_relation_file | file_url }}">Relação de Peças</option>
+      {% endif %}
+      {% if curves_file %}
+        <option value="{{ curves_file | file_url }}">Curvas</option>
       {% endif %}
     </select>
   </div>
