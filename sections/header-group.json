@@ -50,6 +50,7 @@
         "announcement_PazGUP",
         "announcement_iz48Vh"
       ],
+      "disabled": true,
       "settings": {
         "home_page_only": false,
         "auto_rotate": false,
