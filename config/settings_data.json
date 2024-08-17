@@ -69,10 +69,11 @@
     "enable_shipping": false,
     "shipping_rate": "30",
     "recommended_popular_products": true,
-    "popular_heading": "COMPRE TAMBEM",
+    "popular_heading": "Aproveite!",
     "popular_product_list": [
       "bomba-incendio-thi-13-1-0-cv-trifasico-220-380v-ip21-o1x91",
-      "bomba-monoestagio-b-12-1-3-cv-monofasico-127-220-254v-ip21-o1x104"
+      "bomba-monoestagio-b-12-1-3-cv-monofasico-127-220-254v-ip21-o1x104",
+      "bomba-solar-tp-ci-540w-72v"
     ],
     "popular_btn_text": "",
     "popular_btn_link": "",
