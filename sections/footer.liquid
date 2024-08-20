@@ -91,6 +91,10 @@
                           {% endcapture %}
 
                           <div class="footer-block-image">
+                            {% if block.settings.image_title %}
+                              <h6 class="footer-block-heading">{{ block.settings.image_title }}</h6>
+                            {% endif %}
+
                             {% if block.settings.image_link != blank %}
                               <a href="{{ block.settings.image_link }}">
                                 {{ Block_image }}
@@ -196,16 +200,19 @@
               </div>
             {% endif %}
 
-            <div class="footer-payment-flags">
-              <h6>Pagamento</h6>
-              <img
-                src="/cdn/shop/files/bandeiras-pagamento.png"
-                alt=""
-                width="350"
-                height="29"
-                style="width:auto;height:unset;object-fit:contain;"
-              >
-            </div>
+            {% if section.settings.payment_methods != blank %}
+              <div class="footer-payment-flags">
+                <h6>Pagamento</h6>
+
+                <img
+                  src="{{ section.settings.payment_methods | image_url: width: 350 }}"
+                  alt=""
+                  width="unset"
+                  height="auto"
+                  style="width:auto;height:unset;object-fit:contain;"
+                >
+              </div>
+            {% endif %}
 
             <div class="footer-seals-block">
               <h6 class="footer-seals-block-heading">Site Seguro</h6>
@@ -571,6 +578,11 @@
       "label": "t:sections.footer.settings.enable_follow_on_shop.label"
     },
     {
+      "type": "image_picker",
+      "id": "payment_methods",
+      "label": "Imagens Pagamento"
+    },
+    {
       "type": "header",
       "content": "t:global.general_labels.background"
     },
@@ -653,6 +665,12 @@
           "type": "image_picker",
           "id": "block_image",
           "label": "t:global.general_labels.image"
+        },
+        {
+          "type": "text",
+          "id": "image_title",
+          "label": "Título imagem",
+          "default": "Baixe nosso App"
         },
         {
           "type": "url",
