@@ -82,7 +82,7 @@
     "enable_suggestions": false,
     "show_pages": false,
     "search_enable_gradient": false,
-    "enable_dl_mode_toggle": true,
+    "enable_dl_mode_toggle": false,
     "mode_color": "#ffffff",
     "mode_border": "#ffffff",
     "mode_Activeborder": "#ffffff",
