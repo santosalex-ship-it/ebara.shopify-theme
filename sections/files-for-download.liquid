@@ -38,29 +38,36 @@
       onchange="handleChange(this)"
     >
       <option>Selecione</option>
-      {% if manual %}
-        <option value="{{ manual | file_url }}">Manual</option>
+      {% if manual or manual_file %}
+        {% if manual %}
+          <option value="{{ manual }}">Manual</option>
+        {% else %}
+          <option value="{{ manual_file | file_url }}">Manual</option>
+        {% endif %}
       {% endif %}
-      {% if measurements_and_dimensions %}
-        <option value="{{ measurements_and_dimensions | file_url }}">Medidas e Dimensões</option>
+
+      {% if measurements_and_dimensions or measurements_and_dimensions_file %}
+        {% if measurements_and_dimensions %}
+          <option value="{{ measurements_and_dimensions }}">Medidas e Dimensões</option>
+        {% else %}
+          <option value="{{ measurements_and_dimensions_file | file_url }}">Medidas e Dimensões</option>
+        {% endif %}
       {% endif %}
-      {% if parts_relation %}
-        <option value="{{ parts_relation | file_url }}">Relação de Peças</option>
+
+      {% if parts_relation or parts_relation_file %}
+        {% if parts_relation %}
+          <option value="{{ parts_relation }}">Relação de Peças</option>
+        {% else %}
+          <option value="{{ parts_relation_file | file_url }}">Relação de Peças</option>
+        {% endif %}
       {% endif %}
-      {% if curves %}
-        <option value="{{ curves | file_url }}">Curvas</option>
-      {% endif %}
-      {% if manual_file %}
-        <option value="{{ manual_file | file_url }}">Manual</option>
-      {% endif %}
-      {% if measurements_and_dimensions_file %}
-        <option value="{{ measurements_and_dimensions_file | file_url }}">Medidas e Dimensões</option>
-      {% endif %}
-      {% if parts_relation_file %}
-        <option value="{{ parts_relation_file | file_url }}">Relação de Peças</option>
-      {% endif %}
-      {% if curves_file %}
-        <option value="{{ curves_file | file_url }}">Curvas</option>
+
+      {% if curves or curves_file %}
+        {% if curves %}
+          <option value="{{ curves }}">Curvas</option>
+        {% else %}
+          <option value="{{ curves_file | file_url }}">Curvas</option>
+        {% endif %}
       {% endif %}
     </select>
   </div>
