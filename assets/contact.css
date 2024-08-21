@@ -1,9 +1,33 @@
 .get-in-touch-form .form-group textarea {
-    min-height: 118px;
+  min-height: 118px;
 }
 
 @media (max-width:767px) {
   .get-in-touch-form .form-group textarea {
     min-height: 80px;
+  }
 }
+
+.accept-terms {
+  align-items: center;
+  display: flex;
+  gap: 5px;
+}
+
+.accept-terms-input {
+  width: auto;
+  min-height: unset;
+  background-color: transparent;
+  color: transparent;
+  cursor: pointer;
+}
+
+.accept-terms-text {
+  margin: 0;
+  cursor: pointer;
+}
+
+.accept-terms-text a {
+  text-decoration: underline;
+  color: #2056ae;
 }
