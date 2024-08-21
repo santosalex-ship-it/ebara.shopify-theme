@@ -149,8 +149,8 @@ button#cartUpdate {
 }
 
 .shipping-calculator-content {
-    display: grid;
-    grid-template-columns: 0.7fr 0.7fr .5fr .4fr;
+    display: flex;
+    grid-template-columns: 0.7fr 0.7fr;
     column-gap: 14px;
     align-items: flex-end;
 }
@@ -323,6 +323,7 @@ button#cartUpdate {
     0% {
         width: 0;
     }
+
     100% {
         width: var(--progressBarWidth);
     }
@@ -523,24 +524,28 @@ button#cartUpdate {
 }
 
 @media screen and (min-width:768px) {
+
     .cart-drawer-content-header,
     .cart-drawer-content-body,
     .cart-drawer-content-footer-inner,
     .order-note {
         padding: 20px 30px;
     }
+
     .leave-order-note {
         padding: 0 30px;
     }
 }
 
 @media screen and (min-width:1200px) {
+
     .cart-drawer-content-header,
     .cart-drawer-content-body,
     .cart-drawer-content-footer-inner,
     .order-note {
         padding: 25px 40px;
     }
+
     .leave-order-note {
         padding: 0 40px;
     }
@@ -550,17 +555,21 @@ button#cartUpdate {
     .cart-contents {
         padding-right: 45px;
     }
+
     .cart-checkout-wrapper {
         padding-left: 20px;
     }
+
     .cart-item-media {
         width: 70px;
         min-width: 70px;
     }
+
     .cart-item-details {
         width: calc(100% - 70px);
         padding-left: 15px;
     }
+
     .cart-details-item>div,
     .cart-header-item {
         padding: 0 15px;
@@ -573,6 +582,7 @@ button#cartUpdate {
         border-top: 1px solid rgb(var(--borderColor));
         margin-top: 30px;
     }
+
     .cart-contents {
         border-right: 0;
         padding: 0;
@@ -580,47 +590,59 @@ button#cartUpdate {
 }
 
 @media screen and (max-width:991px) {
+
     .cart-header-item.cart-header-price,
     .desktop-cart-item-prices,
     .cart-header-item.cart-header-remove,
     .desktop-item-remove {
         display: none;
     }
+
     .mobile-cart-item-prices,
     .cart-item-remove.mobile-item-remove {
         display: block;
     }
+
     .cart-item-quantity-wrapper {
         flex-wrap: wrap;
         align-content: flex-start;
     }
+
     .cart-item-quantity-inner {
         margin-bottom: 10px;
     }
+
     .cart-details-header {
         grid-template-columns: 1fr .5fr .5fr;
         margin-bottom: 30px;
     }
+
     .cart-details-item {
         grid-template-columns: 1fr .5fr .5fr;
     }
+
     .cart-checkout-wrapper {
         padding-left: 0px;
         padding-top: 30px;
         padding-bottom: 40px;
     }
+
     .cart-contents .form-cart {
         padding-right: 0;
     }
+
     .section-heading-wrapper {
         margin-bottom: 20px;
     }
+
     .shipping-calculator {
         padding-top: 20px;
     }
+
     .cart-recommandation-popup {
         display: none;
     }
+
     .cart-drawer-content {
         border-radius: var(--cardRadius);
     }
@@ -631,60 +653,75 @@ button#cartUpdate {
         display: block;
         margin: 10px 0 0 0;
     }
+
     .desktop-cart-item-quantity,
     .cart-header-item.cart-header-quantity {
         display: none;
     }
+
     .mobile-remove-btn {
         display: block;
         margin: 10px 0 0 0;
     }
+
     .cart-details-header {
         grid-template-columns: 1fr auto;
         padding: 10px 5px;
         border-radius: 6px;
     }
+
     .cart-details-item {
         grid-template-columns: 1fr .5fr;
         padding-bottom: 30px;
     }
+
     .cart-item-totals {
         text-align: right;
     }
+
     .cart-item-media {
         width: 60px;
         min-width: 60px;
     }
+
     .cart-item-details {
         width: calc(100% - 60px);
         padding-left: 15px;
     }
+
     .cart-details-item>div,
     .cart-header-item {
         padding: 0 5px;
     }
+
     .shipping-calculator-content {
-        grid-template-columns: 1fr;
-        column-gap: 0;
-        row-gap: 12px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
     }
+
     .cart-item-totals .product-price {
         justify-content: flex-end;
     }
+
     .btn-remove {
         margin-left: 0;
         width: auto;
         height: auto;
     }
+
     .remove-text {
         display: inline-block;
     }
+
     .btn-remove svg {
         display: none;
     }
+
     .cart-btn-container {
         padding-top: 15px;
     }
+
     .cart-details-item {
         align-items: flex-start;
     }

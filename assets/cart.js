@@ -25,12 +25,12 @@ Confettiful.prototype._renderConfetti = function () {
     const confettiSize = Math.floor(Math.random() * 3) + 7 + "px";
     const confettiBackground =
       this.confettiColors[
-        Math.floor(Math.random() * this.confettiColors.length)
+      Math.floor(Math.random() * this.confettiColors.length)
       ];
     const confettiLeft = Math.floor(Math.random() * this.el.offsetWidth) + "px";
     const confettiAnimation =
       this.confettiAnimations[
-        Math.floor(Math.random() * this.confettiAnimations.length)
+      Math.floor(Math.random() * this.confettiAnimations.length)
       ];
 
     confettiEl.classList.add(
@@ -101,7 +101,7 @@ function initATC(element, cartDrawer) {
       errorMessage.innerHTML = "";
       // giftCardErrors
     }
-    if(element.classList.contains('bundle-product-button')){
+    if (element.classList.contains('bundle-product-button')) {
       formParent = element.closest("[data-product-bundle-wrapper]");
     }
     addItemtoCart(form, formParent, element, cartDrawer);
@@ -249,7 +249,7 @@ function addItemtoCart(form, formParent, element, cartDrawer) {
               Quickview.style.display = "none";
             }, 300);
           }
-          if(Comparemodel){
+          if (Comparemodel) {
             if (Cartdrawer.classList.contains("sidebar-visible") && Comparemodel.querySelector(".compare-modal-content")) {
               Comparemodel.querySelector(
                 ".compare-modal-content"
@@ -258,7 +258,7 @@ function addItemtoCart(form, formParent, element, cartDrawer) {
           }
         }, 100);
         setTimeout(function () {
-          if(cartDrawer){
+          if (cartDrawer) {
             cartDrawer.classList.add("sidebar-visible");
           }
           setTimeout(function () {
@@ -283,13 +283,13 @@ function addItemtoCart(form, formParent, element, cartDrawer) {
         document.querySelector("body").classList.add("no-scroll");
         element.removeAttribute("disabled");
       }
-      if(document.querySelector('[data-cart-shipping]') && document.querySelector('[data-cart-shipping]').getAttribute('data-barwidth') == '100%'){
-        if(document.querySelector('.confetti-container-wrapper') && (localStorage.confettiEffect == 'false' || localStorage.confettiEffect == undefined )){
+      if (document.querySelector('[data-cart-shipping]') && document.querySelector('[data-cart-shipping]').getAttribute('data-barwidth') == '100%') {
+        if (document.querySelector('.confetti-container-wrapper') && (localStorage.confettiEffect == 'false' || localStorage.confettiEffect == undefined)) {
           window.confettiful = new Confettiful(document.querySelector('.confetti-container-wrapper'));
           localStorage.confettiEffect = "true";
           setTimeout(function () {
             clearInterval(confettiInterval)
-          },3000);
+          }, 3000);
         }
       }
     })
@@ -473,19 +473,19 @@ function cartContentUpdate(cart, sectionId) {
       }
       cartBody.querySelector("[data-cart-shipping-text]").textContent = updatedCartHtml.querySelector("[data-cart-shipping-text]").textContent;
       setTimeout(function () {
-        cartBody.querySelector("[data-cart-shipping-bar]").style.setProperty( "width",updatedCartHtml.querySelector("[data-cart-shipping]").dataset.barwidth);
+        cartBody.querySelector("[data-cart-shipping-bar]").style.setProperty("width", updatedCartHtml.querySelector("[data-cart-shipping]").dataset.barwidth);
         if (cartBody.querySelector("[data-cart-shipping-bar]").style.width == "100%") {
           setTimeout(function () {
             document
               .querySelector("[data-cart-shipping]")
               .classList.add("shipping-full");
-            if(document.querySelector('.confetti-container-wrapper') && (localStorage.confettiEffect == 'false' || localStorage.confettiEffect == undefined )){
+            if (document.querySelector('.confetti-container-wrapper') && (localStorage.confettiEffect == 'false' || localStorage.confettiEffect == undefined)) {
               window.confettiful = new Confettiful(document.querySelector('.confetti-container-wrapper'));
               localStorage.confettiEffect = "true";
             }
             setTimeout(function () {
               clearInterval(confettiInterval)
-            },3000);
+            }, 3000);
           }, 100);
         } else {
           document.querySelector("[data-cart-shipping]").classList.remove("shipping-full");
@@ -667,40 +667,70 @@ if (window.location.pathname.indexOf("/cart") > -1) {
   (function () {
     function shippingEstimates() {
       if (Shopify && Shopify.CountryProvinceSelector) {
-        var country = document.getElementById("shippingCountry");
-
-        if (!country) {
-          return false;
-        }
-        var shipping = new Shopify.CountryProvinceSelector(
-          "shippingCountry",
-          "address_province",
-          {
-            hideElement: "shippingProvinceContainer",
-          }
-        );
-
         setupEventListeners();
       }
     }
 
     function setupEventListeners() {
       var button = document.getElementById("getShippingEstimates");
-      if (button) {
-        button.addEventListener("click", (e) => {
-          e.preventDefault();
-          $("#shipping-wrapper-response")
-            .html("")
-            .removeClass("success")
-            .removeClass("error")
-            .hide();
-          var shippingAddress = {};
-          shippingAddress.zip = jQuery("#address_zip").val() || "";
-          shippingAddress.country = jQuery("#shippingCountry").val() || "";
-          shippingAddress.province = jQuery("#address_province").val() || "";
-          _getCartShippingRates(shippingAddress);
-        });
-      }
+      if (!button) return;
+
+      button.addEventListener("click", (e) => {
+        e.preventDefault();
+        $("#shipping-wrapper-response").html("").removeClass("success").removeClass("error").hide();
+
+        var shippingAddress = {};
+        shippingAddress.zip = document.getElementById("address_zip")?.value;
+        shippingAddress.country = "Brazil";
+
+        if (!shippingAddress.zip) return
+
+        try {
+          shippingAddress.province = fetchStateByZip(shippingAddress.zip)
+            .then(state => {
+              shippingAddress.province = state;
+              _getCartShippingRates(shippingAddress)
+            });
+        } catch (err) {
+          _onError(err)
+        }
+      });
+    }
+
+    const fetchStateByZip = async (zip) => {
+      const ufsStates = {
+        "AC": "Acre",
+        "AL": "Alagoas",
+        "AP": "Amapá",
+        "AM": "Amazonas",
+        "BA": "Bahia",
+        "CE": "Ceará",
+        "DF": "Distrito Federal",
+        "ES": "Espírito Santo",
+        "GO": "Goiás",
+        "MA": "Maranhão",
+        "MT": "Mato Grosso",
+        "MS": "Mato Grosso do Sul",
+        "MG": "Minas Gerais",
+        "PA": "Pará",
+        "PB": "Paraíba",
+        "PR": "Paraná",
+        "PE": "Pernambuco",
+        "PI": "Piauí",
+        "RJ": "Rio de Janeiro",
+        "RN": "Rio Grande do Norte",
+        "RS": "Rio Grande do Sul",
+        "RO": "Rondônia",
+        "RR": "Roraima",
+        "SC": "Santa Catarina",
+        "SP": "São Paulo",
+        "SE": "Sergipe",
+        "TO": "Tocantins"
+      };
+
+      const response = await fetch(`https://viacep.com.br/ws/${zip}/json/`);
+      const data = await response.json();
+      return ufsStates[data.uf];
     }
 
     var _getCartShippingRates = function (shippingAddress) {
@@ -733,16 +763,24 @@ if (window.location.pathname.indexOf("/cart") > -1) {
         .addClass("error")
         .show();
     };
+    function formatDateToBR(date) {
+      const day = String(date.getDate()).padStart(2, '0');
+      const month = String(date.getMonth() + 1).padStart(2, '0');
+      const year = date.getFullYear();
+
+      return `${day}/${month}/${year}`;
+    }
     var _render = function (response) {
       if (response && response.length > 0) {
         var html = '<p class="success-text success">';
-        response.forEach(function (shipping) {
-          html += `<span><strong>${
-            shipping.name
-          }:</strong>${Shopify.formatMoney(
-            shipping.price * 100,
-            moneyFormat
-          )}</span>`;
+        response.forEach(shipping => {
+          html += `
+            <span>
+              <strong>${shipping.name}: </strong>
+              ${Shopify.formatMoney(shipping.price * 100, moneyFormat)}
+              ${shipping.delivery_date ? `, ${formatDateToBR(delivery_date)}` : ''}
+            </span>
+          `;
         });
         html += "</p>";
         $("#shipping-wrapper-response").html(html).addClass("success").show();

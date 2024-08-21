@@ -6,7 +6,8 @@
         <svg
           width="10"
           viewBox="0 0 13 8"
-          fill="none">
+          fill="none"
+        >
           <path
             d="M7.06407 6.82376L7.07367 6.81456L11.8888 2.21181L11.8888 2.21185L11.8916 2.209C12.2013 1.89343 12.2052 1.40272 11.8889 1.09933L11.8889 1.09932C11.5771 0.800222 11.0562 0.800233 10.7443 1.09931L10.7443 1.09932L6.5 5.17036L2.2557 1.09932L2.25574 1.09928L2.25294 1.09675C1.92695 0.802429 1.42435 0.798882 1.11108 1.09931L1.11107 1.09932C0.794808 1.40267 0.798712 1.89337 1.10837 2.20899L1.10833 2.20903L1.11107 2.21166L5.91945 6.82376L5.91941 6.8238L5.92221 6.82632C6.2482 7.12065 6.7508 7.12419 7.06407 6.82376Z"
             fill="currentColor"
@@ -16,7 +17,10 @@
       </span>
     </summary>
     <div class="shipping-calculator-content">
-      <div class="shipping-calculator-cell">
+      <div
+        class="shipping-calculator-cell"
+        style="display:none;"
+      >
         <label for="shippingCountry">{{ 'sections.cart.country' | t }}</label>
         <select
           class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
@@ -26,20 +30,23 @@
           name="address[country]"
           data-default="{% if shop.customer_accounts_enabled and customer %}{{ customer.default_address.country }}{% else %}{{ shop.address.country}}{% endif %}"
           autocomplete="country"
-          placeholder="country">
+          placeholder="country"
+        >
           {{ country_option_tags }}
         </select>
       </div>
       <div
         class="shipping-calculator-cell"
         id="shippingProvinceContainer"
-        style="display:none;">
+        style="display:none;"
+      >
         <label class="address_province" for="address_province">{{ 'sections.cart.province' | t }}</label>
         <select
           class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
           id="address_province"
           name="address[province]"
-          data-default="{% if shop.customer_accounts_enabled and customer and customer.default_address.province != '' %}{{ customer.default_address.province }}{% endif %}"></select>
+          data-default="{% if shop.customer_accounts_enabled and customer and customer.default_address.province != '' %}{{ customer.default_address.province }}{% endif %}"
+        ></select>
       </div>
       <div class="shipping-calculator-cell">
         <label for="address_zip">{{ 'sections.cart.zipcode' | t }}</label>
@@ -50,18 +57,20 @@
           name="address[zip]"
           placeholder="CEP"
           {% if shop.customer_accounts_enabled and customer %}
-          value="{{ customer.default_address.zip }}"
-          {% endif %}>
+            value="{{ customer.default_address.zip }}"
+          {% endif %}
+        >
       </div>
       <div class="shipping-calculator-cell">
         <button
           type="button"
           id="getShippingEstimates"
-          class="secondary-button button medium-btn btn-block{% if settings.enable_button_shadow %} button-shadow{% endif %}">
+          class="secondary-button button medium-btn btn-block{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+        >
           {{ 'sections.cart.get_estimate' | t }}
         </button>
       </div>
-      <div id="shipping-wrapper-response" style="display:none;"></div>
     </div>
+    <div id="shipping-wrapper-response" style="display:none;"></div>
   </details>
 </div>
