@@ -53,7 +53,9 @@
         "top_space_desktop": 70,
         "bottom_space_desktop": 70,
         "top_space_mobile": 40,
-        "bottom_space_mobile": 40
+        "bottom_space_mobile": 40,
+        "terms_link": "shopify:\/\/pages\/termo-de-uso",
+        "open_new_tab_terms_link": false
       }
     }
   },
