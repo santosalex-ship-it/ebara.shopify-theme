@@ -78,7 +78,7 @@
             <formgroup class="form-group">
               <label for="ContactNumber">{{ 'templates.contact.form.phone' | t }} *</label>
               <input
-                type="number"
+                type="tel"
                 class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
                 name="contact[number]"
                 id="ContactNumber"
@@ -87,6 +87,62 @@
                 placeholder="{{ 'templates.contact.form.phone' | t }}"
                 required
               >
+            </formgroup>
+          </div>
+          <div class="col-12 col-sm-6 col-md-6">
+            <formgroup class="form-group">
+              <label for="ContactState">Estado</label>
+              <select
+                id="ContactState"
+                name="contact[state]"
+                placeholder="Estado"
+                aria-required="true"
+                required
+                onchange="handleContactStateSelector()"
+              >
+                <option selected value="" disabled>Estado</option>
+                <option value="ACRE">ACRE</option>
+                <option value="ALAGOAS">ALAGOAS</option>
+                <option value="AMAPÁ">AMAPÁ</option>
+                <option value="AMAZONAS">AMAZONAS</option>
+                <option value="BAHIA">BAHIA</option>
+                <option value="DISTRITO FEDERAL">DISTRITO FEDERAL</option>
+                <option value="ESPÍRITO SANTO">ESPÍRITO SANTO</option>
+                <option value="GOIÁS">GOIÁS</option>
+                <option value="MARANHÃO">MARANHÃO</option>
+                <option value="MATO GROSSO">MATO GROSSO</option>
+                <option value="MATO GROSSO DO SUL">MATO GROSSO DO SUL</option>
+                <option value="MINAS GERAIS">MINAS GERAIS</option>
+                <option value="PARANÁ">PARANÁ</option>
+                <option value="PARAÍBA">PARAÍBA</option>
+                <option value="PARÁ">PARÁ</option>
+                <option value="PERNAMBUCO">PERNAMBUCO</option>
+                <option value="PIAUÍ">PIAUÍ</option>
+                <option value="RIO DE JANEIRO">RIO DE JANEIRO</option>
+                <option value="RIO GRANDE DO NORTE">RIO GRANDE DO NORTE</option>
+                <option value="RIO GRANDE DO SUL">RIO GRANDE DO SUL</option>
+                <option value="RONDÔNIA">RONDÔNIA</option>
+                <option value="RORAIMA">RORAIMA</option>
+                <option value="SANTA CATARINA">SANTA CATARINA</option>
+                <option value="SERGIPE">SERGIPE</option>
+                <option value="SÃO PAULO">SÃO PAULO</option>
+                <option value="TOCANTINS">TOCANTINS</option>
+              </select>
+            </formgroup>
+          </div>
+          <div class="col-12 col-sm-6 col-md-6">
+            <formgroup class="form-group">
+              <label for="ContactCity">Cidade</label>
+              <select
+                id="ContactCity"
+                name="contact[city]"
+                placeholder="Cidade"
+                aria-required="true"
+                required
+                disabled
+              >
+                <option selected value="" disabled>Cidade</option>
+              </select>
             </formgroup>
           </div>
           <div class="col-12">
@@ -101,10 +157,33 @@
               ></textarea>
             </formgroup>
           </div>
+          {% if section.settings.terms_link %}
+            <div class="col-12">
+              <div class="accept-terms">
+                <input
+                  required
+                  id="accept-terms"
+                  type="checkbox"
+                  class="accept-terms-input"
+                >
+                <label for="accept-terms" class="accept-terms-text"
+                  >Li e aceito os
+                  <a
+                    href="{{ section.settings.terms_link }}"
+                    {% if section.settings.open_new_tab_terms_link == true %}
+                      target="_blank"
+                    {% endif %}
+                    >Termos de uso</a
+                  ></label
+                >
+              </div>
+            </div>
+          {% endif %}
           <div class="col-12 text-right">
             <button
               type="submit"
               class="button medium-btn post-btn{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+              style="transform: translateX(-2px);"
             >
               {{ 'templates.contact.form.send' | t }}
             </button>
@@ -163,21 +242,11 @@
   {% endif %}
 </style>
 
-<script>
-  document.getElementById('ContactCPF').addEventListener('input', function (e) {
-    let value = e.target.value.replace(/\D/g, '');
-
-    if (value.length > 11) {
-      value = value.slice(0, 11);
-    }
-
-    value = value.replace(/(\d{3})(\d)/, '$1.$2');
-    value = value.replace(/(\d{3})(\d)/, '$1.$2');
-    value = value.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
-
-    e.target.value = value;
-  });
-</script>
+<script
+  type="text/javascript"
+  src="{{ 'contact.js' | asset_url }}"
+  defer="defer"
+></script>
 
 {% schema %}
 {
@@ -397,6 +466,16 @@
       "min": 0,
       "max": 100,
       "step": 5
+    },
+    {
+      "type": "url",
+      "id": "terms_link",
+      "label": "Link termos de uso"
+    },
+    {
+      "type": "checkbox",
+      "id": "open_new_tab_terms_link",
+      "label": "Abrir em nova aba"
     }
   ],
   "presets": [
