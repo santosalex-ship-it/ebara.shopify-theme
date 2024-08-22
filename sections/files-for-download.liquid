@@ -28,6 +28,7 @@
       margin-top: 15px;
       color: #000;
       position: relative;
+      width: auto !important;
     }
   </style>
 
@@ -36,6 +37,7 @@
     <select
       class="files-for-download-selector"
       onchange="handleChange(this)"
+      style="width: auto;"
     >
       <option>Selecione</option>
       {% if manual or manual_file %}
