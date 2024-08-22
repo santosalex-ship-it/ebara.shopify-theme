@@ -300,18 +300,15 @@
       {% endcase %}
     {% endfor %}
   {% endcapture %}
-  {% if productStickyBlocks != blank or productStickyComplementaryBlocks != blank %}
-    <div class="product-right-content-sticky d-none d-xl-block">
-       {% if productStickyBlocks != blank %}
-        <div class="product-right-content-sticky-inner">
-          {{ productStickyBlocks }}
-        </div>
-      {% endif %}
-        {% if productStickyComplementaryBlocks != blank  %}
-          {{ productStickyComplementaryBlocks }}
-        {% endif %}
-    </div>
-  {% endif %}
-  
-
-  
+{% if productStickyBlocks != blank or productStickyComplementaryBlocks != blank %}
+  <div class="product-right-content-sticky d-none d-xl-block">
+    {% if productStickyBlocks != blank %}
+      <div class="product-right-content-sticky-inner">
+        {{ productStickyBlocks }}
+      </div>
+    {% endif %}
+    {% if productStickyComplementaryBlocks != blank %}
+      {{ productStickyComplementaryBlocks }}
+    {% endif %}
+  </div>
+{% endif %}
