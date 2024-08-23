@@ -3,12 +3,12 @@
     {%- when '@app' -%}
       {% render block %}
     {%- when 'title' -%}
-          {% liquid
-            assign tag = 'a'
-            if mainProduct
-              assign tag = 'h2'
-            endif
-          %}
+      {% liquid
+        assign tag = 'a'
+        if mainProduct
+          assign tag = 'h2'
+        endif
+      %}
       <{{ tag }}
         {% unless mainProduct %}
           {%- if product == blank %}role="link" aria-disabled="true"{% else %}href="{{ product.url }}"{% endif -%}
@@ -24,8 +24,8 @@
         -%}
       </{{ tag }}>
     {%- when 'vendor' -%}
-      {%  if product.vendor %}
-             <p class="product-detail-item vendor {% if section.settings.enable_sticky_product and block.settings.sticky_form and section.settings.sticky_type == 'stickyform' %} d-block d-xl-none{% endif %}">
+      {% if product.vendor %}
+        <p class="product-detail-item vendor {% if section.settings.enable_sticky_product and block.settings.sticky_form and section.settings.sticky_type == 'stickyform' %} d-block d-xl-none{% endif %}">
           {% liquid
             if product != blank
               echo product.vendor | strip_html
@@ -34,15 +34,15 @@
             endif
           -%}
         </p>
-      {% endif  %}
+      {% endif %}
     {%- when 'text' -%}
-      {% if block.settings.text != blank  %}
+      {% if block.settings.text != blank %}
         <p class="product-detail-item text{% if section.settings.enable_sticky_product and block.settings.sticky_form and section.settings.sticky_type == 'stickyform' %} d-block d-xl-none{% endif %}">
           {{ block.settings.text }}
         </p>
-      {% endif  %}
+      {% endif %}
     {%- when 'rating' -%}
-      {% render 'reviews-without-count', cardProduct: product, section:section, block:block %}
+      {% render 'reviews-without-count', cardProduct: product, section: section, block: block %}
     {%- when 'price' -%}
       {% liquid
         assign compare_at_price = current_variant.compare_at_price
@@ -122,7 +122,7 @@
     {%- when 'countdown' -%}
       {% if block.settings.end_date != blank %}
         {% assign launch_date = block.settings.end_date %}
-        
+
         <div class="lowest-price-offer" {{ block.shopify_attributes }}>
           {% if block.settings.heading_text != blank %}
             <span>{{ block.settings.heading_text }}</span>
@@ -160,6 +160,15 @@
           {%- endif -%}
         {%- endfor -%}
       </div>
+    {%- when 'product_id' -%}
+      {% if current_variant.id %}
+        <div class="product-id">
+          {% if block.settings.label %}
+            <span class="product-id-label">{{ block.settings.label }}: </span>
+          {% endif %}
+          <span>{{ current_variant.id }}</span>
+        </div>
+      {% endif %}
     {%- when 'quantity_selector' -%}
       <div class="product-quantity-wrapper" {{ block.shopify_attributes }}>
         <span class="variant-title heading-font">{{ 'products.product.quantity.label' | t }}</span>
@@ -177,14 +186,16 @@
           </button>
           <input
             type="number"
-            class="quantity-input product-quantity"
+            class="quantity-input product-quantity pdp-quantity"
             name="quantity"
             min="1"
             step="1"
             value="1"
             data-quantity-input
+            data-qty-input
             placeholder="1"
             form="{{formid}}"
+            onchange="handleChangeMultiplier(event)"
           >
           <button
             type="button"
@@ -199,7 +210,7 @@
           </button>
         </div>
       </div>
-      
+
     {% when 'sku' %}
       {% if current_variant.sku != blank %}
         <p
@@ -220,75 +231,121 @@
       </div>
     {%- when 'variant_picker' -%}
       {% unless product.has_only_default_variant %}
-      {% render 'product-options', product: product, block: block, formid: formid, current_variant: current_variant %}
+        {% render 'product-options', product: product, block: block, formid: formid, current_variant: current_variant %}
       {% endunless %}
     {%- when 'buttons' -%}
-      <div class="pdp-form-action-wrapper {% if section.settings.enable_sticky_product and block.settings.sticky_form and section.settings.sticky_type == 'stickyform' %} d-block d-xl-none{% endif %}" {{ block.shopify_attributes }}>
+      <div
+        class="pdp-form-action-wrapper {% if section.settings.enable_sticky_product and block.settings.sticky_form and section.settings.sticky_type == 'stickyform' %} d-block d-xl-none{% endif %}"
+        {{ block.shopify_attributes }}
+      >
         {% if settings.enable_terms_checkbox and settings.terms_conditions_text != blank %}
-          <div class="terms-conditions-block" data-terms-conditions {% unless current_variant.available %} style="display:none;" {% endunless %}>
+          <div
+            class="terms-conditions-block"
+            data-terms-conditions
+            {% unless current_variant.available %}
+              style="display:none;"
+            {% endunless %}
+          >
             <div class="checkbox-box">
-              <input type="checkbox" class="checkbox-input" name="terms-conditions" value="" id="terms-conditions" data-product-terms>
+              <input
+                type="checkbox"
+                class="checkbox-input"
+                name="terms-conditions"
+                value=""
+                id="terms-conditions"
+                data-product-terms
+              >
               <span class="checkbox-tick"></span>
-              <label class="filter-hand-icon" for="terms-conditions" title="terms-conditions">{{ settings.terms_conditions_text }}</label>
+              <label class="filter-hand-icon" for="terms-conditions" title="terms-conditions">
+                {{- settings.terms_conditions_text -}}
+              </label>
             </div>
           </div>
-      {% endif %}
-      <div class="product_form_wrapper">
-        {% if product != blank %}
-          {% form 'product', product, id: formid,
-            class: 'form',
-            novalidate: 'novalidate',
-            data-type: 'add-to-cart-form' %}
-            <script type="application/json" data-product-variants>
-              {{ product.variants | json }}
-            </script>
-            <input
-              type="hidden"
-              name="id"
-              value="{{ current_variant.id }}"
-              disabled
-            >
-              {% assign quantitySelectors = section.blocks | where:'type','quantity_selector' %}
-              {% if quantitySelectors.size == 0 %}
-              <input type="hidden" name="quantity" value="1" data-quantity-input>
-            {% endif %}
-            {%- liquid
-              assign gift_card_recipient_feature_active = false
-              if block.settings.show_recipient_form and product.gift_card?
-                assign gift_card_recipient_feature_active = true
-              endif
-            %}
-            {% if gift_card_recipient_feature_active %}
-              {% render 'gift-card-recipient-form', product: product, form: form, section: section %}
-            {% endif %}
-            <div class="form-message error hidden" data-form-error></div>
-            {% render 'product-form-buttons' product:product,section:section,block:block,current_variant:current_variant,formid:formid,form:form %}
-          {% assign multiplierValue = block.settings.add_multipliers | split: ',' %}
-            {% if multiplierValue != blank %}
-           <div class="with-add-multipliers">
-            {% for multiplier in multiplierValue %}
-              {% if multiplier != blank %}
-              <div class="add-multiplier">
-                <button type="button" class="btn btn--add-multiplier" data-value="{{ multiplier }}" data-add-multiplier>×{{ multiplier }}</button>
-              </div>
-                {% endif %}
-                {% endfor %}
-              </div>
-            {% endif %}
-          {% endform %}
-        {% else %}
-          <div class="pdp-action-wrapper">
-            <button type="submit" class="medium-btn button{% if settings.enable_button_shadow %} button-shadow{% endif %}" disabled="true">
-              <span>{{ 'products.product.sold_out' | t }}</span>
-            </button>
-          </div>
         {% endif %}
-      </div>
+        <div class="product_form_wrapper">
+          {% if product != blank %}
+            {% form 'product',
+              product,
+              id: formid,
+              class: 'form',
+              novalidate: 'novalidate',
+              data-type: 'add-to-cart-form'
+            %}
+              <script type="application/json" data-product-variants>
+                {{ product.variants | json }}
+              </script>
+              <input
+                type="hidden"
+                name="id"
+                value="{{ current_variant.id }}"
+                disabled
+              >
+              {% assign quantitySelectors = section.blocks | where: 'type', 'quantity_selector' %}
+              {% if quantitySelectors.size == 0 %}
+                <input type="hidden" name="quantity" value="1" data-quantity-input>
+              {% endif %}
+              {%- liquid
+                assign gift_card_recipient_feature_active = false
+                if block.settings.show_recipient_form and product.gift_card?
+                  assign gift_card_recipient_feature_active = true
+                endif
+              %}
+              {% if gift_card_recipient_feature_active %}
+                {% render 'gift-card-recipient-form', product: product, form: form, section: section %}
+              {% endif %}
+              <div class="form-message error hidden" data-form-error></div>
+              {% render 'product-form-buttons',
+                product: product,
+                section: section,
+                block: block,
+                current_variant: current_variant,
+                formid: formid,
+                form: form
+              %}
+              {% assign multiplierValue = block.settings.add_multipliers | split: ',' %}
+              {% if multiplierValue != blank %}
+                <div class="with-add-multipliers">
+                  {% for multiplier in multiplierValue %}
+                    {% if multiplier != blank %}
+                      <div class="add-multiplier">
+                        <button
+                          type="button"
+                          class="btn btn--add-multiplier"
+                          data-value="{{ multiplier }}"
+                          data-add-multiplier
+                        >
+                          ×{{ multiplier }}
+                        </button>
+                      </div>
+                    {% endif %}
+                  {% endfor %}
+                </div>
+              {% endif %}
+            {% endform %}
+          {% else %}
+            <div class="pdp-action-wrapper">
+              <button
+                type="submit"
+                class="medium-btn button{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+                disabled="true"
+              >
+                <span>{{ 'products.product.sold_out' | t }}</span>
+              </button>
+            </div>
+          {% endif %}
+        </div>
       </div>
     {% when 'description' %}
-      <div id="description-{{ block.id }}" class="product-description product-detail-item rte{% if block.settings.description_visibility == 'large'  %} d-none d-md-block{%  elsif block.settings.description_visibility == 'small'  %} d-block d-md-none{% endif %}" {{ block.shopify_attributes }}>
-        {{ product.description | replace: '<table', '<div class="table-responsive"><table '
-          | replace: '</table>', '</table></div>'}}
+      <div
+        id="description-{{ block.id }}"
+        class="product-description product-detail-item rte{% if block.settings.description_visibility == 'large'  %} d-none d-md-block{%  elsif block.settings.description_visibility == 'small'  %} d-block d-md-none{% endif %}"
+        {{ block.shopify_attributes }}
+      >
+        {{
+          product.description
+          | replace: '<table', '<div class="table-responsive"><table '
+          | replace: '</table>', '</table></div>'
+        }}
       </div>
     {% when 'size-guide' %}
       {% assign optionName = '' %}
@@ -348,7 +405,6 @@
                 {% endif %}
               </li>
             {%- endif %}
-            
           </ul>
         </div>
       {% endif %}
@@ -361,7 +417,7 @@
           {% assign Icon = block.settings[accordion_icon] %}
           {% capture accordion_description %}description{{ i }}{% endcapture %}
           {% assign description = block.settings[accordion_description] %}
-          {% if text != blank and description != blank or Icon != blank  %}
+          {% if text != blank and description != blank or Icon != blank %}
             <details class="product_accordion" data-accordion-open>
               <summary>
                 <div class="icon-with-text">
@@ -376,49 +432,58 @@
         {% endfor %}
       </div>
     {% when 'custom-content' %}
-        <div class="product-block product-block--tab">
-          {% if block.settings.first_discription and product.description != balnk  %}
+      <div class="product-block product-block--tab">
+        {% if block.settings.first_discription and product.description != balnk %}
+          <details class="product_accordion" data-accordion-open>
+            <summary>
+              <div class="icon-with-text">
+                {% if block.settings.svg_icon != blank %}
+                  {{ block.settings.svg_icon }}
+                {% endif %}
+                {% if block.settings.description_heading != blank %}
+                  {{- block.settings.description_heading -}}
+                {% else %}
+                  {{ 'accessibility.discription' | t }}
+                {% endif %}
+              </div>
+              {% render 'icons', icon: 'plus' %}
+            </summary>
+            <div class="detail-expand rte">
+              {{
+                product.description
+                | replace: '<table', '<div class="table-responsive"><table '
+                | replace: '</table>', '</table></div>'
+              }}
+            </div>
+          </details>
+        {% endif %}
+        {% for i in (1..5) %}
+          {% capture accordion_text %}text{{ i }}{% endcapture %}
+          {% assign text = block.settings[accordion_text] %}
+          {% capture accordion_icon %}svg_icon{{ i }}{% endcapture %}
+          {% assign Icon = block.settings[accordion_icon] %}
+          {% capture accordion_description %}description{{ i }}{% endcapture %}
+          {% assign description = block.settings[accordion_description] %}
+          {% if text != blank and description != blank or Icon != blank %}
             <details class="product_accordion" data-accordion-open>
               <summary>
                 <div class="icon-with-text">
-                  {% if block.settings.svg_icon != blank %}
-                    {{ block.settings.svg_icon }}
-                  {% endif  %}
-                  {% if block.settings.description_heading != blank %}
-                    {{- block.settings.description_heading -}}
-                  {% else %}
-                    {{ 'accessibility.discription' | t }}
-                  {% endif %}
+                  {{ Icon }}
+                  {{ text }}
                 </div>
                 {% render 'icons', icon: 'plus' %}
               </summary>
-              <div class="detail-expand rte">{{  product.description | replace: '<table', '<div class="table-responsive"><table '
-                | replace: '</table>', '</table></div>'}}</div>
+              <div class="detail-expand rte">
+                {{
+                  description
+                  | replace: '<table', '<div class="table-responsive"><table '
+                  | replace: '</table>', '</table></div>'
+                }}
+              </div>
             </details>
-
-          {% endif  %}
-          {% for i in (1..5) %}
-            {% capture accordion_text %}text{{ i }}{% endcapture %}
-            {% assign text = block.settings[accordion_text] %}
-            {% capture accordion_icon %}svg_icon{{ i }}{% endcapture %}
-            {% assign Icon = block.settings[accordion_icon] %}
-            {% capture accordion_description %}description{{ i }}{% endcapture %}
-            {% assign description = block.settings[accordion_description] %}
-            {% if text != blank and description != blank or Icon != blank %}
-              <details class="product_accordion" data-accordion-open>
-                <summary>
-                  <div class="icon-with-text">
-                    {{ Icon }}
-                    {{ text }}
-                  </div>
-                  {% render 'icons', icon: 'plus' %}
-                </summary>
-                <div class="detail-expand rte">{{ description | replace: '<table', '<div class="table-responsive"><table '
-                  | replace: '</table>', '</table></div>'}}</div>
-              </details>
-            {% endif %}
-          {% endfor %}
-        </div>
+          {% endif %}
+        {% endfor %}
+      </div>
 
     {% when 'pickup' %}
       {%- assign pickupAvailabilities = current_variant.store_availabilities | where: 'pick_up_enabled', true -%}
@@ -455,8 +520,8 @@
           endif
         -%}
       </div>
-      {% when 'information_content' %}
-        {% if block.settings.heading != blank %}
+    {% when 'information_content' %}
+      {% if block.settings.heading != blank %}
         <div class="need-help" {{ block.shopify_attributes }}>
           {% capture content %}
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
@@ -467,23 +532,26 @@
           <span>{{ block.settings.heading }}</span>
           {% endcapture %}
           {% if block.settings.type == 'link' %}
-          <a {% if block.settings.link == blank %}
-            role="link"
-            aria-disabled="true"
+            <a
+              {% if block.settings.link == blank %}
+                role="link"
+                aria-disabled="true"
+              {% else %}
+                href="{{ block.settings.link }}"
+              {% endif %}
+              title="{{ block.settings.heading }}"
+              class="need-help-text hyperlink"
+            >
+              {{ content }}
+            </a>
           {% else %}
-            href="{{ block.settings.link }}"
+            <button href="#need-help-side-drawer" class="need-help-text" data-side-drawer-open>
+              {{ content }}
+            </button>
           {% endif %}
-          title="{{ block.settings.heading }}" class="need-help-text hyperlink">
-            {{ content }}
-          </a>
-          {% else %}
-          <button href="#need-help-side-drawer" class="need-help-text" data-side-drawer-open>
-            {{ content }}
-          </button>
-        {% endif %}
         </div>
       {% endif %}
-    {% when 'shareicons','social_icons' %}
+    {% when 'shareicons', 'social_icons' %}
       {% if section.blocks.size > 1 %}
         <div class="share-icons-parent {% if section.settings.enable_sticky_product and block.settings.sticky_form and section.settings.sticky_type == 'stickyform' %} d-block d-xl-none{% endif %}">
           <span class="share-icons">{{ 'products.product.share' | t }}:</span>
@@ -496,10 +564,12 @@
         </div>
       {% endif %}
     {% when 'complementary_products' %}
-      {%- liquid render 'complementary-products', product , section, block: block, leftbar: true -%}
+      {%- liquid
+        render 'complementary-products', product , section, block: block, leftbar: true
+      -%}
     {% when 'payment-icons' %}
       {% if block.settings.enable_payment_icons %}
-         <div class="product-payments {% if section.settings.enable_sticky_product and block.settings.sticky_form and section.settings.sticky_type == 'stickyform' %} d-block d-xl-none{% endif %}">
+        <div class="product-payments {% if section.settings.enable_sticky_product and block.settings.sticky_form and section.settings.sticky_type == 'stickyform' %} d-block d-xl-none{% endif %}">
           <ul class="unstylish-list list-payment">
             {%- for type in shop.enabled_payment_types -%}
               <li class="list-payment-item">
@@ -507,9 +577,9 @@
               </li>
             {%- endfor -%}
           </ul>
-         </div>
-       {% endif  %}
-     {% when 'product_variations' %}
-        {% render 'product-variations' product: product, current_variant: current_variant, block:block %} 
-      {% endcase %}
+        </div>
+      {% endif %}
+    {% when 'product_variations' %}
+      {% render 'product-variations', product: product, current_variant: current_variant, block: block %}
+  {% endcase %}
 {% endfor %}

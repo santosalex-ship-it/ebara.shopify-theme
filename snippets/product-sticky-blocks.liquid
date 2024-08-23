@@ -135,6 +135,17 @@
               <script type="application/json" data-product-variants>
                 {{ product.variants | json }}
               </script>
+              <input 
+                type="hidden"
+                class="quantity-input product-quantity quantity-controller"
+                name="quantity"
+                min="1"
+                step="1"
+                value="1"
+                data-quantity-input
+                data-qty-input
+                placeholder="1"
+              />
               <input
                 type="hidden"
                 name="id"
@@ -243,7 +254,7 @@
           <a
             href="#productQueryForm"
             class="variant-info hyperlink"
-            data-side-drawer-open
+            data-side-drawer-opendata-side-drawer-open
           >
             {% render 'icons', icon: 'question' %}
             <span>{{ block.settings.title }}</span>
@@ -300,18 +311,15 @@
       {% endcase %}
     {% endfor %}
   {% endcapture %}
-  {% if productStickyBlocks != blank or productStickyComplementaryBlocks != blank %}
-    <div class="product-right-content-sticky d-none d-xl-block">
-       {% if productStickyBlocks != blank %}
-        <div class="product-right-content-sticky-inner">
-          {{ productStickyBlocks }}
-        </div>
-      {% endif %}
-        {% if productStickyComplementaryBlocks != blank  %}
-          {{ productStickyComplementaryBlocks }}
-        {% endif %}
-    </div>
-  {% endif %}
-  
-
-  
+{% if productStickyBlocks != blank or productStickyComplementaryBlocks != blank %}
+  <div class="product-right-content-sticky d-none d-xl-block">
+    {% if productStickyBlocks != blank %}
+      <div class="product-right-content-sticky-inner">
+        {{ productStickyBlocks }}
+      </div>
+    {% endif %}
+    {% if productStickyComplementaryBlocks != blank %}
+      {{ productStickyComplementaryBlocks }}
+    {% endif %}
+  </div>
+{% endif %}

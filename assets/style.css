@@ -1657,6 +1657,14 @@ button.button-shadow+.shopify-payment-button button:hover {
 
 /* product detail start */
 
+.product-id {
+  margin-bottom: 5px;
+}
+
+.product-id-label {
+  font-weight: bold;
+}
+
 .product-heading {
   color: rgb(var(--headingColor));
   margin-bottom: 10px;

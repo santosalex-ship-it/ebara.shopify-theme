@@ -5405,6 +5405,12 @@ function imageWithCarousel(section = document) {
     features.forEach((feature) => observer.observe(feature));
 }
 
+function handleChangeMultiplier(e) {
+    const quantityControllerElement = document.querySelector('.quantity-controller');
+    if (!quantityControllerElement) return;
+    quantityControllerElement.value = e.target.value;
+}
+
 function addMultiplier(section = document) {
     let productWrappers = section.querySelectorAll("[data-product-wrapper]");
     Array.from(productWrappers).forEach(function (productWrapper) {
