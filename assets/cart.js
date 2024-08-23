@@ -353,6 +353,10 @@ function quantityIncreamentDecreament(
       let currentValue = parseInt(quantityInput.value);
       updatedValue = currentValue + 1;
       quantityInput.value = updatedValue;
+      if (quantityInput.classList.contains('pdp-quantity')) {
+        const quantityControllerElement = document.querySelector('.quantity-controller');
+        if (quantityControllerElement) quantityControllerElement.value = updatedValue;
+      }
       if (quantityIncreament.classList.contains("ajax-cart-update")) {
         quantityUpdate(quantityInput);
       }
@@ -366,6 +370,10 @@ function quantityIncreamentDecreament(
       updatedValue = currentValue - 1;
       if (updatedValue > 0) {
         quantityInput.value = updatedValue;
+        if (quantityInput.classList.contains('pdp-quantity')) {
+          const quantityControllerElement = document.querySelector('.quantity-controller');
+          if (quantityControllerElement) quantityControllerElement.value = updatedValue;
+        }
       }
       if (quantityDecreament.classList.contains("ajax-cart-update")) {
         quantityInput.value = updatedValue;
