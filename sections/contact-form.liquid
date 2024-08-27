@@ -24,7 +24,7 @@
               <input
                 type="text"
                 class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
-                name="contact[name]"
+                name="contact[Nome]"
                 id="ContactName"
                 autocomplete="email"
                 autocapitalize="off"
@@ -37,7 +37,7 @@
               <input
                 type="email"
                 class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
-                name="contact[email]"
+                name="contact[E-mail]"
                 id="ContactEmail"
                 autocomplete="email"
                 autocapitalize="off"
@@ -60,7 +60,7 @@
               <input
                 type="text"
                 class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
-                name="contact[cpf]"
+                name="contact[CPF]"
                 id="ContactCPF"
                 autocomplete="cpf"
                 autocapitalize="off"
@@ -80,7 +80,7 @@
               <input
                 type="tel"
                 class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
-                name="contact[number]"
+                name="contact[Celular]"
                 id="ContactNumber"
                 autocomplete="phone"
                 autocapitalize="off"
@@ -94,7 +94,7 @@
               <label for="ContactState">Estado</label>
               <select
                 id="ContactState"
-                name="contact[state]"
+                name="contact[Estado]"
                 placeholder="Estado"
                 aria-required="true"
                 required
@@ -135,7 +135,7 @@
               <label for="ContactCity">Cidade</label>
               <select
                 id="ContactCity"
-                name="contact[city]"
+                name="contact[Cidade]"
                 placeholder="Cidade"
                 aria-required="true"
                 required
@@ -150,7 +150,7 @@
               <label for="ContactForm-body">{{- 'templates.contact.form.comment' | t }} *</label>
               <textarea
                 id="ContactForm-body"
-                name="contact[Message]"
+                name="contact[Mensagem]"
                 placeholder="{{ 'templates.contact.form.comment' | t }}"
                 class="form-control {% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
                 required

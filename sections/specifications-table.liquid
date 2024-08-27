@@ -11,7 +11,10 @@
       {% if product.metafields.custom.power %}
         <tr class="even">
           <th class="name-field Potencia">Potência</th>
-          <td class="value-field Potencia">{{ product.metafields.custom.power }}</td>
+          <td class="value-field Potencia">
+            {{ product.metafields.custom.power }}
+            {% unless product.metafields.custom.power contains 'cv' %}cv{% endunless %}
+          </td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.voltage %}
@@ -29,13 +32,19 @@
       {% if product.metafields.custom.maximumFlow %}
         <tr class="even">
           <th class="name-field Vazao-Maxima">Vazão Máxima</th>
-          <td class="value-field Vazao-Maxima">{{ product.metafields.custom.maximumFlow }}</td>
+          <td class="value-field Vazao-Maxima">
+            {{ product.metafields.custom.maximumFlow }}
+            {% unless product.metafields.custom.maximumFlow contains 'm³/h' %}m³/h{% endunless %}
+          </td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.maximumPressure %}
         <tr class="even">
           <th class="name-field Pressao-Maxima">Pressão Máxima</th>
-          <td class="value-field Pressao-Maxima">{{ product.metafields.custom.maximumPressure }}</td>
+          <td class="value-field Pressao-Maxima">
+            {{ product.metafields.custom.maximumPressure }}
+            {% unless product.metafields.custom.maximumPressure contains 'm³' %}m³{% endunless %}
+          </td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.rotorMaterial %}
