@@ -33,7 +33,7 @@
         "collection_image": true,
         "banner_image": "shopify:\/\/shop_images\/banner_monoestagio.png",
         "banner_height_desktop": "200px",
-        "banner_height_mobile": "200px",
+        "banner_height_mobile": "100px",
         "products_per_page": 16,
         "grid_image_size": "square",
         "load_type": "page_number",
