@@ -43,7 +43,7 @@
           <th class="name-field Pressao-Maxima">Pressão Máxima</th>
           <td class="value-field Pressao-Maxima">
             {{ product.metafields.custom.maximumPressure }}
-            {% unless product.metafields.custom.maximumPressure contains 'm³' %}m³{% endunless %}
+            {% unless product.metafields.custom.maximumPressure contains 'mca' %}mca{% endunless %}
           </td>
         </tr>
       {% endif %}
