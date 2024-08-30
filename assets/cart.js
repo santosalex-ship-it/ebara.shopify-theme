@@ -747,7 +747,7 @@ if (window.location.pathname.indexOf("/cart") > -1) {
         url: "/cart/shipping_rates.json",
         data: jQuery.param({ shipping_address: shippingAddress }),
         success: function (data) {
-          _render(data.shipping_rates);
+          _render(data?.shipping_rates || []);
         },
         error: _onError,
       };
@@ -771,23 +771,16 @@ if (window.location.pathname.indexOf("/cart") > -1) {
         .addClass("error")
         .show();
     };
-    function formatDateToBR(date) {
-      const day = String(date.getDate()).padStart(2, '0');
-      const month = String(date.getMonth() + 1).padStart(2, '0');
-      const year = date.getFullYear();
-
-      return `${day}/${month}/${year}`;
-    }
     var _render = function (response) {
-      if (response && response.length > 0) {
+      if (response && (response?.length > 0)) {
         var html = '<p class="success-text success">';
         response.forEach(shipping => {
           html += `
-            <span>
+            <p>
               <strong>${shipping.name}: </strong>
-              ${Shopify.formatMoney(shipping.price * 100, moneyFormat)}
-              ${shipping.delivery_date ? `, ${formatDateToBR(delivery_date)}` : ''}
-            </span>
+              ${Shopify.formatMoney(shipping.price * 100, moneyFormat)}.
+              ${shipping?.delivery_date ? ` <strong>Previsão:</strong> ${shipping?.delivery_date?.split('-')?.reverse()?.join('/')}` : ''}
+            </p>
           `;
         });
         html += "</p>";
