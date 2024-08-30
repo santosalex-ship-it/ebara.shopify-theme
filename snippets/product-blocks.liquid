@@ -161,12 +161,12 @@
         {%- endfor -%}
       </div>
     {%- when 'product_id' -%}
-      {% if current_variant.id %}
+      {% if current_variant.sku %}
         <div class="product-id">
           {% if block.settings.label %}
-            <span class="product-id-label">{{ block.settings.label }}: </span>
+            <span class="product-id-label">{{ block.settings.label }} </span>
           {% endif %}
-          <span>{{ current_variant.id }}</span>
+          <span>{{ current_variant.sku }}</span>
         </div>
       {% endif %}
     {%- when 'quantity_selector' -%}
