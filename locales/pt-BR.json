@@ -649,6 +649,10 @@
     "checkout": {
       "payment_gateway": {
         "cash_on_delivery_label": "Promissória"
+      },
+      "contact": {
+        "address2_label": "Bairro, apartamento, bloco etc.",
+        "optional_address2_label": "Bairro, apartamento, bloco etc."
       }
     }
   }
