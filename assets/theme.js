@@ -1041,7 +1041,7 @@ var __searchResult = function (searchTerm, searchparent) {
                     searchTerm +
                     "&resources[type]=" +
                     predictiveSearchTypes +
-                    "&resources[limit]=10&resources[limit_scope]=each"
+                    "&resources[limit]=10&resources[limit_scope]=each&resources[options][fields]=title,product_type,variants.title,vendor,variants.sku"
                 )
                     .then((response) => {
                         return response.text();
