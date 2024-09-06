@@ -773,17 +773,22 @@ if (window.location.pathname.indexOf("/cart") > -1) {
     };
     var _render = function (response) {
       if (response && (response?.length > 0)) {
-        var html = '<p class="success-text success">';
+        var html = '<div class="shipping-data-wrapper" style="display:flex;flex-direction:column;gap:10px;margin-top:20px;">';
         response.forEach(shipping => {
+          if (!shipping?.delivery_date) return;
           html += `
-            <p>
-              <strong>${shipping.name}: </strong>
-              ${Shopify.formatMoney(shipping.price * 100, moneyFormat)}.
-              ${shipping?.delivery_date ? ` <strong>Previsão:</strong> ${shipping?.delivery_date?.split('-')?.reverse()?.join('/')}` : ''}
-            </p>
+            <div style="background-color:white;border:1px solid lightgray;padding:5px;border-radius:3px;display:flex;justify-content:space-between;align-items:center">
+              <div style="padding:5px;">
+                <div style="color:#000;">Entregue por Ebara</div>
+                ${shipping?.delivery_date ? ` <span style="color:gray;">Entrega prevista até ${shipping?.delivery_date?.split('-')?.reverse()?.join('/')}</span>` : ''}
+              </div>
+              <div style="border-left:1px solid lightgray;padding-left:10px;padding-right:10px;color:gray;">
+                Grátis
+              </div>
+            </div>
           `;
         });
-        html += "</p>";
+        html += "</div>";
         $("#shipping-wrapper-response").html(html).addClass("success").show();
       } else {
         $("#shipping-wrapper-response")
