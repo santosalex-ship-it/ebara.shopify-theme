@@ -549,6 +549,10 @@ button#cartUpdate {
     .leave-order-note {
         padding: 0 40px;
     }
+
+    .shipping-data-wrapper {
+        width: 409px;
+    }
 }
 
 @media screen and (max-width:1440px) {
