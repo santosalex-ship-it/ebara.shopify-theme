@@ -1651,6 +1651,17 @@ button.button-shadow+.shopify-payment-button button:hover {
   pointer-events: none;
 }
 
+@media (max-width: 769px) {
+
+  .has-collection-list-topbar #adopt-controller-button,
+  .has-collection-list-topbar #cdmwp-btn {
+    bottom: 55px !important;
+  }
+
+  .has-collection-list-topbar #back_to_top {
+    margin-bottom: 50px;
+  }
+}
 
 /* product card css end */
 

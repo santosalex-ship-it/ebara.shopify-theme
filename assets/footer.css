@@ -216,6 +216,12 @@
     border-top: 1px solid var(--footerBackgroundLight);
 }
 
+@media (max-width: 769px) {
+    .footer-bottom {
+        padding-bottom: 180px;
+    }
+}
+
 .footer-copyright-text {
     color: var(--footerTextcolor);
 }
