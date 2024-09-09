@@ -6470,3 +6470,13 @@ class OdoMeter extends HTMLElement {
 }
 
 customElements.define('odo-meter', OdoMeter);
+
+$(document).ready(() => {
+    const collectionListTopbar = document.querySelector('.collection-list-topbar')
+    if (!collectionListTopbar) return;
+
+    const body = document.querySelector('body');
+    if (!body) return;
+    body.classList.add('has-collection-list-topbar');
+
+});

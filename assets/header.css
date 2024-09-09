@@ -1120,10 +1120,11 @@ body.search-drawer-open:after {
   /* padding-left: 15px; */
 }
 
-/* #mobileMenu:target {
-    transform: translateX(0);
-    pointer-events: all;
-} */
+@media (max-width: 769px) {
+  #mobileMenu {
+    padding-bottom: 130px;
+  }
+}
 
 .mobile-tabs-wrapper {
   display: flex;
