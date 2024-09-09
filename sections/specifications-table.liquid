@@ -8,12 +8,12 @@
 
   <table cellspacing="0" class="group Especificacoes">
     <tbody>
-      {% if product.metafields.custom.power %}
+      {% if product.metafields.custom.power2 %}
         <tr class="even">
           <th class="name-field Potencia">Potência</th>
           <td class="value-field Potencia">
-            {{ product.metafields.custom.power }}
-            {% unless product.metafields.custom.power contains 'cv' %}cv{% endunless %}
+            {{ product.metafields.custom.power2 }}
+            {% unless product.metafields.custom.power2 contains 'cv' %}cv{% endunless %}
           </td>
         </tr>
       {% endif %}
