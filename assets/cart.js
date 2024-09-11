@@ -696,6 +696,13 @@ if (window.location.pathname.indexOf("/cart") > -1) {
         try {
           shippingAddress.province = fetchStateByZip(shippingAddress.zip)
             .then(state => {
+              if (!state) {
+                $("#shipping-wrapper-response")
+                  .html('<p class="error-text error">CEP Inválido</p>')
+                  .addClass("error")
+                  .show();
+                return;
+              }
               shippingAddress.province = state;
               _getCartShippingRates(shippingAddress)
             });
