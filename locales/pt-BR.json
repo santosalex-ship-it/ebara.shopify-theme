@@ -651,8 +651,9 @@
         "cash_on_delivery_label": "Promissória"
       },
       "contact": {
-        "address2_label": "Bairro, número, apartamento, bloco etc.",
-        "optional_address2_label": "Bairro, número, apartamento, bloco etc."
+        "address2_label": "Bairro, apartamento, bloco etc.",
+        "optional_address2_label": "Bairro, apartamento, bloco etc.",
+        "address1_label": "Endereço e Número"
       }
     }
   }
