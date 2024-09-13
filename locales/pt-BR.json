@@ -653,7 +653,7 @@
       "contact": {
         "address2_label": "Bairro, apartamento, bloco etc.",
         "optional_address2_label": "Bairro, apartamento, bloco etc.",
-        "address1_label": "Endereço e Número"
+        "address1_label": "Endereço, Número"
       }
     }
   }
