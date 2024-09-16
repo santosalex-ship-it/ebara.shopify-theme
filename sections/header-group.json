@@ -176,7 +176,7 @@
         "logo_right": "shopify:\/\/shop_images\/logo-thebe.svg",
         "logo_right_mobile": "shopify:\/\/shop_images\/logo-thebe.svg",
         "logo_right_width": 40,
-        "menu": "",
+        "menu": "menu-categorias-destaque",
         "category_heading": "Departamentos",
         "category_menu": "main-menu",
         "enable_icons_category_menu": true,
