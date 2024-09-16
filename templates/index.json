@@ -357,6 +357,7 @@
           "type": "collection",
           "settings": {
             "collection": "esgoto",
+            "image": "shopify:\/\/shop_images\/24.png",
             "collection_heading": "ESGOTO",
             "text_color": "#000000",
             "background_color": "#ffffff",
