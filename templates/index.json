@@ -390,6 +390,7 @@
           "type": "collection",
           "settings": {
             "collection": "industrias-processos",
+            "image": "shopify:\/\/shop_images\/29.png",
             "collection_heading": "INDÚSTRIAS \/ PROCESSOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
