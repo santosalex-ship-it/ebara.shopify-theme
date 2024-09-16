@@ -489,6 +489,7 @@
           "type": "collection",
           "settings": {
             "collection": "sistema-de-pressurizacao",
+            "image": "shopify:\/\/shop_images\/06.png",
             "collection_heading": "SISTEMA DE PRESSURIZAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
