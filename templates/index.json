@@ -690,6 +690,7 @@
           "settings": {
             "icon_list": "shipping",
             "icon": "",
+            "image": "shopify:\/\/shop_images\/pagamento.png",
             "image_size": "large",
             "heading": "PAGAMENTO FACILITADO",
             "heading_size": "h6",
