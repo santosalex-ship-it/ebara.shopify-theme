@@ -290,6 +290,12 @@
         "disabled": false,
         "settings": {
         }
+      },
+      "12561304603952093179": {
+        "type": "shopify:\/\/apps\/bevy-share-cart-social-link\/blocks\/app-embed.js\/6f179945-6ca4-4ba4-919e-6daa3f1c383b",
+        "disabled": false,
+        "settings": {
+        }
       }
     },
     "color_schemes": {
