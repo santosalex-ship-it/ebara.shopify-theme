@@ -378,7 +378,8 @@
         "collection_GcRjC7": {
           "type": "collection",
           "settings": {
-            "collection": "ecaros-sistema-solar-1",
+            "collection": "ecaros-sistema-solar",
+            "image": "shopify:\/\/shop_images\/35.png",
             "collection_heading": "ÉCAROS SISTEMA SOLAR",
             "text_color": "#000000",
             "background_color": "#ffffff",
