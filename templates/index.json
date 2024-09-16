@@ -12,9 +12,53 @@
     "slideshow_3PV3xy": {
       "type": "slideshow",
       "blocks": {
+        "slide_CAQnan": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify:\/\/shop_images\/banner_diversas.png",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify:\/\/collections\/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify:\/\/collections\/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
         "slide_MJDnCH": {
           "type": "slide",
           "settings": {
+            "image_desktop": "shopify:\/\/shop_images\/banner_pecas.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -57,6 +101,7 @@
         "slide_Gb4T6U": {
           "type": "slide",
           "settings": {
+            "image_desktop": "shopify:\/\/shop_images\/banner_tsbtdesk.jpg",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -99,6 +144,7 @@
         "slide_7fx4ED": {
           "type": "slide",
           "settings": {
+            "image_desktop": "shopify:\/\/shop_images\/banner_incendio.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -141,48 +187,7 @@
         "slide_MeBKiR": {
           "type": "slide",
           "settings": {
-            "heading": "",
-            "heading_size": "h1",
-            "seo_heading": "h1",
-            "font_family": "heading",
-            "description": "",
-            "button_size": "large",
-            "btn_text": "",
-            "btn_link": "shopify:\/\/collections\/all",
-            "slide_as_link": false,
-            "button_as_link": false,
-            "btn_text2": "",
-            "btn_link2": "shopify:\/\/collections\/all",
-            "button_as_link2": false,
-            "content_width": "large",
-            "desktop_content_position": "d-center",
-            "desktop_alignment": "d-text-left",
-            "mobile_content_position": "m-center",
-            "mobile_alignment": "m-text-left",
-            "content_overlay_color": "#ffffff",
-            "content_overlay_opacity": 0,
-            "overlay_color": "#000000",
-            "overlay_opacity": 0,
-            "text_color": "#000000",
-            "description_color": "#000000",
-            "btn_bg_color": "#0b0e0d",
-            "btn_shadow_color": "#ececec",
-            "btn_text_color": "#ffffff",
-            "btn_border_color": "#5c5b5b",
-            "btn_hover_color": "#0b0e0d",
-            "btn_hover_text_color": "#ffffff",
-            "btn_hover_border_color": "#5c5b5b",
-            "m_text_color": "#b3b3b3",
-            "m_description_color": "#b3b3b3",
-            "m_btn_bg_color": "#0b0e0d",
-            "m_btn_shadow_color": "#000000",
-            "m_btn_text_color": "#ffffff",
-            "m_btn_border_color": "#b3b3b3"
-          }
-        },
-        "slide_CAQnan": {
-          "type": "slide",
-          "settings": {
+            "image_desktop": "shopify:\/\/shop_images\/banner_app.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -224,11 +229,11 @@
         }
       },
       "block_order": [
+        "slide_CAQnan",
         "slide_MJDnCH",
         "slide_Gb4T6U",
         "slide_7fx4ED",
-        "slide_MeBKiR",
-        "slide_CAQnan"
+        "slide_MeBKiR"
       ],
       "settings": {
         "section_visibility": "always",
