@@ -33,7 +33,6 @@
     "full_width_banner_8cMPbW": {
       "type": "full-width-banner",
       "settings": {
-        "mobile_image": "shopify:\/\/shop_images\/Duvidas_frequentes.png",
         "desktop_image": "shopify:\/\/shop_images\/Duvidas_frequentes.png"
       }
     },
