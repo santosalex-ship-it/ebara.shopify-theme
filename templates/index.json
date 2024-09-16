@@ -500,6 +500,7 @@
           "type": "collection",
           "settings": {
             "collection": "sistemas-de-refrigeracao",
+            "image": "shopify:\/\/shop_images\/30.png",
             "collection_heading": "SISTEMAS DE REFRIGERAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
