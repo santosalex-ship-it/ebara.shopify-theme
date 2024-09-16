@@ -401,6 +401,7 @@
           "type": "collection",
           "settings": {
             "collection": "limpezas-de-caixas-dagua",
+            "image": "shopify:\/\/shop_images\/27.png",
             "collection_heading": "LIMPEZAS DE CAIXAS DÁGUA",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -411,6 +412,7 @@
           "type": "collection",
           "settings": {
             "collection": "nebulizacao-de-aviarios-estufas",
+            "image": "shopify:\/\/shop_images\/26.png",
             "collection_heading": "NEBULIZAÇÃO DE AVIÁRIOS \/ ESTUFAS",
             "text_color": "#000000",
             "background_color": "#ffffff",
