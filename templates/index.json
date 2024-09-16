@@ -368,6 +368,7 @@
           "type": "collection",
           "settings": {
             "collection": "fertirrigacao",
+            "image": "shopify:\/\/shop_images\/28.png",
             "collection_heading": "FERTIRRIGAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
