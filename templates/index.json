@@ -423,6 +423,7 @@
           "type": "collection",
           "settings": {
             "collection": "pocos-semiartesianos-e-artesianos",
+            "image": "shopify:\/\/shop_images\/20.png",
             "collection_heading": "POÇOS SEMIARTESIANOS E ARTESIANOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -433,6 +434,7 @@
           "type": "collection",
           "settings": {
             "collection": "pocos-de-ponteira-redes-de-baixa-pressao",
+            "image": "shopify:\/\/shop_images\/19.png",
             "collection_heading": "POÇOS DE PONTEIRA \/ REDES DE BAIXA PRESSÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -443,6 +445,7 @@
           "type": "collection",
           "settings": {
             "collection": "residencial",
+            "image": "shopify:\/\/shop_images\/18.png",
             "collection_heading": "RESIDENCIAL",
             "text_color": "#000000",
             "background_color": "#ffffff",
