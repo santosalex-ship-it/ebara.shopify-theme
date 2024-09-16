@@ -15,7 +15,6 @@
         "slide_MJDnCH": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_diversas.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -58,7 +57,6 @@
         "slide_Gb4T6U": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_tsbtdesk.webp",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -101,7 +99,6 @@
         "slide_7fx4ED": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_incendio.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -144,7 +141,6 @@
         "slide_MeBKiR": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_pecas.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -187,7 +183,6 @@
         "slide_CAQnan": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_app.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -263,7 +258,6 @@
           "type": "collection",
           "settings": {
             "collection": "acoplamento-em-motor-a-combustao",
-            "image": "shopify:\/\/shop_images\/01.png",
             "collection_heading": "ACOPLAMENTO EM MOTOR A COMBUSTÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -274,7 +268,6 @@
           "type": "collection",
           "settings": {
             "collection": "acoplamento-atraves-de-carda",
-            "image": "shopify:\/\/shop_images\/07.png",
             "collection_heading": "ACOPLAMENTO ATRAVÉS DE CARDÃ",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -285,7 +278,6 @@
           "type": "collection",
           "settings": {
             "collection": "agricultura-irrigacao",
-            "image": "shopify:\/\/shop_images\/12.png",
             "collection_heading": "AGRICULTURA \/ IRRIGAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -296,7 +288,6 @@
           "type": "collection",
           "settings": {
             "collection": "agua-com-solidos-nao-fibrosos",
-            "image": "shopify:\/\/shop_images\/13.png",
             "collection_heading": "ÁGUA COM SÓLIDOS NÃO FIBROSOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -307,7 +298,6 @@
           "type": "collection",
           "settings": {
             "collection": "ar-condicionado",
-            "image": "shopify:\/\/shop_images\/14.png",
             "collection_heading": "AR CONDICIONADO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -318,7 +308,6 @@
           "type": "collection",
           "settings": {
             "collection": "caldeiras",
-            "image": "shopify:\/\/shop_images\/15.png",
             "collection_heading": "CALDEIRAS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -329,7 +318,6 @@
           "type": "collection",
           "settings": {
             "collection": "chorume",
-            "image": "shopify:\/\/shop_images\/21.png",
             "collection_heading": "CHORUME",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -340,7 +328,6 @@
           "type": "collection",
           "settings": {
             "collection": "construcao-civil",
-            "image": "shopify:\/\/shop_images\/22.png",
             "collection_heading": "CONSTRUÇÃO CIVIL",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -351,7 +338,6 @@
           "type": "collection",
           "settings": {
             "collection": "drenagem-de-aguas-servidas-e-pluviais",
-            "image": "shopify:\/\/shop_images\/32.png",
             "collection_heading": "DRENAGEM DE ÁGUAS SERVIDAS E PLUVIAIS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -362,7 +348,6 @@
           "type": "collection",
           "settings": {
             "collection": "esgoto",
-            "image": "shopify:\/\/shop_images\/24.png",
             "collection_heading": "ESGOTO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -373,7 +358,6 @@
           "type": "collection",
           "settings": {
             "collection": "fertirrigacao",
-            "image": "shopify:\/\/shop_images\/28.png",
             "collection_heading": "FERTIRRIGAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -384,7 +368,6 @@
           "type": "collection",
           "settings": {
             "collection": "ecaros-sistema-solar-1",
-            "image": "shopify:\/\/shop_images\/35.png",
             "collection_heading": "ÉCAROS SISTEMA SOLAR",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -395,7 +378,6 @@
           "type": "collection",
           "settings": {
             "collection": "industrias-processos",
-            "image": "shopify:\/\/shop_images\/29.png",
             "collection_heading": "INDÚSTRIAS \/ PROCESSOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -406,7 +388,6 @@
           "type": "collection",
           "settings": {
             "collection": "limpezas-de-caixas-dagua",
-            "image": "shopify:\/\/shop_images\/27.png",
             "collection_heading": "LIMPEZAS DE CAIXAS DÁGUA",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -417,7 +398,6 @@
           "type": "collection",
           "settings": {
             "collection": "nebulizacao-de-aviarios-estufas",
-            "image": "shopify:\/\/shop_images\/26.png",
             "collection_heading": "NEBULIZAÇÃO DE AVIÁRIOS \/ ESTUFAS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -428,7 +408,6 @@
           "type": "collection",
           "settings": {
             "collection": "pocos-semiartesianos-e-artesianos",
-            "image": "shopify:\/\/shop_images\/20.png",
             "collection_heading": "POÇOS SEMIARTESIANOS E ARTESIANOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -439,7 +418,6 @@
           "type": "collection",
           "settings": {
             "collection": "pocos-de-ponteira-redes-de-baixa-pressao",
-            "image": "shopify:\/\/shop_images\/19.png",
             "collection_heading": "POÇOS DE PONTEIRA \/ REDES DE BAIXA PRESSÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -450,7 +428,6 @@
           "type": "collection",
           "settings": {
             "collection": "residencial",
-            "image": "shopify:\/\/shop_images\/18.png",
             "collection_heading": "RESIDENCIAL",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -461,7 +438,6 @@
           "type": "collection",
           "settings": {
             "collection": "combate-a-incendio",
-            "image": "shopify:\/\/shop_images\/17.png",
             "collection_heading": "COMBATE A INCÊNDIO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -472,7 +448,6 @@
           "type": "collection",
           "settings": {
             "collection": "saneamento",
-            "image": "shopify:\/\/shop_images\/16.png",
             "collection_heading": "SANEAMENTO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -483,7 +458,6 @@
           "type": "collection",
           "settings": {
             "collection": "sistemas-de-lavagem",
-            "image": "shopify:\/\/shop_images\/25.png",
             "collection_heading": "SISTEMAS DE LAVAGEM",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -494,7 +468,6 @@
           "type": "collection",
           "settings": {
             "collection": "sistema-de-pressurizacao",
-            "image": "shopify:\/\/shop_images\/06.png",
             "collection_heading": "SISTEMA DE PRESSURIZAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -505,7 +478,6 @@
           "type": "collection",
           "settings": {
             "collection": "sistemas-de-refrigeracao",
-            "image": "shopify:\/\/shop_images\/30.png",
             "collection_heading": "SISTEMAS DE REFRIGERAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -588,16 +560,12 @@
             "categories_list_direction": "column",
             "categories_list_alignment": "center",
             "categories_list_text_alignment": "left",
-            "image_1": "shopify:\/\/shop_images\/ABASTECIMENTO_PUBLICO_DE_AGUA.png",
             "icon_text_1": "Monoestágio",
             "icon_link_1": "",
-            "image_2": "shopify:\/\/shop_images\/AGUA_COM_SOLIDOS_NAO_FIBROSOS.png",
             "icon_text_2": "Multiestágio",
             "icon_link_2": "",
-            "image_3": "shopify:\/\/shop_images\/SUBMERSAS.png",
             "icon_text_3": "Submersas",
             "icon_link_3": "",
-            "image_4": "shopify:\/\/shop_images\/Captura_de_Tela_2024-06-25_as_16.41.56.png",
             "icon_text_4": "Écaros Sistema Solar",
             "icon_link_4": "",
             "icon_text_5": "Peças",
@@ -656,7 +624,6 @@
           "settings": {
             "icon_list": "user",
             "icon": "",
-            "image": "shopify:\/\/shop_images\/fabrica_2.png",
             "image_size": "large",
             "heading": "LOJA DA FÁBRICA",
             "heading_size": "h6",
@@ -675,7 +642,6 @@
           "settings": {
             "icon_list": "eye",
             "icon": "",
-            "image": "shopify:\/\/shop_images\/envio.png",
             "image_size": "large",
             "heading": "FRETE GRÁTIS",
             "heading_size": "h6",
@@ -694,7 +660,6 @@
           "settings": {
             "icon_list": "shipping",
             "icon": "",
-            "image": "shopify:\/\/shop_images\/pagamento.png",
             "image_size": "large",
             "heading": "PAGAMENTO FACILITADO",
             "heading_size": "h6",
@@ -713,7 +678,6 @@
           "settings": {
             "icon_list": "shipping",
             "icon": "",
-            "image": "shopify:\/\/shop_images\/suporte_cliente.png",
             "image_size": "large",
             "heading": "EQUIPE DE VENDAS",
             "heading_size": "h6",
@@ -912,7 +876,6 @@
         "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-1": {
           "type": "image-with-text",
           "settings": {
-            "image": "shopify:\/\/shop_images\/980x700.svg",
             "image_position": "left",
             "icon_text": "",
             "heading": "Image with text",
@@ -994,7 +957,6 @@
         "button_as_link": false,
         "button_size": "medium",
         "button_alignment": "center",
-        "main_image": "shopify:\/\/shop_images\/incendio_banner.png",
         "text_alignment": "text-center",
         "color_scheme": "primary",
         "enable_gradient": true,
