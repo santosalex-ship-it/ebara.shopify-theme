@@ -709,6 +709,7 @@
           "settings": {
             "icon_list": "shipping",
             "icon": "",
+            "image": "shopify:\/\/shop_images\/suporte_cliente.png",
             "image_size": "large",
             "heading": "EQUIPE DE VENDAS",
             "heading_size": "h6",
