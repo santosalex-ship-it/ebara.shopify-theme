@@ -103,7 +103,8 @@
         "slide_Gb4T6U": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_tsbtdesk.jpg",
+            "image_desktop": "shopify:\/\/shop_images\/banner_home_submersivel.png",
+            "image_mobile": "shopify:\/\/shop_images\/banner_home_submersivel_mobile.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -145,6 +146,7 @@
         },
         "slide_7fx4ED": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image_desktop": "shopify:\/\/shop_images\/banner_incendio.png",
             "heading": "",
@@ -188,6 +190,7 @@
         },
         "slide_MeBKiR": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image_desktop": "shopify:\/\/shop_images\/banner_app.png",
             "heading": "",
