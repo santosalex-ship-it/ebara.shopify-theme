@@ -913,6 +913,7 @@
         "template--21380666753303__9725c55a-a2c7-48dd-85c9-8252e52890a2-image-with-text-1": {
           "type": "image-with-text",
           "settings": {
+            "image": "shopify:\/\/shop_images\/destaque_1.jpg",
             "image_position": "left",
             "icon_text": "",
             "heading": "Image with text",
