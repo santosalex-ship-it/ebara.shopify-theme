@@ -77,10 +77,18 @@
           <td class="value-field Fornecedor-Motor">{{ product.metafields.custom.motorSupplier }}</td>
         </tr>
       {% endif %}
-      {% if product.metafields.custom.pumpModel %}
+      {% if product.metafields.custom.modelo_de_bombas %}
         <tr class="even">
           <th class="name-field Modelo-Bombas">Modelo de bombas</th>
-          <td class="value-field Modelo-Bombas">{{ product.metafields.custom.pumpModel }}</td>
+          <td class="value-field Modelo-Bombas">
+            {% assign modelo_de_bombas = product.metafields.custom.modelo_de_bombas
+              | replace: '[', ''
+              | replace: ']', ''
+              | replace: '"', ''
+              | replace: ',', ', '
+            %}
+            {{ modelo_de_bombas }}
+          </td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.phaseNumber %}
