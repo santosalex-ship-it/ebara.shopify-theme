@@ -550,8 +550,8 @@
       "settings": {
         "section_visibility": "always",
         "carousel_type": "marquee",
-        "scrolling_speed": 15,
-        "scrolling_speed_mobile": 3,
+        "scrolling_speed": 20,
+        "scrolling_speed_mobile": 10,
         "direction": "rtl",
         "heading": "",
         "highlight_style": "underline",
