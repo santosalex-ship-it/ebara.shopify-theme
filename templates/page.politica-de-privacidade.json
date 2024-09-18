@@ -33,8 +33,7 @@
     "full_width_banner_cfEGeF": {
       "type": "full-width-banner",
       "settings": {
-        "mobile_image": "shopify:\/\/shop_images\/PRIVACIDADE.png",
-        "desktop_image": "shopify:\/\/shop_images\/PRIVACIDADE.png"
+        "desktop_image": "shopify:\/\/shop_images\/politica_privacidade.png"
       }
     },
     "institutional": {
