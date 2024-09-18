@@ -49,8 +49,8 @@
         "background_opacity": 0,
         "top_space_desktop": 0,
         "bottom_space_desktop": 40,
-        "top_space_mobile": 40,
-        "bottom_space_mobile": 40
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
       }
     },
     "rich_text_qAfDtx": {
