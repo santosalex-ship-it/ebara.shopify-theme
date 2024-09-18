@@ -551,7 +551,7 @@
         "section_visibility": "always",
         "carousel_type": "marquee",
         "scrolling_speed": 20,
-        "scrolling_speed_mobile": 10,
+        "scrolling_speed_mobile": 6,
         "direction": "rtl",
         "heading": "",
         "highlight_style": "underline",
