@@ -33,8 +33,7 @@
     "full_width_banner_KLtnGK": {
       "type": "full-width-banner",
       "settings": {
-        "mobile_image": "shopify:\/\/shop_images\/TROCA_E_DEVOLUCAO.png",
-        "desktop_image": "shopify:\/\/shop_images\/TROCA_E_DEVOLUCAO.png"
+        "desktop_image": "shopify:\/\/shop_images\/troca_devolucao.png"
       }
     },
     "institutional": {
