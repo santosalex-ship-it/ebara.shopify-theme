@@ -33,8 +33,7 @@
     "full_width_banner_Kzq9L3": {
       "type": "full-width-banner",
       "settings": {
-        "mobile_image": "shopify:\/\/shop_images\/CONTATO.png",
-        "desktop_image": "shopify:\/\/shop_images\/CONTATO.png"
+        "desktop_image": "shopify:\/\/shop_images\/contato.png"
       }
     },
     "contact-form": {
