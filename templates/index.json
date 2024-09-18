@@ -59,7 +59,8 @@
         "slide_MJDnCH": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_pecas.png",
+            "image_desktop": "shopify:\/\/shop_images\/banner_home_pecas.png",
+            "image_mobile": "shopify:\/\/shop_images\/banner_home_pecas_mobile.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
