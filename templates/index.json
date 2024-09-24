@@ -15,8 +15,8 @@
         "slide_CAQnan": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_home_incendio.png",
-            "image_mobile": "shopify:\/\/shop_images\/banner_home_incendio_mobile.png",
+            "image_desktop": "shopify://shop_images/banner_home_incendio.png",
+            "image_mobile": "shopify://shop_images/banner_home_incendio_mobile.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -24,11 +24,11 @@
             "description": "",
             "button_size": "large",
             "btn_text": "",
-            "btn_link": "shopify:\/\/collections\/all",
+            "btn_link": "shopify://collections/all",
             "slide_as_link": false,
             "button_as_link": false,
             "btn_text2": "",
-            "btn_link2": "shopify:\/\/collections\/all",
+            "btn_link2": "shopify://collections/all",
             "button_as_link2": false,
             "content_width": "large",
             "desktop_content_position": "d-center",
@@ -59,8 +59,8 @@
         "slide_MJDnCH": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_home_pecas.png",
-            "image_mobile": "shopify:\/\/shop_images\/banner_home_pecas_mobile.png",
+            "image_desktop": "shopify://shop_images/banner_home_pecas.png",
+            "image_mobile": "shopify://shop_images/banner_home_pecas_mobile.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -68,11 +68,11 @@
             "description": "",
             "button_size": "large",
             "btn_text": "",
-            "btn_link": "shopify:\/\/collections\/all",
+            "btn_link": "shopify://collections/all",
             "slide_as_link": false,
             "button_as_link": false,
             "btn_text2": "",
-            "btn_link2": "shopify:\/\/collections\/all",
+            "btn_link2": "shopify://collections/all",
             "button_as_link2": false,
             "content_width": "large",
             "desktop_content_position": "d-bottom-left",
@@ -103,8 +103,8 @@
         "slide_Gb4T6U": {
           "type": "slide",
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_home_submersivel.png",
-            "image_mobile": "shopify:\/\/shop_images\/banner_home_submersivel_mobile.png",
+            "image_desktop": "shopify://shop_images/banner_home_submersivel.png",
+            "image_mobile": "shopify://shop_images/banner_home_submersivel_mobile.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -112,11 +112,11 @@
             "description": "",
             "button_size": "large",
             "btn_text": "",
-            "btn_link": "shopify:\/\/collections\/all",
+            "btn_link": "shopify://collections/all",
             "slide_as_link": false,
             "button_as_link": false,
             "btn_text2": "",
-            "btn_link2": "shopify:\/\/collections\/all",
+            "btn_link2": "shopify://collections/all",
             "button_as_link2": false,
             "content_width": "large",
             "desktop_content_position": "d-center-left",
@@ -148,7 +148,7 @@
           "type": "slide",
           "disabled": true,
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_incendio.png",
+            "image_desktop": "shopify://shop_images/banner_incendio.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -156,11 +156,11 @@
             "description": "",
             "button_size": "large",
             "btn_text": "",
-            "btn_link": "shopify:\/\/collections\/all",
+            "btn_link": "shopify://collections/all",
             "slide_as_link": false,
             "button_as_link": false,
             "btn_text2": "",
-            "btn_link2": "shopify:\/\/collections\/all",
+            "btn_link2": "shopify://collections/all",
             "button_as_link2": false,
             "content_width": "large",
             "desktop_content_position": "d-center",
@@ -192,7 +192,7 @@
           "type": "slide",
           "disabled": true,
           "settings": {
-            "image_desktop": "shopify:\/\/shop_images\/banner_app.png",
+            "image_desktop": "shopify://shop_images/banner_app.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
@@ -200,11 +200,11 @@
             "description": "",
             "button_size": "large",
             "btn_text": "",
-            "btn_link": "shopify:\/\/collections\/all",
+            "btn_link": "shopify://collections/all",
             "slide_as_link": false,
             "button_as_link": false,
             "btn_text2": "",
-            "btn_link2": "shopify:\/\/collections\/all",
+            "btn_link2": "shopify://collections/all",
             "button_as_link2": false,
             "content_width": "large",
             "desktop_content_position": "d-center",
@@ -257,7 +257,7 @@
           "type": "collection",
           "settings": {
             "collection": "abastecimento-publico-de-agua",
-            "image": "shopify:\/\/shop_images\/Torneira.png",
+            "image": "shopify://shop_images/Torneira.png",
             "collection_heading": "ABASTECIMENTO DE ÁGUA",
             "text_color": "#000000",
             "background_color": "#004290",
@@ -268,7 +268,7 @@
           "type": "collection",
           "settings": {
             "collection": "acoplamento-em-motor-a-combustao",
-            "image": "shopify:\/\/shop_images\/01.png",
+            "image": "shopify://shop_images/01.png",
             "collection_heading": "ACOPLAMENTO EM MOTOR A COMBUSTÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -279,7 +279,7 @@
           "type": "collection",
           "settings": {
             "collection": "acoplamento-atraves-de-carda",
-            "image": "shopify:\/\/shop_images\/07.png",
+            "image": "shopify://shop_images/07.png",
             "collection_heading": "ACOPLAMENTO ATRAVÉS DE CARDÃ",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -290,8 +290,8 @@
           "type": "collection",
           "settings": {
             "collection": "agricultura-irrigacao",
-            "image": "shopify:\/\/shop_images\/12.png",
-            "collection_heading": "AGRICULTURA \/ IRRIGAÇÃO",
+            "image": "shopify://shop_images/12.png",
+            "collection_heading": "AGRICULTURA / IRRIGAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -301,7 +301,7 @@
           "type": "collection",
           "settings": {
             "collection": "agua-com-solidos-nao-fibrosos",
-            "image": "shopify:\/\/shop_images\/13.png",
+            "image": "shopify://shop_images/13.png",
             "collection_heading": "ÁGUA COM SÓLIDOS NÃO FIBROSOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -312,7 +312,7 @@
           "type": "collection",
           "settings": {
             "collection": "ar-condicionado",
-            "image": "shopify:\/\/shop_images\/14.png",
+            "image": "shopify://shop_images/14.png",
             "collection_heading": "AR CONDICIONADO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -323,7 +323,7 @@
           "type": "collection",
           "settings": {
             "collection": "caldeiras",
-            "image": "shopify:\/\/shop_images\/15.png",
+            "image": "shopify://shop_images/15.png",
             "collection_heading": "CALDEIRAS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -334,7 +334,7 @@
           "type": "collection",
           "settings": {
             "collection": "chorume",
-            "image": "shopify:\/\/shop_images\/21.png",
+            "image": "shopify://shop_images/21.png",
             "collection_heading": "CHORUME",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -345,7 +345,7 @@
           "type": "collection",
           "settings": {
             "collection": "construcao-civil",
-            "image": "shopify:\/\/shop_images\/22.png",
+            "image": "shopify://shop_images/22.png",
             "collection_heading": "CONSTRUÇÃO CIVIL",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -356,7 +356,7 @@
           "type": "collection",
           "settings": {
             "collection": "drenagem-de-aguas-servidas-e-pluviais",
-            "image": "shopify:\/\/shop_images\/32.png",
+            "image": "shopify://shop_images/32.png",
             "collection_heading": "DRENAGEM DE ÁGUAS SERVIDAS E PLUVIAIS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -367,7 +367,7 @@
           "type": "collection",
           "settings": {
             "collection": "esgoto",
-            "image": "shopify:\/\/shop_images\/24.png",
+            "image": "shopify://shop_images/24.png",
             "collection_heading": "ESGOTO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -378,7 +378,7 @@
           "type": "collection",
           "settings": {
             "collection": "fertirrigacao",
-            "image": "shopify:\/\/shop_images\/28.png",
+            "image": "shopify://shop_images/28.png",
             "collection_heading": "FERTIRRIGAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -389,7 +389,7 @@
           "type": "collection",
           "settings": {
             "collection": "ecaros-sistema-solar",
-            "image": "shopify:\/\/shop_images\/35.png",
+            "image": "shopify://shop_images/35.png",
             "collection_heading": "ÉCAROS SISTEMA SOLAR",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -400,8 +400,8 @@
           "type": "collection",
           "settings": {
             "collection": "industrias-processos",
-            "image": "shopify:\/\/shop_images\/29.png",
-            "collection_heading": "INDÚSTRIAS \/ PROCESSOS",
+            "image": "shopify://shop_images/29.png",
+            "collection_heading": "INDÚSTRIAS / PROCESSOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -411,7 +411,7 @@
           "type": "collection",
           "settings": {
             "collection": "limpezas-de-caixas-dagua",
-            "image": "shopify:\/\/shop_images\/27.png",
+            "image": "shopify://shop_images/27.png",
             "collection_heading": "LIMPEZAS DE CAIXAS DÁGUA",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -422,8 +422,8 @@
           "type": "collection",
           "settings": {
             "collection": "nebulizacao-de-aviarios-estufas",
-            "image": "shopify:\/\/shop_images\/26.png",
-            "collection_heading": "NEBULIZAÇÃO DE AVIÁRIOS \/ ESTUFAS",
+            "image": "shopify://shop_images/26.png",
+            "collection_heading": "NEBULIZAÇÃO DE AVIÁRIOS / ESTUFAS",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -433,7 +433,7 @@
           "type": "collection",
           "settings": {
             "collection": "pocos-semiartesianos-e-artesianos",
-            "image": "shopify:\/\/shop_images\/20.png",
+            "image": "shopify://shop_images/20.png",
             "collection_heading": "POÇOS SEMIARTESIANOS E ARTESIANOS",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -444,8 +444,8 @@
           "type": "collection",
           "settings": {
             "collection": "pocos-de-ponteira-redes-de-baixa-pressao",
-            "image": "shopify:\/\/shop_images\/19.png",
-            "collection_heading": "POÇOS DE PONTEIRA \/ REDES DE BAIXA PRESSÃO",
+            "image": "shopify://shop_images/19.png",
+            "collection_heading": "POÇOS DE PONTEIRA / REDES DE BAIXA PRESSÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
             "background_gradient": ""
@@ -455,7 +455,7 @@
           "type": "collection",
           "settings": {
             "collection": "residencial",
-            "image": "shopify:\/\/shop_images\/18.png",
+            "image": "shopify://shop_images/18.png",
             "collection_heading": "RESIDENCIAL",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -466,7 +466,7 @@
           "type": "collection",
           "settings": {
             "collection": "combate-a-incendio",
-            "image": "shopify:\/\/shop_images\/17.png",
+            "image": "shopify://shop_images/17.png",
             "collection_heading": "COMBATE A INCÊNDIO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -477,7 +477,7 @@
           "type": "collection",
           "settings": {
             "collection": "saneamento",
-            "image": "shopify:\/\/shop_images\/16.png",
+            "image": "shopify://shop_images/16.png",
             "collection_heading": "SANEAMENTO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -488,7 +488,7 @@
           "type": "collection",
           "settings": {
             "collection": "sistemas-de-lavagem",
-            "image": "shopify:\/\/shop_images\/25.png",
+            "image": "shopify://shop_images/25.png",
             "collection_heading": "SISTEMAS DE LAVAGEM",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -499,7 +499,7 @@
           "type": "collection",
           "settings": {
             "collection": "sistema-de-pressurizacao",
-            "image": "shopify:\/\/shop_images\/06.png",
+            "image": "shopify://shop_images/06.png",
             "collection_heading": "SISTEMA DE PRESSURIZAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -510,7 +510,7 @@
           "type": "collection",
           "settings": {
             "collection": "sistemas-de-refrigeracao",
-            "image": "shopify:\/\/shop_images\/30.png",
+            "image": "shopify://shop_images/30.png",
             "collection_heading": "SISTEMAS DE REFRIGERAÇÃO",
             "text_color": "#000000",
             "background_color": "#ffffff",
@@ -657,7 +657,7 @@
           "settings": {
             "icon_list": "user",
             "icon": "",
-            "image": "shopify:\/\/shop_images\/fabrica.png",
+            "image": "shopify://shop_images/fabrica.png",
             "image_size": "large",
             "heading": "LOJA DA FÁBRICA",
             "heading_size": "h6",
@@ -676,7 +676,7 @@
           "settings": {
             "icon_list": "eye",
             "icon": "",
-            "image": "shopify:\/\/shop_images\/envio.png",
+            "image": "shopify://shop_images/envio.png",
             "image_size": "large",
             "heading": "FRETE GRÁTIS",
             "heading_size": "h6",
@@ -695,7 +695,7 @@
           "settings": {
             "icon_list": "shipping",
             "icon": "",
-            "image": "shopify:\/\/shop_images\/pagamento.png",
+            "image": "shopify://shop_images/pagamento.png",
             "image_size": "large",
             "heading": "PAGAMENTO FACILITADO",
             "heading_size": "h6",
@@ -714,7 +714,7 @@
           "settings": {
             "icon_list": "shipping",
             "icon": "",
-            "image": "shopify:\/\/shop_images\/suporte_cliente.png",
+            "image": "shopify://shop_images/suporte_cliente.png",
             "image_size": "large",
             "heading": "EQUIPE DE VENDAS",
             "heading_size": "h6",
@@ -817,7 +817,7 @@
         "text_J3EFij": {
           "type": "text",
           "settings": {
-            "text": "<p>Use this description about your brand with your customers.<\/p>"
+            "text": "<p>Use this description about your brand with your customers.</p>"
           }
         }
       },
@@ -920,9 +920,9 @@
             "bg__color": "gradient",
             "heading_size": "h2",
             "seo_heading": "h2",
-            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>",
+            "description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
             "btn_text": "Button label",
-            "btn_link": "shopify:\/\/collections\/all",
+            "btn_link": "shopify://collections/all",
             "button_as_link": false,
             "button_size": "medium",
             "content_alignment": "center",
@@ -984,13 +984,13 @@
         "heading_size": "h3",
         "seo_heading": "h2",
         "heading_alignment": "text-center",
-        "description": "<strong>Garanta proteção total com as melhores Bombas para Incêndio do mercado!<\/strong>",
+        "description": "<strong>Garanta proteção total com as melhores Bombas para Incêndio do mercado!</strong>",
         "btn_text": "",
         "btn_link": "",
         "button_as_link": false,
         "button_size": "medium",
         "button_alignment": "center",
-        "main_image": "shopify:\/\/shop_images\/destaque_5.png",
+        "main_image": "shopify://shop_images/destaque_5.png",
         "text_alignment": "text-center",
         "color_scheme": "primary",
         "enable_gradient": true,
@@ -1066,6 +1066,7 @@
         "quote_fiV8L6",
         "quote_JX9MPX"
       ],
+      "disabled": true,
       "settings": {
         "section_visibility": "always",
         "testimonial_style": "image-with-text-carousal",
@@ -1108,7 +1109,7 @@
         "text_Hz9LCV": {
           "type": "text",
           "settings": {
-            "text": "<p>Ocupando posição de destaque no mercado nacional, as bombas e motores EBARA, são reconhecidos como produtos da mais alta qualidade e confiabilidade. A EBARA BOMBAS AMÉRICA DO SUL LTDA (EBAS) está sempre em busca de inovações que possam garantir a eficiência dos seus produtos focando em soluções sustentáveis, com o objetivo de obter o meio ambiente sadio, auxiliando nossos parceiros e clientes na melhor solução da aplicação de bombas centrífugas, para a movimentação de líquidos. A EBARA otimiza a atuação no mercado Sul Americano com a integração completa do portfólio, com os produtos da marca THEBE, já consolidada no território brasileiro, que continuará a fortalecer a marca de produtos globais EBARA. Os equipamentos dividem-se em conjuntos motobombas auto sustentáveis através de energia solar, com a linha Écaros, sistemas de pressurização utilizando controladores fluxostato, pressostato e inversor de frequência, motobombas vibratórias, submersíveis, periféricas, circuladoras, bomba para piscina, autoaspirantes, autoescorvantes, injetoras, motobombas monoestágio com rotor fechado, com rotor semiaberto, normalizadas, motobombas multiestágios, bomba booster, multiestágio vertical in-line, tratorizadas e motobombas acopladas a motor estacionário à combustão (gasolina ou diesel). Atuamos em todas as aplicações que necessitem da movimentação de líquidos através de bomba centrífuga, como o mercado de Construção Civil, Industrial, Agricultura, Saneamento, Distribuição de água, Tratamentos de Fluidos, Óleo e Gás, Mineração, Ar Condicionado, Combate a Incêndio, Siderurgia, Geração de Vapor, entre outros.<\/p><p>FIQUE POR DENTRO DAS <strong>NOVIDADES E OFERTAS <\/strong>EXCLUSIVAS<\/p>"
+            "text": "<p>Ocupando posição de destaque no mercado nacional, as bombas e motores EBARA, são reconhecidos como produtos da mais alta qualidade e confiabilidade. A EBARA BOMBAS AMÉRICA DO SUL LTDA (EBAS) está sempre em busca de inovações que possam garantir a eficiência dos seus produtos focando em soluções sustentáveis, com o objetivo de obter o meio ambiente sadio, auxiliando nossos parceiros e clientes na melhor solução da aplicação de bombas centrífugas, para a movimentação de líquidos. A EBARA otimiza a atuação no mercado Sul Americano com a integração completa do portfólio, com os produtos da marca THEBE, já consolidada no território brasileiro, que continuará a fortalecer a marca de produtos globais EBARA. Os equipamentos dividem-se em conjuntos motobombas auto sustentáveis através de energia solar, com a linha Écaros, sistemas de pressurização utilizando controladores fluxostato, pressostato e inversor de frequência, motobombas vibratórias, submersíveis, periféricas, circuladoras, bomba para piscina, autoaspirantes, autoescorvantes, injetoras, motobombas monoestágio com rotor fechado, com rotor semiaberto, normalizadas, motobombas multiestágios, bomba booster, multiestágio vertical in-line, tratorizadas e motobombas acopladas a motor estacionário à combustão (gasolina ou diesel). Atuamos em todas as aplicações que necessitem da movimentação de líquidos através de bomba centrífuga, como o mercado de Construção Civil, Industrial, Agricultura, Saneamento, Distribuição de água, Tratamentos de Fluidos, Óleo e Gás, Mineração, Ar Condicionado, Combate a Incêndio, Siderurgia, Geração de Vapor, entre outros.</p><p>FIQUE POR DENTRO DAS <strong>NOVIDADES E OFERTAS </strong>EXCLUSIVAS</p>"
           }
         }
       },
