@@ -31,7 +31,7 @@
         "show_description": true,
         "description_position": "below_products",
         "collection_image": true,
-        "banner_image": "shopify:\/\/shop_images\/banner_categorias.png",
+        "banner_image": "shopify://shop_images/banner_categorias.png",
         "banner_height_desktop": "200px",
         "banner_height_mobile": "100px",
         "products_per_page": 16,
@@ -69,7 +69,7 @@
         "text_Hz9LCM": {
           "type": "text",
           "settings": {
-            "text": "<p>Use this description about your brand with your customers.<\/p>"
+            "text": "<p>Use this description about your brand with your customers.</p>"
           }
         }
       },
@@ -77,6 +77,7 @@
         "heading_qfBknX",
         "text_Hz9LCM"
       ],
+      "disabled": true,
       "settings": {
         "section_visibility": "always",
         "content_width": "large",
