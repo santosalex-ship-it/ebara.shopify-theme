@@ -766,7 +766,7 @@
         "section_visibility": "always",
         "collection_grid": "frontpage",
         "collection_style": "carousel",
-        "products_to_show": 15,
+        "products_to_show": 16,
         "card_size": "small",
         "grid_image_size": "auto",
         "grid_image_fit": "contain",
