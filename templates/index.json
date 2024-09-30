@@ -976,7 +976,12 @@
         "section_visibility": "always",
         "hide_mob_icons": false,
         "product_list": [
-
+          "bomba-incendio-thi-13-3-0-cv-orotor-125mm-monofasico-motor-thebe-ip55-127-220-254v",
+          "bomba-incendio-thsi-18-5-0-cv-orotor-141mm-monofasico-motor-thebe-ip55-220-440v",
+          "bomba-incendio-thsi-18-7-5-cv-orotor-163mm-monofasico-motor-thebe-ip55-220-440v",
+          "bomba-incendio-thi-13-1-0-cv-orotor-91mm-trifasico-motor-weg-ip21-220-380v",
+          "bomba-incendio-thsi-18-10-0-cv-orotor-172mm-trifasico-motor-weg-ip55-220-380-440v",
+          "bomba-incendio-thsi-18-3-0-cv-orotor-128mm-monofasico-motor-weg-ip21-127-220-254v"
         ],
         "heading": "Especialistas em Bombas de Incêndio",
         "highlight_style": "underline",
