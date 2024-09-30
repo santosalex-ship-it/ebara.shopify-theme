@@ -867,7 +867,7 @@
           "type": "collection",
           "settings": {
             "tab-heading": "INCÊNDIO",
-            "collection": "incendio-1"
+            "collection": "combate-a-incendio"
           }
         }
       },
