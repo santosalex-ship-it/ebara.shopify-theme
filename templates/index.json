@@ -764,7 +764,7 @@
       "type": "featured-collection",
       "settings": {
         "section_visibility": "always",
-        "collection_grid": "frontpage",
+        "collection_grid": "loja",
         "collection_style": "carousel",
         "products_to_show": 16,
         "card_size": "small",
