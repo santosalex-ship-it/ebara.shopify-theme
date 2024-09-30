@@ -783,7 +783,7 @@
         "highlight_bg__color": "gradient",
         "heading_size": "h4",
         "seo_heading": "h2",
-        "btn_text": "VEJA MAIS",
+        "btn_text": "",
         "btn_link": "",
         "button_as_link": false,
         "button_size": "small",
