@@ -158,7 +158,7 @@
             "btn_text": "",
             "btn_link": "shopify://collections/all",
             "slide_as_link": false,
-            "button_as_link": true,
+            "button_as_link": false,
             "btn_text2": "",
             "btn_link2": "shopify://collections/all",
             "button_as_link2": false,
