@@ -146,9 +146,9 @@
         },
         "slide_7fx4ED": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "image_desktop": "shopify://shop_images/banner_incendio.png",
+            "image_desktop": "shopify://shop_images/banner_app_desk.png",
+            "image_mobile": "shopify://shop_images/banner_app_mobile.png",
             "heading": "",
             "heading_size": "h1",
             "seo_heading": "h1",
