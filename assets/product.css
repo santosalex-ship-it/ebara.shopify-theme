@@ -763,6 +763,56 @@
   width: auto;
 }
 
+.voltage-confirm-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  transition: all .2s;
+}
+
+.voltage-confirm-modal.hidden {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.voltage-confirm-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.voltage-confirm-modal-content {
+  position: fixed;
+  padding: 20px;
+  background-color: white;
+  top: 50%;
+  left: 50%;
+  text-align: center;
+  transform: translate(-50%, -50%);
+  width: 450px;
+  max-width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #163970;
+  font-size: 18px;
+}
+
+.voltage-confirm-modal-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.voltage-confirm-modal-content button:last-child {
+  background: rgb(var(--alternateButtonBackground));
+  border-color: rgb(var(--alternateButtonBorder));
+  color: rgb(var(--alternateButtonColor));
+  border-radius: var(--buttonRadius);
+}
+
 /* bundle product css end here */
 
 @media screen and (min-width: 768px) {

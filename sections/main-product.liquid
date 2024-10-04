@@ -1,4 +1,17 @@
 {{ 'product.css' | asset_url | stylesheet_tag }}
+<div class="voltage-confirm-modal hidden">
+  <div class="voltage-confirm-modal-backdrop" onclick="closeVoltagemConfirmationModal()"></div>
+  <div class="voltage-confirm-modal-content">
+    <p>
+      Voltagem do produto: <strong>{{ product.metafields.custom.voltage }}</strong>
+    </p>
+    <p>A voltagem do produto selecionado está correta ?</p>
+    <p class="voltage-confirm-modal-buttons">
+      <button class="small-btn button" onclick="addToCartWithConfirmation()">SIM</button>
+      <button class="small-btn button" onclick="closeVoltagemConfirmationModal()">NÃO</button>
+    </p>
+  </div>
+</div>
 <div class="scheme-{{ section.settings.color_scheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding">
   <div class="{% if section.settings.enable_sticky_product and section.settings.sticky_type != 'onscroll' %}container{% else %}container-sm{% endif %}">
     <div class="product__wrapper" data-product-wrapper>

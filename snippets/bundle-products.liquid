@@ -6,18 +6,18 @@
     assign imageOnlyBorder = true
   endif
   if section.settings.bundle_grid_image_size == 'landscape'
-  assign productImageRatio = 'var(--img-landscape)'
-elsif section.settings.bundle_grid_image_size == 'square'
-  assign productImageRatio = 'var(--img-square)'
-elsif section.settings.bundle_grid_image_size == 'portrait'
-  assign productImageRatio = 'var(--img-portrait)'
-else
-  if cardProduct.featured_media != blank
-    assign productImageRatio = 1 | divided_by: cardProduct.featured_media.preview_image.aspect_ratio | times: 100 | append: '%'
+    assign productImageRatio = 'var(--img-landscape)'
+  elsif section.settings.bundle_grid_image_size == 'square'
+    assign productImageRatio = 'var(--img-square)'
+  elsif section.settings.bundle_grid_image_size == 'portrait'
+    assign productImageRatio = 'var(--img-portrait)'
   else
-    assign productImageRatio = 100 | append: '%'
+    if cardProduct.featured_media != blank
+      assign productImageRatio = 1 | divided_by: cardProduct.featured_media.preview_image.aspect_ratio | times: 100 | append: '%'
+    else
+      assign productImageRatio = 100 | append: '%'
+    endif
   endif
-endif
 %}
 <div class="bundle-product-items-wrapper">
   <ul class="bundle-product-items">
@@ -31,7 +31,10 @@ endif
               tabindex="-1"
               title="{{ product.url | escape }}"
             >
-              <div class="media" style="--imageRatio:{% if section.settings.bundle_grid_image_size == 'auto' %}{% if product.featured_media != blank %}{{ 1 | divided_by: product.featured_media.preview_image.aspect_ratio | times: 100 }}{% else %}100{% endif %}%{% else %}{{ productImageRatio }}{% endif %}">
+              <div
+                class="media"
+                style="--imageRatio:{% if section.settings.bundle_grid_image_size == 'auto' %}{% if product.featured_media != blank %}{{ 1 | divided_by: product.featured_media.preview_image.aspect_ratio | times: 100 }}{% else %}100{% endif %}%{% else %}{{ productImageRatio }}{% endif %}"
+              >
                 {% if product.featured_media != blank %}
                   {% if product.featured_media.media_type == 'video' %}
                     {% if settings.show_video_in_grid %}
@@ -49,7 +52,10 @@ endif
                           }}
                         </template>
                         <div class="deferred-media-placeholder">
-                          {% render 'lazy-image', image: product.featured_media.preview_image, sizes:'[100,200,300,400,500,600,700,800]' %}
+                          {% render 'lazy-image',
+                            image: product.featured_media.preview_image,
+                            sizes: '[100,200,300,400,500,600,700,800]'
+                          %}
                         </div>
                         <noscript>
                           <img
@@ -65,13 +71,15 @@ endif
                     {% else %}
                       {%- render 'lazy-image',
                         image: product.featured_media.preview_image,
-                        class: 'product-image', sizes:'[100,200,300,400,500,600,700,800]'
+                        class: 'product-image',
+                        sizes: '[100,200,300,400,500,600,700,800]'
                       -%}
                     {% endif %}
                   {% else %}
                     {% render 'lazy-image',
                       image: product.featured_media.preview_image,
-                      class: 'product-image', sizes:'[100,200,300,400,500,600,700,800]'
+                      class: 'product-image',
+                      sizes: '[100,200,300,400,500,600,700,800]'
                     %}
                   {% endif %}
                 {% else %}
@@ -96,7 +104,10 @@ endif
                         }}
                       </template>
                       <div class="deferred-media-placeholder">
-                        {% render 'lazy-image', image: product.media[1].preview_image, sizes:'[100,200,300,400,500,600,700,800]'%}
+                        {% render 'lazy-image',
+                          image: product.media[1].preview_image,
+                          sizes: '[100,200,300,400,500,600,700,800]'
+                        %}
                       </div>
                       <noscript>
                         <img
@@ -110,7 +121,11 @@ endif
                       </noscript>
                     </deferred-media>
                   {% else %}
-                    {% render 'lazy-image', image: product.media[1], class: 'product-img-hover', sizes:'[100,200,300,400,500,600,700,800]' %}
+                    {% render 'lazy-image',
+                      image: product.media[1],
+                      class: 'product-img-hover',
+                      sizes: '[100,200,300,400,500,600,700,800]'
+                    %}
                   {% endif %}
                 </div>
               {% endif %}
@@ -161,9 +176,14 @@ endif
               {% endif %}
             {% endif %}
             <div class="bundle-item-add-button text-center">
-              <span class="button small-btn btn-block {% if settings.enable_button_shadow %} button-shadow{% endif %}" data-text="{{ 'products.product.add_to_bundle' | t }}" data-added-text="{{ 'products.product.remove_from_bundle' | t }}" data-add-to-bundle
-                >{{ 'products.product.add_to_bundle' | t }}</span
+              <span
+                class="button small-btn btn-block {% if settings.enable_button_shadow %} button-shadow{% endif %}"
+                data-text="{{ 'products.product.add_to_bundle' | t }}"
+                data-added-text="{{ 'products.product.remove_from_bundle' | t }}"
+                data-add-to-bundle
               >
+                {{- 'products.product.add_to_bundle' | t -}}
+              </span>
             </div>
           </div>
         </div>
@@ -171,27 +191,82 @@ endif
     </li>
     {% for bProduct in section.settings.bundle_products %}
       {% unless bProduct.id == product.id %}
-      <li class="bundle-product-item">
-        <div class="product-card-item" data-product-grid>
-          <div class="product-card {% if settings.image_background == true and settings.image_border == true  %}product-background-enabled product-border-enabled{% if settings.image_border_hover %} product-border-hover{% endif %}{% elsif settings.image_background == false and settings.image_border == true and settings.image_border_hover %} product-border-enabled product-border-hover{% elsif settings.image_background == true %}product-background-enabled{% endif %}">
-            <div class="product-card-img on-hover-img">
-              <a
-                class="product-img{% if settings.image_background == false and settings.grid_gap == true  %} product-gap-enabled{% endif %}{% if imageOnlyBorder %} product-border-enabled{% if settings.image_border_hover %} product-border-hover{% endif %}{% endif %}"
-                href="{{ bProduct.url }}"
-                tabindex="-1"
-                title="{{ bProduct.title | escape }}"
-              >
-                <div class="media" style="--imageRatio:{% if section.settings.bundle_grid_image_size == 'auto' %}{% if bProduct.featured_media != blank %}{{ 1 | divided_by: bProduct.featured_media.preview_image.aspect_ratio | times: 100 }}{% else %}100{% endif %}%{% else %}{{ productImageRatio }}{% endif %}">
-                  {% if bProduct.featured_media != blank %}
-                    {% if bProduct.featured_media.media_type == 'video' %}
-                      {% if settings.show_video_in_grid %}
+        <li class="bundle-product-item">
+          <div class="product-card-item" data-product-grid>
+            <div class="product-card {% if settings.image_background == true and settings.image_border == true  %}product-background-enabled product-border-enabled{% if settings.image_border_hover %} product-border-hover{% endif %}{% elsif settings.image_background == false and settings.image_border == true and settings.image_border_hover %} product-border-enabled product-border-hover{% elsif settings.image_background == true %}product-background-enabled{% endif %}">
+              <div class="product-card-img on-hover-img">
+                <a
+                  class="product-img{% if settings.image_background == false and settings.grid_gap == true  %} product-gap-enabled{% endif %}{% if imageOnlyBorder %} product-border-enabled{% if settings.image_border_hover %} product-border-hover{% endif %}{% endif %}"
+                  href="{{ bProduct.url }}"
+                  tabindex="-1"
+                  title="{{ bProduct.title | escape }}"
+                >
+                  <div
+                    class="media"
+                    style="--imageRatio:{% if section.settings.bundle_grid_image_size == 'auto' %}{% if bProduct.featured_media != blank %}{{ 1 | divided_by: bProduct.featured_media.preview_image.aspect_ratio | times: 100 }}{% else %}100{% endif %}%{% else %}{{ productImageRatio }}{% endif %}"
+                  >
+                    {% if bProduct.featured_media != blank %}
+                      {% if bProduct.featured_media.media_type == 'video' %}
+                        {% if settings.show_video_in_grid %}
+                          <deferred-media class="deferred-media">
+                            <template>
+                              {{
+                                bProduct.featured_media
+                                | media_tag:
+                                  loading: 'lazy',
+                                  class: 'no-js-hidden',
+                                  autoplay: true,
+                                  controls: false,
+                                  loop: true,
+                                  preload: 'none'
+                              }}
+                            </template>
+                            <div class="deferred-media-placeholder">
+                              {% render 'lazy-image',
+                                image: bProduct.featured_media.preview_image,
+                                sizes: '[100,200,300,400,500,600,700,800]'
+                              %}
+                            </div>
+                            <noscript>
+                              <img
+                                src="{{ bProduct.featured_media.preview_image | image_url: width: 2048 }}"
+                                alt="{{ bProduct.featured_media.preview_image.alt | escape }}"
+                                loading="lazy"
+                                width="{{ bProduct.featured_media.preview_image.width }}"
+                                height="{{ bProduct.featured_media.preview_image.height }}"
+                                aria-label="{{ bProduct.featured_media.alt | default: bProduct.title | strip_html }}"
+                              >
+                            </noscript>
+                          </deferred-media>
+                        {% else %}
+                          {%- render 'lazy-image',
+                            image: bProduct.featured_media.preview_image,
+                            class: 'product-image',
+                            sizes: '[100,200,300,400,500,600,700,800]'
+                          -%}
+                        {% endif %}
+                      {% else %}
+                        {% render 'lazy-image',
+                          image: bProduct.featured_media.preview_image,
+                          class: 'product-image',
+                          sizes: '[100,200,300,400,500,600,700,800]'
+                        %}
+                      {% endif %}
+                    {% else %}
+                      {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                    {% endif %}
+                  </div>
+
+                  {% if bProduct.media[1] != blank and settings.bProduct_second_image %}
+                    <div class="product-second-img">
+                      {% if bProduct.media[1].media_type == 'video' and settings.show_video_in_grid %}
                         <deferred-media class="deferred-media">
                           <template>
                             {{
-                              bProduct.featured_media
+                              bProduct.media[1]
                               | media_tag:
                                 loading: 'lazy',
-                                class: 'no-js-hidden',
+                                class: 'no-js-hidden product-img-hover',
                                 autoplay: true,
                                 controls: false,
                                 loop: true,
@@ -199,92 +274,52 @@ endif
                             }}
                           </template>
                           <div class="deferred-media-placeholder">
-                            {% render 'lazy-image', image: bProduct.featured_media.preview_image, sizes:'[100,200,300,400,500,600,700,800]' %}
+                            {% render 'lazy-image',
+                              image: bProduct.media[1].preview_image,
+                              sizes: '[100,200,300,400,500,600,700,800]'
+                            %}
                           </div>
                           <noscript>
                             <img
-                              src="{{ bProduct.featured_media.preview_image | image_url: width: 2048 }}"
-                              alt="{{ bProduct.featured_media.preview_image.alt | escape }}"
+                              src="{{ bProduct.media[1].preview_image | image_url: width: 2048 }}"
+                              alt="{{ bProduct.media[1].preview_image.alt | escape }}"
                               loading="lazy"
-                              width="{{ bProduct.featured_media.preview_image.width }}"
-                              height="{{ bProduct.featured_media.preview_image.height }}"
-                              aria-label="{{ bProduct.featured_media.alt | default: bProduct.title | strip_html }}"
+                              width="{{ bProduct.media[1].preview_image.width }}"
+                              height="{{ bProduct.media[1].preview_image.height }}"
+                              aria-label="{{ bProduct.media[1].alt | default: bProduct.title | strip_html }}"
                             >
                           </noscript>
                         </deferred-media>
                       {% else %}
-                        {%- render 'lazy-image',
-                          image: bProduct.featured_media.preview_image,
-                          class: 'product-image', sizes:'[100,200,300,400,500,600,700,800]'
-                        -%}
+                        {% render 'lazy-image',
+                          image: bProduct.media[1],
+                          class: 'product-img-hover',
+                          sizes: '[100,200,300,400,500,600,700,800]'
+                        %}
                       {% endif %}
-                    {% else %}
-                      {% render 'lazy-image',
-                        image: bProduct.featured_media.preview_image,
-                        class: 'product-image', sizes:'[100,200,300,400,500,600,700,800]'
-                      %}
-                    {% endif %}
-                  {% else %}
-                    {{ 'product-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                    </div>
                   {% endif %}
-                </div>
-
-                {% if bProduct.media[1] != blank and settings.bProduct_second_image %}
-                  <div class="product-second-img">
-                    {% if bProduct.media[1].media_type == 'video' and settings.show_video_in_grid %}
-                      <deferred-media class="deferred-media">
-                        <template>
-                          {{
-                            bProduct.media[1]
-                            | media_tag:
-                              loading: 'lazy',
-                              class: 'no-js-hidden product-img-hover',
-                              autoplay: true,
-                              controls: false,
-                              loop: true,
-                              preload: 'none'
-                          }}
-                        </template>
-                        <div class="deferred-media-placeholder">
-                          {% render 'lazy-image', image: bProduct.media[1].preview_image, sizes:'[100,200,300,400,500,600,700,800]' %}
-                        </div>
-                        <noscript>
-                          <img
-                            src="{{ bProduct.media[1].preview_image | image_url: width: 2048 }}"
-                            alt="{{ bProduct.media[1].preview_image.alt | escape }}"
-                            loading="lazy"
-                            width="{{ bProduct.media[1].preview_image.width }}"
-                            height="{{ bProduct.media[1].preview_image.height }}"
-                            aria-label="{{ bProduct.media[1].alt | default: bProduct.title | strip_html }}"
-                          >
-                        </noscript>
-                      </deferred-media>
-                    {% else %}
-                      {% render 'lazy-image', image: bProduct.media[1], class: 'product-img-hover', sizes:'[100,200,300,400,500,600,700,800]' %}
-                    {% endif %}
-                  </div>
-                {% endif %}
-              </a>
-            </div>
-            <div class="product-card-detail">
-              <a
-                href="{{ bProduct.url }}"
-                class="product-title"
-              >
-                {{- bProduct.title | escape -}}
-              </a>
-              <div class="product-price">
-                <span class="price-item actual-price price-varies">
-                  {{- bProduct.selected_or_first_available_variant.price | money -}}
-                </span>
-
-                <span class="price-item compare-price{% unless bProduct.selected_or_first_available_variant.compare_at_price > bProduct.selected_or_first_available_variant.price %} hidden{% endunless %}">
-                  {{- bProduct.selected_or_first_available_variant.compare_at_price | money -}}
-                </span>
+                </a>
               </div>
-              {% if bProduct.available %}
-                {% assign availableVariantCount = 0 %}
-                {% capture variantData %}
+              <div class="product-card-detail">
+                <a
+                  href="{{ bProduct.url }}"
+                  class="product-title"
+                >
+                  {{- bProduct.title | escape -}}
+                </a>
+                <div class="product-price">
+                  <span class="price-item actual-price price-varies">
+                    {{- bProduct.selected_or_first_available_variant.price | money -}}
+                  </span>
+
+                  <span class="price-item compare-price{% unless bProduct.selected_or_first_available_variant.compare_at_price > bProduct.selected_or_first_available_variant.price %} hidden{% endunless %}">
+                    {{- bProduct.selected_or_first_available_variant.compare_at_price | money -}}
+                  </span>
+                </div>
+                {% if bProduct.available %}
+                  {% assign availableVariantCount = 0 %}
+                  {% capture variantData %}
                   {% for variant in bProduct.variants %}
                     {% if variant.available %}
                       {% assign availableVariantCount = availableVariantCount | plus:1 %}
@@ -292,53 +327,61 @@ endif
                     {% endif %}
                   {% endfor %}
                 {% endcapture %}
-                <input
-                  type="hidden"
-                  name="id[]"
-                  class="bundle-product-id"
-                  value="{{ bProduct.first_available_variant.id }}"
-                  form="bundleProducts-{{ section.id }}"
-                  disabled
-                >
-                {% if availableVariantCount > 1 %}
-                  <div class="product-variants">
-                    <select
-                      id="product-variants-{{ section.id }}-{{ bProduct.id }}"
-                      class="form-control"
-                      data-bundle-product-options
-                    >
-                      {{ variantData }}
-                    </select>
-                  </div>
+                  <input
+                    type="hidden"
+                    name="id[]"
+                    class="bundle-product-id"
+                    value="{{ bProduct.first_available_variant.id }}"
+                    form="bundleProducts-{{ section.id }}"
+                    disabled
+                  >
+                  {% if availableVariantCount > 1 %}
+                    <div class="product-variants">
+                      <select
+                        id="product-variants-{{ section.id }}-{{ bProduct.id }}"
+                        class="form-control"
+                        data-bundle-product-options
+                      >
+                        {{ variantData }}
+                      </select>
+                    </div>
+                  {% endif %}
                 {% endif %}
-              {% endif %}
-              <div class="bundle-item-add-button text-center">
-                <span class="button small-btn btn-block{% if settings.enable_button_shadow %} button-shadow{% endif %}" data-text="{{ 'products.product.add_to_bundle' | t }}" data-added-text="{{ 'products.product.remove_from_bundle' | t }}" data-add-to-bundle
-                  >{{ 'products.product.add_to_bundle' | t }}</span
-                >
+                <div class="bundle-item-add-button text-center">
+                  <span
+                    class="button small-btn btn-block{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+                    data-text="{{ 'products.product.add_to_bundle' | t }}"
+                    data-added-text="{{ 'products.product.remove_from_bundle' | t }}"
+                    data-add-to-bundle
+                  >
+                    {{- 'products.product.add_to_bundle' | t -}}
+                  </span>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </li>
-    {% endunless %}
+        </li>
+      {% endunless %}
     {% endfor %}
   </ul>
 </div>
 <div class="bundle-product-title-section text-center">
   {% if section.settings.bundle_heading != blank %}
-  <h2 class="h2 bundle-product-title">{{ section.settings.bundle_heading }}</h2>
+    <h2 class="h2 bundle-product-title">{{ section.settings.bundle_heading }}</h2>
   {% endif %}
   {% if section.settings.bundle_description != blank %}
-  <p class="bundle-product-desc">
-    {{ section.settings.bundle_description | newline_to_br }}
-  </p>
-{% endif %}
-    {% assign formid = 'bundleProducts-' | append: section.id %}
-    {% form 'product', product, id: formid,
-      class: 'bundle-product-total',
-      novalidate: 'novalidate',
-      data-type: 'add-to-cart-form' %}
+    <p class="bundle-product-desc">
+      {{ section.settings.bundle_description | newline_to_br }}
+    </p>
+  {% endif %}
+  {% assign formid = 'bundleProducts-' | append: section.id %}
+  {% form 'product',
+    product,
+    id: formid,
+    class: 'bundle-product-total',
+    novalidate: 'novalidate',
+    data-type: 'add-to-cart-form'
+  %}
     <div class="form-message error hidden" data-form-error></div>
     <button
       type="submit"

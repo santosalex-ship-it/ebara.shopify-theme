@@ -12,12 +12,18 @@
     type="submit"
     name="add"
     class="medium-btn button{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+    href="#ajax-cart-drawer"
     {% if stickyProduct %}
       data-form="{{ formid }}"
     {% endif %}
     {% if settings.Cart_type == 'drawer' %}
-      data-add-to-cart
-      data-side-drawer-open
+      {% if product.metafields.custom.voltage %}
+        data-add-to-cart-with-confirm
+        data-side-drawer-open-with-confirm
+      {% else %}
+        data-add-to-cart
+        data-side-drawer-open
+      {% endif %}
     {% endif %}
     {% if current_variant.available == false %}
       disabled="true"
@@ -42,7 +48,15 @@
   </button>
   {% unless stickyProduct %}
     {%- if block.settings.show_dynamic_checkout and current_variant.available -%}
-      {{ form | payment_button }}
+      <button
+        type="{% if product.metafields.custom.voltage %}button{%- else -%}submit{% endif %}"
+        class="shopify-payment-button__button shopify-payment-button__button--unbranded button-shadow"
+        {% if product.metafields.custom.voltage %}
+          onclick="openVoltagemConfirmationModal(true)"
+        {% endif %}
+      >
+        Compre já
+      </button>
     {%- endif -%}
   {% endunless %}
 </div>
