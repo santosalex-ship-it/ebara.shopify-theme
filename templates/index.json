@@ -887,7 +887,7 @@
         "seo_heading": "h2",
         "heading_alignment": "text-left",
         "collection_style": "carousel",
-        "products_to_show": 6,
+        "products_to_show": 25,
         "card_size": "small",
         "grid_image_size": "landscape",
         "grid_image_fit": "contain",
