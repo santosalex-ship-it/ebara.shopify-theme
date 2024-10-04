@@ -907,7 +907,7 @@
         "card_size": "small",
         "grid_image_size": "landscape",
         "grid_image_fit": "contain",
-        "tab_alignment": "left",
+        "tab_alignment": "center",
         "hide_tab_heading": false,
         "slider_thumbnail": "dots",
         "bg__color": "gradient",
