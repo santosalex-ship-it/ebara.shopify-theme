@@ -859,8 +859,15 @@
         "collection_PEJ4PW": {
           "type": "collection",
           "settings": {
-            "tab-heading": "PRESSURIZAÇÃO",
-            "collection": "sistema-de-pressurizacao"
+            "tab-heading": "THSI-18",
+            "collection": "thsi-18"
+          }
+        },
+        "collection_9kDdp6": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "",
+            "collection": ""
           }
         },
         "collection_QEHkGQ": {
@@ -875,6 +882,7 @@
         "collection_9gcqew",
         "collection_9N9Wex",
         "collection_PEJ4PW",
+        "collection_9kDdp6",
         "collection_QEHkGQ"
       ],
       "settings": {
