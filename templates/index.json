@@ -876,6 +876,13 @@
             "tab-heading": "AE-2",
             "collection": "ae-2"
           }
+        },
+        "collection_VMygC4": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "AE-3",
+            "collection": "ae-3"
+          }
         }
       },
       "block_order": [
@@ -883,7 +890,8 @@
         "collection_9N9Wex",
         "collection_PEJ4PW",
         "collection_9kDdp6",
-        "collection_QEHkGQ"
+        "collection_QEHkGQ",
+        "collection_VMygC4"
       ],
       "settings": {
         "section_visibility": "always",
