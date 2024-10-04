@@ -2124,81 +2124,116 @@ function pickUpAvialabiliy(parentSection, variant) {
 
 // end variant selector
 
+function openVoltagemConfirmationModal(sendToCheckout) {
+    const voltageConfirmationModalElement = document.querySelector('.voltage-confirm-modal');
+    if (sendToCheckout) voltageConfirmationModalElement.classList.add('send-to-checkout')
+    else voltageConfirmationModalElement.classList.remove('send-to-checkout')
+
+    voltageConfirmationModalElement.classList.remove('hidden');
+}
+
+function closeVoltagemConfirmationModal() {
+    document.querySelector('.voltage-confirm-modal').classList.add('hidden');
+}
+
+function openSidedrawer(section = document, element) {
+    if (section.classList && section.classList.contains("product__wrapper")) {
+        section = section.closest(".shopify-section");
+    }
+    let drawerElement = element.getAttribute("href");
+    let sideDrawer = section.querySelector(drawerElement);
+    if (element.classList.contains('header-contact') || element.classList.contains('need-help-text')) {
+        sideDrawer = document.querySelector(drawerElement);
+    }
+    if (sideDrawer) {
+        let recommendProducts = sideDrawer.querySelector(
+            "[data-recommendation-popup]"
+        );
+        if (sideDrawer.classList.contains("popup")) {
+            sideDrawer.style.display = "flex";
+            setTimeout(() => {
+                sideDrawer.classList.add("popup-visible");
+            }, 300);
+
+            if (sideDrawer.getAttribute("id") == "product-fetured-media-popup") {
+                let meidaIdIndex = element.getAttribute("data-index");
+                let sliderELement = sideDrawer.querySelector("[data-slideshow]");
+                if (sliderELement.classList.contains("flickity-enabled")) {
+                    slideshowInit(sliderELement);
+                }
+                let flkty = Flickity.data(sliderELement);
+
+                if (flkty) {
+                    if (flkty.selectedElements.length >= flkty.cells.length) {
+                        sliderELement.classList.add("disable-arrows");
+                        flkty.options.draggable = false;
+                        flkty.updateDraggable();
+                    } else {
+                        flkty.options.draggable = true;
+                        flkty.updateDraggable();
+                        sliderELement.classList.remove("disable-arrows");
+                    }
+                    flkty.resize();
+
+                    flkty.select(meidaIdIndex);
+                }
+            }
+        } else {
+            if (
+                recommendProducts &&
+                !recommendProducts.classList.contains("active")
+            ) {
+                setTimeout(() => {
+                    recommendProducts.classList.add("active");
+                }, 1000);
+                slideshowElements();
+            }
+            setTimeout(() => {
+                sideDrawer.classList.add("sidebar-visible");
+            }, 200);
+            sideDrawer.style.display = "flex";
+        }
+        setTimeout(() => {
+            focusElementsRotation(sideDrawer);
+        }, 1000);
+        document.querySelector("body").classList.add("no-scroll");
+        document.querySelector("body").classList.add("popup-open");
+    }
+}
+
+const addToCartWithConfirmation = () => {
+    const voltageConfirmationModalElement = document.querySelector('.voltage-confirm-modal');
+    closeVoltagemConfirmationModal();
+    const buttonElement = document.querySelector('[data-add-to-cart-with-confirm]');
+
+    if (voltageConfirmationModalElement.classList.contains('send-to-checkout')) {
+        buttonElement.closest('form[action="/cart/add"]').submit();
+    } else {
+        openSidedrawer(document, buttonElement);
+        let cartDrawer = document.querySelector("#ajax-cart-drawer[data-side-drawer]");
+        addToCart(buttonElement, cartDrawer)
+    }
+};
+
 function SidedrawerEventInit(section = document) {
-    let sideDraweropenElements = section.querySelectorAll(
-        "[data-side-drawer-open]"
-    );
+    let sideDraweropenElements = section.querySelectorAll("[data-side-drawer-open]");
+    let sideDraweropenElementsWithConfirm = section.querySelectorAll("[data-add-to-cart-with-confirm]");
+
+    Array.from(sideDraweropenElementsWithConfirm).forEach(function (element) {
+        element.addEventListener("click", (event) => {
+            event.preventDefault();
+            openVoltagemConfirmationModal();
+        })
+    })
+
     Array.from(sideDraweropenElements).forEach(function (element) {
         element.addEventListener("click", (event) => {
             event.preventDefault();
-            if (section.classList && section.classList.contains("product__wrapper")) {
-                section = section.closest(".shopify-section");
-            }
-            let drawerElement = element.getAttribute("href");
-            let sideDrawer = section.querySelector(drawerElement);
-            if (element.classList.contains('header-contact') || element.classList.contains('need-help-text')) {
-                sideDrawer = document.querySelector(drawerElement);
-            }
-            if (sideDrawer) {
-                let recommendProducts = sideDrawer.querySelector(
-                    "[data-recommendation-popup]"
-                );
-                if (sideDrawer.classList.contains("popup")) {
-                    sideDrawer.style.display = "flex";
-                    setTimeout(() => {
-                        sideDrawer.classList.add("popup-visible");
-                    }, 300);
-
-                    if (sideDrawer.getAttribute("id") == "product-fetured-media-popup") {
-                        let meidaIdIndex = element.getAttribute("data-index");
-                        let sliderELement = sideDrawer.querySelector("[data-slideshow]");
-                        if (sliderELement.classList.contains("flickity-enabled")) {
-                            slideshowInit(sliderELement);
-                        }
-                        let flkty = Flickity.data(sliderELement);
-
-                        if (flkty) {
-                            if (flkty.selectedElements.length >= flkty.cells.length) {
-                                sliderELement.classList.add("disable-arrows");
-                                flkty.options.draggable = false;
-                                flkty.updateDraggable();
-                            } else {
-                                flkty.options.draggable = true;
-                                flkty.updateDraggable();
-                                sliderELement.classList.remove("disable-arrows");
-                            }
-                            flkty.resize();
-
-                            flkty.select(meidaIdIndex);
-                        }
-                    }
-                } else {
-                    if (
-                        recommendProducts &&
-                        !recommendProducts.classList.contains("active")
-                    ) {
-                        setTimeout(() => {
-                            recommendProducts.classList.add("active");
-                        }, 1000);
-                        slideshowElements();
-                    }
-                    setTimeout(() => {
-                        sideDrawer.classList.add("sidebar-visible");
-                    }, 200);
-                    sideDrawer.style.display = "flex";
-                }
-                setTimeout(() => {
-                    focusElementsRotation(sideDrawer);
-                }, 1000);
-                document.querySelector("body").classList.add("no-scroll");
-                document.querySelector("body").classList.add("popup-open");
-            }
+            openSidedrawer(section, element);
         });
     });
 
-    let sideDrawercloseElements = section.querySelectorAll(
-        "[data-side-drawer-close]"
-    );
+    let sideDrawercloseElements = section.querySelectorAll("[data-side-drawer-close]");
     Array.from(sideDrawercloseElements).forEach(function (element) {
         element.addEventListener("click", (event) => {
             event.preventDefault();
@@ -5037,9 +5072,7 @@ function toggleAccountPopup(event, accountType) {
 }
 
 function toggleStoredetailsPopup(event) {
-    console.log(event)
     event.preventDefault();
-    let element = event.target;
     let storeDetailsElements = document.querySelectorAll("[data-storedetails-dropdown]");
     Array.from(storeDetailsElements).forEach(function (storeDetailsElement) {
         if (storeDetailsElement) {
@@ -5047,14 +5080,6 @@ function toggleStoredetailsPopup(event) {
         }
 
     })
-    // if (window.getComputedStyle(storeDetailsElement).display == "none") {
-    //     console.log('iffffff')
-    //     storeDetailsElement.style.display = 'block';
-    // } else {
-    //     console.log('elseeee')
-    //     storeDetailsElement.style.display = 'none';
-    // }
-    // console.log(storeDetailsElement)
 
 }
 

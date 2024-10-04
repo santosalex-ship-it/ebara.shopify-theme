@@ -60,51 +60,54 @@ window.addEventListener("load", (event) => {
 function getATCelement(section = document) {
   let cartATCElement = section.querySelectorAll("[data-add-to-cart]");
   let cartDrawer = section.querySelector("#ajax-cart-drawer[data-side-drawer]");
-  //let cartDrawerbackground = section.querySelector('.drawer_background');
   Array.from(cartATCElement).forEach(function (element) {
     initATC(element, cartDrawer);
   });
 }
 
+function addToCart(element, cartDrawer) {
+  let form = element.closest("form");
+  let formParent = element.closest("[data-product-wrapper]");
+  if (
+    element
+      .closest(".shopify-section")
+      .querySelector("[data-sticky-products]")
+  ) {
+    formParent = element.closest(".shopify-section");
+  }
+  if (element.closest("[data-sticky-products]")) {
+    let formId = element.getAttribute("data-form");
+    if (formParent.querySelector("#" + formId)) {
+      form = formParent.querySelector("#" + formId);
+    }
+  }
+  Array.from(formParent.querySelectorAll("[data-form-error]")).forEach(
+    function (errorContainer) {
+      errorContainer.classList.add("hidden");
+      errorContainer.textContent = "";
+    }
+  );
+  element.setAttribute("disabled", true);
+  let giftCardWrapper = formParent.querySelector("[data-gift-card-box]");
+  if (giftCardWrapper) {
+    let errormessageWrapper = giftCardWrapper.querySelector(
+      "[data-gift-card-errors]"
+    );
+    let errorMessage = errormessageWrapper.querySelector(".error-message");
+    errormessageWrapper.classList.add("hidden");
+    errorMessage.innerHTML = "";
+    // giftCardErrors
+  }
+  if (element.classList.contains('bundle-product-button')) {
+    formParent = element.closest("[data-product-bundle-wrapper]");
+  }
+  addItemtoCart(form, formParent, element, cartDrawer);
+}
+
 function initATC(element, cartDrawer) {
   element.addEventListener("click", function (event) {
     event.preventDefault();
-    let form = element.closest("form");
-    let formParent = element.closest("[data-product-wrapper]");
-    if (
-      element
-        .closest(".shopify-section")
-        .querySelector("[data-sticky-products]")
-    ) {
-      formParent = element.closest(".shopify-section");
-    }
-    if (element.closest("[data-sticky-products]")) {
-      let formId = element.getAttribute("data-form");
-      if (formParent.querySelector("#" + formId)) {
-        form = formParent.querySelector("#" + formId);
-      }
-    }
-    Array.from(formParent.querySelectorAll("[data-form-error]")).forEach(
-      function (errorContainer) {
-        errorContainer.classList.add("hidden");
-        errorContainer.textContent = "";
-      }
-    );
-    element.setAttribute("disabled", true);
-    let giftCardWrapper = formParent.querySelector("[data-gift-card-box]");
-    if (giftCardWrapper) {
-      let errormessageWrapper = giftCardWrapper.querySelector(
-        "[data-gift-card-errors]"
-      );
-      let errorMessage = errormessageWrapper.querySelector(".error-message");
-      errormessageWrapper.classList.add("hidden");
-      errorMessage.innerHTML = "";
-      // giftCardErrors
-    }
-    if (element.classList.contains('bundle-product-button')) {
-      formParent = element.closest("[data-product-bundle-wrapper]");
-    }
-    addItemtoCart(form, formParent, element, cartDrawer);
+    addToCart(element, cartDrawer);
   });
 }
 
