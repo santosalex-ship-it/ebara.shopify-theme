@@ -842,18 +842,18 @@
     "collection_tab_hHGdYw": {
       "type": "collection-tab",
       "blocks": {
-        "collection_9N9Wex": {
-          "type": "collection",
-          "settings": {
-            "tab-heading": "PEÇAS",
-            "collection": "pecas"
-          }
-        },
         "collection_9gcqew": {
           "type": "collection",
           "settings": {
             "tab-heading": "TH-16",
             "collection": "th-16-nr"
+          }
+        },
+        "collection_9N9Wex": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "THS-18",
+            "collection": "ths-18"
           }
         },
         "collection_PEJ4PW": {
@@ -872,8 +872,8 @@
         }
       },
       "block_order": [
-        "collection_9N9Wex",
         "collection_9gcqew",
+        "collection_9N9Wex",
         "collection_PEJ4PW",
         "collection_QEHkGQ"
       ],
