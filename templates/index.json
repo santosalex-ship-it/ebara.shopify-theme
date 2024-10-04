@@ -1015,8 +1015,8 @@
         "text_alignment": "text-center",
         "color_scheme": "primary",
         "enable_gradient": true,
-        "top_space_desktop": 20,
-        "bottom_space_desktop": 20,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 30,
         "top_space_mobile": 10,
         "bottom_space_mobile": 10
       }
