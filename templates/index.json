@@ -918,7 +918,7 @@
         "color_scheme": "secondary",
         "enable_gradient": true,
         "top_space_desktop": 30,
-        "bottom_space_desktop": 30,
+        "bottom_space_desktop": 40,
         "top_space_mobile": 10,
         "bottom_space_mobile": 10
       }
