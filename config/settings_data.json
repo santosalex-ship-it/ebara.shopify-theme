@@ -88,6 +88,7 @@
     "mode_color": "#ffffff",
     "mode_border": "#ffffff",
     "mode_Activeborder": "#ffffff",
+    "favicon": "shopify://shop_images/antena-favicon.jpg",
     "sections": {
       "product-quick-view": {
         "type": "product-quick-view",
