@@ -155,10 +155,10 @@
     {% if customer and section.settings.account_type != 'page' %}
       <div class="customer-account-popup-inner">
         <p>{{ customer.name }}</p>
-        <a href="{{ routes.account_url }}"  class="account-link">
+        <a href="{{ routes.account_url }}"  class="account-link button black-btn small-btn btn-block">
           {{ 'customer.account_fallback' | t }}
         </a>
-        <a class="button black-btn small-btn btn-block{% if settings.enable_button_shadow %} button-shadow{% endif %}" href="{{ routes.account_logout_url }}">
+        <a class="logout-link" href="{{ routes.account_logout_url }}">
           {{ 'customer.log_out' | t }}
         </a>
       </div>
