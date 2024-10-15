@@ -1,3 +1,25 @@
+(function () {
+    /* Words not allowed to log */
+    const logsBlacklist = [
+        "Bevy Share",
+        "Compareder"
+    ];
+
+    var originalLog = console.log;
+    console.log = function (...args) {
+        if (!args.some(arg => logsBlacklist.some(blacklisted => typeof arg === 'string' && arg.includes(blacklisted)))) {
+            originalLog.apply(console, args);
+        }
+    };
+
+    var originalLogInfo = console.info;
+    console.info = function (...args) {
+        if (!args.some(arg => logsBlacklist.some(blacklisted => typeof arg === 'string' && arg.includes(blacklisted)))) {
+            originalLogInfo.apply(console, args);
+        }
+    };
+})();
+
 function roundToTwo(num) {
     return +(Math.round(num + "e+2") + "e-2");
 }
@@ -2685,7 +2707,7 @@ function initStoreLocator(section = document) {
     script.src =
         "https://maps.googleapis.com/maps/api/js?key=" +
         googleMapApiKey +
-        "&callback=initStoreMap";
+        "&callback=initStoreMap&loading=async";
     script.async = true;
     script.defer = true;
     script.loading = 'async'
