@@ -179,7 +179,7 @@ const handleBranchesCitySelector = () => {
 }
 
 const verifyGoogle = () => {
-  if (window.google) initMap()
+  if (window?.google?.maps?.importLibrary) initMap()
   else setTimeout(verifyGoogle, 100);
 }
 
