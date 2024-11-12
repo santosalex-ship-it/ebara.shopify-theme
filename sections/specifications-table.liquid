@@ -10,7 +10,7 @@
     <tbody>
       {% if product.metafields.custom.power2 %}
         <tr class="even">
-          <th class="name-field Potencia">Potência</th>
+          <th class="name-field Potencia">{{ shop.metaobjects.specification_names.power2.name }}</th>
           <td class="value-field Potencia">
             {{ product.metafields.custom.power2 }}
             {% unless product.metafields.custom.power2 contains 'cv' %}cv{% endunless %}
@@ -19,19 +19,19 @@
       {% endif %}
       {% if product.metafields.custom.voltage %}
         <tr class="even">
-          <th class="name-field Voltagem">Voltagem</th>
-          <td class="value-field Voltagem">{{ product.metafields.custom.voltage }}</td>
+          <th class="name-field Voltagem">{{ shop.metaobjects.specification_names.voltage.name }}</th>
+          <td class="value-field Voltagem">{{ product.metafields.custom.voltage.key }}</td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.protectionDegree %}
         <tr class="even">
-          <th class="name-field Grau-de-protecao">Grau de proteção</th>
+          <th class="name-field Grau-de-protecao">{{ shop.metaobjects.specification_names.protectiondegree.name }}</th>
           <td class="value-field Grau-de-protecao">{{ product.metafields.custom.protectionDegree }}</td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.maximumFlow %}
         <tr class="even">
-          <th class="name-field Vazao-Maxima">Vazão Máxima</th>
+          <th class="name-field Vazao-Maxima">{{ shop.metaobjects.specification_names.maximumFlow.name }}</th>
           <td class="value-field Vazao-Maxima">
             {{ product.metafields.custom.maximumFlow }}
             {% unless product.metafields.custom.maximumFlow contains 'm³/h' %}m³/h{% endunless %}
@@ -40,7 +40,7 @@
       {% endif %}
       {% if product.metafields.custom.maximumPressure %}
         <tr class="even">
-          <th class="name-field Pressao-Maxima">Pressão Máxima</th>
+          <th class="name-field Pressao-Maxima">{{ shop.metaobjects.specification_names.maximumPressure.name }}</th>
           <td class="value-field Pressao-Maxima">
             {{ product.metafields.custom.maximumPressure }}
             {% unless product.metafields.custom.maximumPressure contains 'mca' %}mca{% endunless %}
@@ -49,37 +49,39 @@
       {% endif %}
       {% if product.metafields.custom.rotorMaterial %}
         <tr class="even">
-          <th class="name-field Material-do-rotor">Material do rotor</th>
+          <th class="name-field Material-do-rotor">{{ shop.metaobjects.specification_names.rotorMaterial.name }}</th>
           <td class="value-field Material-do-rotor">{{ product.metafields.custom.rotorMaterial }}</td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.mechanicalSealMaterial %}
         <tr class="even">
-          <th class="name-field Material-selo-mecanico">Material selo mecânico</th>
+          <th class="name-field Material-selo-mecanico">
+            {{ shop.metaobjects.specification_names.mechanicalSealMaterial.name }}
+          </th>
           <td class="value-field Material-selo-mecanico">{{ product.metafields.custom.mechanicalSealMaterial }}</td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.rotor %}
         <tr class="even">
-          <th class="name-field Rotor">Rotor</th>
+          <th class="name-field Rotor">{{ shop.metaobjects.specification_names.rotor.name }}</th>
           <td class="value-field Rotor">{{ product.metafields.custom.rotor }}</td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.environment %}
         <tr class="even">
-          <th class="name-field Ambiente">Ambiente</th>
+          <th class="name-field Ambiente">{{ shop.metaobjects.specification_names.environment.name }}</th>
           <td class="value-field Ambiente">{{ product.metafields.custom.environment }}</td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.motorSupplier %}
         <tr class="even">
-          <th class="name-field Fornecedor-Motor">Fornecedor Motor</th>
+          <th class="name-field Fornecedor-Motor">{{ shop.metaobjects.specification_names.motorSupplier.name }}</th>
           <td class="value-field Fornecedor-Motor">{{ product.metafields.custom.motorSupplier }}</td>
         </tr>
       {% endif %}
       {% if product.metafields.custom.modelo_de_bombas %}
         <tr class="even">
-          <th class="name-field Modelo-Bombas">Modelo de bombas</th>
+          <th class="name-field Modelo-Bombas">{{ shop.metaobjects.specification_names.modelo_de_bombas.name }}</th>
           <td class="value-field Modelo-Bombas">
             {% assign modelo_de_bombas = product.metafields.custom.modelo_de_bombas
               | replace: '[', ''
@@ -93,7 +95,7 @@
       {% endif %}
       {% if product.metafields.custom.phaseNumber %}
         <tr class="even">
-          <th class="name-field Numero-de-Fase">Número de Fase</th>
+          <th class="name-field Numero-de-Fase">{{ shop.metaobjects.specification_names.phaseNumber.name }}</th>
           <td class="value-field Numero-de-Fase">{{ product.metafields.custom.phaseNumber }}</td>
         </tr>
       {% endif %}
