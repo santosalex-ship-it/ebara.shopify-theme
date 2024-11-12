@@ -33,7 +33,7 @@
   </style>
 
   <div class="container" style="margin-top: 1rem;margin-bottom: 1rem">
-    <p>ARQUIVOS PARA DOWNLOAD:</p>
+    <p>{{ shop.metaobjects.specification_names.filesForDownload.name }}:</p>
     <select
       class="files-for-download-selector"
       onchange="handleChange(this)"
@@ -42,33 +42,39 @@
       <option>Selecione</option>
       {% if manual or manual_file %}
         {% if manual %}
-          <option value="{{ manual }}">Manual</option>
+          <option value="{{ manual }}">{{ shop.metaobjects.specification_names.manual.name }}</option>
         {% else %}
-          <option value="{{ manual_file | file_url }}">Manual</option>
+          <option value="{{ manual_file | file_url }}">{{ shop.metaobjects.specification_names.manual.name }}</option>
         {% endif %}
       {% endif %}
 
       {% if measurements_and_dimensions or measurements_and_dimensions_file %}
         {% if measurements_and_dimensions %}
-          <option value="{{ measurements_and_dimensions }}">Medidas e Dimensões</option>
+          <option value="{{ measurements_and_dimensions }}">
+            {{ shop.metaobjects.specification_names.measurementsanddimensions.name }}
+          </option>
         {% else %}
-          <option value="{{ measurements_and_dimensions_file | file_url }}">Medidas e Dimensões</option>
+          <option value="{{ measurements_and_dimensions_file | file_url }}">
+            {{ shop.metaobjects.specification_names.measurementsanddimensions.name }}
+          </option>
         {% endif %}
       {% endif %}
 
       {% if parts_relation or parts_relation_file %}
         {% if parts_relation %}
-          <option value="{{ parts_relation }}">Relação de Peças</option>
+          <option value="{{ parts_relation }}">{{ shop.metaobjects.specification_names.partsrelation.name }}</option>
         {% else %}
-          <option value="{{ parts_relation_file | file_url }}">Relação de Peças</option>
+          <option value="{{ parts_relation_file | file_url }}">
+            {{ shop.metaobjects.specification_names.partsrelation.name }}
+          </option>
         {% endif %}
       {% endif %}
 
       {% if curves or curves_file %}
         {% if curves %}
-          <option value="{{ curves }}">Curvas</option>
+          <option value="{{ curves }}">{{ shop.metaobjects.specification_names.curves.name }}</option>
         {% else %}
-          <option value="{{ curves_file | file_url }}">Curvas</option>
+          <option value="{{ curves_file | file_url }}">{{ shop.metaobjects.specification_names.curves.name }}</option>
         {% endif %}
       {% endif %}
     </select>
